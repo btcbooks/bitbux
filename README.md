@@ -128,3 +128,5 @@ MIT. See `LICENSE` and `COPYING`.
 <!-- harden hd key derivation for older peers -->
 <!-- relax merkle branch build -->
 <!-- clarify checkqueue batching -->
+
+Notes on the build live under doc/.
