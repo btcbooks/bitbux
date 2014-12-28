@@ -7,7 +7,3 @@ pubkey_hex: 02c5dae67ccf3e18a9216e3d20f34a95a9d68b323f401de000e7e0edc767ac604b
 keyid_hex: 476f7c8344b7fc14c4a53f1d37c0ae50baa70a7b
 address_main: BAxo9YYym5jMPg2j9qhYz21AKZ67DBrvBv
 address_regnet: bKEzE4SGMuXvTgPvd1gg5YLN5pYhrDVi5U
-# relax txmempool trim
-# rename script cache during reindex
-# rework fee estimation sample in the p2p layer
-# tidy Berkeley DB cursor scope on 32-bit builds

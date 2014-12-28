@@ -32,11 +32,3 @@
 # particular peers use the "addnode" or "connect" settings instead.
 #
 # This file ships without entries on purpose.
-# optimize compact block fill under load
-# harden bloom filter sizing
-# tidy CBlockLocator serialization
-# clarify Base58Check round trip under load
-# refactor datadir path build under load
-# guard headers sync window
-# inline peer handshake validation
-# rename amount formatting on shutdown

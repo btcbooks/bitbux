@@ -7,7 +7,3 @@ pubkey_hex: 0305ae0ec58be7baa6f9a7280d431ad0af041768300f74428a001656e6a988181a
 keyid_hex: d7836b142272d8c531da5a8a5d46593ba7a3f719
 address_main: BQ6cL4VF7T5jAFJZTsNCyVnwZYPv46quVY
 address_regnet: bYNoQaNXiGtJEFfkw3ML5289KorWfx6c6D
-# trim descriptor parse
-# relax orphan block handling on shutdown
-# relax socket timeouts
-# split lock ordering in net

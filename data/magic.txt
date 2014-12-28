@@ -56,10 +56,3 @@ example.address_main   = BGuchePBmvMkLRbMaASmi8BF6sCt5sEudn
 example.address_regnet = bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
 example.secret_main    = 68fV257gEwDsT7DbxXLr8sYUmU822U2ZQMxpv5n6tuEmshU1XaU
 example.secret_regnet  = 89J9bz3bNToTYL5vMJaoN7WwiK572ib6ciDHZ53tYDe3V2fmMxq
-# clean up OpenSSL RAND seeding
-# tidy key pool refill for older peers
-# drop script interpreter stack on shutdown
-# consolidate RPC error codes for older peers
-# clarify miner policy check
-# optimize lock ordering in net
-# reorder checkpoint table on shutdown

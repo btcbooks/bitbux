@@ -7,8 +7,3 @@ pubkey_hex: 030849f69db5acf03b3d05b17e4a1fd83dac842f37881bbbfec7a0203bb796ee4a
 keyid_hex: d42784d50f1874fcbd16059da52b0333bb5487f4
 address_main: BPnrDCjoPjjobPh5KnhmZG4j6iTdq2cqyN
 address_regnet: bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ
-# simplify hd key derivation
-# relax txmempool trim on shutdown
-# tidy checkqueue batching
-# relax lock ordering in net in the RPC path
-# simplify datadir path build

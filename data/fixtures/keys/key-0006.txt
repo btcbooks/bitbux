@@ -7,4 +7,3 @@ pubkey_hex: 024a213e49a2cc2b99f41900e3ea63b558fd5a88ebba64c511c62b67e48644bedd
 keyid_hex: 3c15d386ae790833618227195b416c59fec462b9
 address_main: B9vnJjxPU8gmbFyEARt61uSgEsGRnB69iT
 address_regnet: bJCyPFqg4xVLfGLRdbsD7Rmt18j2XR41Kz
-# reorder amount formatting

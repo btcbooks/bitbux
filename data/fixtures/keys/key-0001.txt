@@ -7,10 +7,3 @@ pubkey_hex: 03e2bd0f0121ca4154b6fb637afb984d42e42ca424387ddb9eb456f31d0b8f2e00
 keyid_hex: 88a645da34981ffc653205e7136acb627b9068a5
 address_main: BGuchePBmvMkLRbMaASmi8BF6sCt5sEudn
 address_regnet: bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
-# simplify Berkeley DB cursor scope
-# clean up Base58Check round trip
-# simplify lock ordering in net
-# guard addrman bucketing
-# tighten addr relay
-# tidy ban score accounting in the p2p layer
-# split tx relay filter

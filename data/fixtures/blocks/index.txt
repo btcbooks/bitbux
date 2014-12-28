@@ -22,9 +22,3 @@ genesis-regnet.hex regnet 0 52f5d1bdd0ef60f5ecd9194438e9ff6505fed42a981e3f0db377
 regnet-block-0001.hex regnet 1 451592628e340bdb558b52d331a0afa6ccaf25bad147bd522d0f19b402309942 6330e4bdfabb220e5cca5b45ad6cf342df9c74d75f3e81f75fea914de2888a92 1797465900 207fffff 1 168
 regnet-block-0002.hex regnet 2 0074907bbeedb487434c5a611fa932e77c85e67a046489419ead5be62cf77e25 596e5c8f062e64e566e820c571c833e79836a9ddec4658dae34224bda14d880d 1797466200 207fffff 0 168
 regnet-block-0003.hex regnet 3 45547637fda9ea9e4c95dff2b94e7ee2e679ec33e7f59ef008ede418bea68230 8ed9d2c1a6cd2e902719d30a727edd77fb1ccf86a85f2568b74eb033ea4e3c74 1797466500 207fffff 0 168
-# split merkle branch build
-# optimize fee estimation sample in the p2p layer
-# tidy OpenSSL RAND seeding
-# harden checkpoint table in the p2p layer
-# tidy ban score accounting during reindex
-# harden RPC error codes

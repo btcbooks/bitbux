@@ -32,7 +32,3 @@ regnet      17813          17814
 #
 # Several nodes on one machine need distinct port and rpcport values and
 # distinct data directories; see examples/node-a.conf and node-b.conf.
-# split bloom filter sizing
-# harden lock ordering in net for older peers
-# inline RPC error codes during reindex
-# rename tx relay filter

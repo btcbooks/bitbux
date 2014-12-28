@@ -7,6 +7,3 @@ pubkey_hex: 02dc60041e14c3bcc0550efe8b4bad749fdfbbaa2b820be8d9547ef61c6b4587d3
 keyid_hex: 086a7665abca91bab8bb69fca27e0d6d69c4d3db
 address_main: B5DaZPnAg273mb5e4AWkwcLfwtrxGqGGXx
 address_regnet: bDVmdufTGqucqbSqXLVt38fsiAKYvxxgzW
-# tidy Base58Check round trip in the p2p layer
-# harden ECDSA nonce handling
-# refactor ban score accounting for older peers

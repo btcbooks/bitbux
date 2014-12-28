@@ -20,6 +20,3 @@
 genesis-coinbase.hex c7965c558a42b30f974ca2a6a4af2c0119a89aeec1b1493b762dc7afc1f8f9de 119 the only transaction of both genesis blocks; 40 bux to an unspendable OP_RETURN output
 coinbase-height-1.hex 6330e4bdfabb220e5cca5b45ad6cf342df9c74d75f3e81f75fea914de2888a92 87 coinbase of regnet-block-0001; input script 50 00; 40 bux to the key hash of fixture key 1
 p2pkh-spend.hex 57e2674e7a0a46e070cfbffb88395763056d786473abca31e1ea4ccde7f6599a 191 spends output 0 of coinbase-height-1 to fixture key 2; 3999999000 grains out, fee 1000 grains; signed by fixture key 1 with SIGHASH_ALL
-# rework addrman bucketing on shutdown
-# fix compact block fill
-# simplify Berkeley DB cursor scope

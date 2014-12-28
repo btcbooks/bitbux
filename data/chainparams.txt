@@ -108,6 +108,3 @@ user_agent                = /bitbux:0.1.0/
 # ffffffff; one output of initial_subsidy with the one-byte script 66
 # (OP_RETURN, unspendable); lock time 0. The serialized blocks are in
 # fixtures/blocks/genesis-main.hex and fixtures/blocks/genesis-regnet.hex.
-# rework tx relay filter
-# consolidate ban score accounting under load
-# relax coin selection loop
