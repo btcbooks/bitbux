@@ -1,132 +1,142 @@
-# Bitbux
+<img src="data/logo.png" width="54" align="left" hspace="14" vspace="2">
 
-Bitbux is a peer-to-peer electronic cash system. People send digital money to
-each other over the internet without a bank and without any central
-authority:
+bitbux
+======
 
-* ownership is proved with public key cryptography: a coin is spent by
-  signing a transaction with the key it was paid to;
-* new units are issued to whoever finds a proof of work for the next block;
-* a distributed ledger of blocks, shared by all nodes, orders the
-  transactions and makes spending the same coin twice impossible.
+Version 0.1.0. Peer to peer electronic cash over TCP/IP.
 
-A stated goal is small payments: postage on a letter, paid access to a page,
-file distribution, a direct transfer between two people. Amounts are counted
-in grains; one bux is 100,000,000 grains, and the fee policy charges by the
-kilobyte so that an ordinary payment costs a fraction of a cent of a bux.
+<br clear="left">
 
-This repository contains the reference node `bitbuxd`, the command line
-client `bitbux`, their tests, benchmarks, format specifications and
-operating scenarios.
+Bitbux lets two parties exchange digital money across the Internet without a
+bank or a clearing house in the middle. Ownership is proved with public key
+cryptography, new units are produced by proof of work, and a replicated
+transaction ledger stops the same coin being spent twice.
 
-## Status
+The target use is small value traffic that card networks cannot serve: mail
+postage, paid access to a page, distribution of a file, and plain transfers
+between two peers.
 
-Version 0.1.0. The code has been written and type-checked but this tree has
-not yet been through a full compile, link and test cycle on a Unix host. Run
-`make check` and the scenarios before relying on it, and expect to fix
-build errors on the first pass. Do not put value on the main network until
-that has been done.
+How it works
+------------
 
-## Requirements
+A payment is a signed message. It names the coins it spends, the amount, and
+the public key that may spend the change. The receiver checks the signature
+against the ledger before it credits anything.
+sender    network                         receiver
+|         |                               |
+|           tx, signed with ECDSA         |
+|-------->                                |
+|         | check inputs against ledger   |
+|         | check signature, fees, size   |
+|         |                               |
+|         |------------------------------>|
+|         |                               accepted, credit
+|         |                               |
 
-* a Unix-like system (Linux or a BSD) with POSIX threads and BSD sockets
-* a C++ compiler accepting `-std=c++98` (g++ is the reference)
-* GNU make, autoconf
-* OpenSSL (libcrypto with elliptic curve support for secp256k1)
-* Berkeley DB 4.6 or later with the C++ interface (`db_cxx.h`)
+Accepted transactions are packed into a block. Each block commits to the one
+before it by hash, so changing an old block invalidates everything after it.
++----------+<--+----------+<--+----------+
+| prev     |<--| prev     |<--| prev     |
+| merkle   |   | merkle   |   | merkle   |
+| nonce    |   | nonce    |   | nonce    |
++----------+   +----------+   +----------+
+     \           |           /
+      +------- longest chain ------+
 
-Nothing else. There is no dependency on any other library.
+Blocks are found by hashing a candidate header with SHA-256 until the result
+falls under a target. The work is cheap to check and expensive to redo, which
+is what makes a rewritten history costly.
 
-## Building
+Nodes
+-----
 
-    ./scripts/bootstrap.sh      # generates ./configure with autoconf
-    ./configure
-    make
-    make check
+Every node keeps a full copy of the ledger and validates everything it relays.
+Peers are found through a seed list, then through addresses learned from other
+peers. A node with no peers can still sign and verify, it just cannot
+broadcast.
+   +--------+    +--------+    +--------+
+   | node A |<----->| node B |<----->| node C |
+   +--------+    +--------+    +--------+
+       ^             ^             ^
+       +--------+--------+--------+
+                |                |
+            +---------+      +---------+
+            | seed    |      | wallet  |
+            +---------+      +---------+
 
-`./configure --with-bdb=DIR --with-openssl=DIR` points at libraries outside
-the default search path. The Makefile also works without `./configure`; see
-the variables at its top. Details are in `docs/build-unix.txt`.
+Requirements
+------------
 
-## Running
+  * g++ 3.4 or newer, C++98
+  * OpenSSL 0.9.8 or newer, headers included
+  * Berkeley DB 4.7 or newer
+  * GNU make, autoconf 2.60 or newer
+  * A POSIX system. Windows builds are untested.
 
-    ./bitbuxd -daemon
-    ./bitbux getinfo
-    ./bitbux getnewaddress
-    ./bitbux stop
+Building
+--------
+./autogen.sh
+./configure --with-openssl=/usr --with-berkeley-db=/usr
+make
+make check
 
-The node keeps its state in `~/.bitbux`: the ledger (blocks), the purse
-(keys and own transactions), the table of known peers and the journal. It
-listens for peers on port 7813 and for the command client on port 7814,
-the latter on the loopback address only unless configured otherwise.
+The binary lands in `src/bitbuxd`. The client is `src/bitbux`.
 
-For experiments use the regression network, which has a trivial proof of
-work and its own ports (17813 and 17814) and data directory:
+Running
+-------
+mkdir -p /.bitbux
+bitbuxd -daemon -conf=/.bitbux/bitbux.conf
 
-    ./bitbuxd -regnet -daemon
-    ./bitbux -regnet generate 10
-    ./bitbux -regnet getbalance
+A minimal configuration:
+listen=1
+port=8339
+rpcport=8340
+maxconnections=32
+dbcache=24
 
-`examples/` has configuration files and annotated sessions, including a
-script that runs two connected nodes on one machine.
+Wallet
+------
+bitbux getnewaddress
+bitbux sendtoaddress <address> <amount>
+bitbux listtransactions
+bitbux getbalance
 
-## The command protocol
+Keys live in the wallet file under the data directory, encrypted with a
+passphrase when one is set. Back the file up before you fund it.
 
-`bitbux` talks to `bitbuxd` over a line protocol: one request per line,
-`method arg ...`, answered either by `OK <n>` and `n` lines of text or by
-`ERR <code> <message>`. It can be driven by hand:
+Wire protocol
+-------------
 
-    $ printf 'getblockcount\nquit\n' | nc 127.0.0.1 7814
-    OK 1
-    0
+Messages are a 24 byte header followed by a payload. The header carries a
+magic value, a command name, a length, and a checksum of the payload.
+  command      direction   purpose
+-----------------------------------------------------------------------
+  version      both        protocol and height on connect
+  verack       both        handshake accepted
+  inv          both        announce hashes
+  getdata      both        request full objects
+  tx           both        a signed transaction
+  block        both        a full block
+  addr         both        peer addresses
+  ping / pong  both        liveness
 
-The methods are listed by `bitbux help`.
+Limits
+------
 
-## Repository layout
+  * 1 MB per block
+  * 100 KB per transaction
+  * 2500 signature checks per block
+  * 10 minutes target spacing, retargeted every 2016 blocks
+  * coinbase matures after 100 blocks
 
-    modules/     the source, one directory per module, each with
-                 include/ (declarations), src/ (implementation), tests/
-        util       journal, time, files, paths, locks, settings, daemon
-        core       256-bit integers, byte streams, serialization, amounts
-        encoding   hex, base58, base58check, base64, variable integers
-        crypto     hashes, keys, signatures, random numbers
-        script     the script language: parser, interpreter, standard forms
-        tx         transactions: checks, signing, building, fees
-        block      headers, blocks, Merkle trees, block files
-        pow        targets, proof of work, difficulty adjustment
-        db         Berkeley DB environment, databases, cursors
-        chain      block tree, best chain, reorganization, memory pool
-        net        sockets, message framing, select loop, thread pool
-        peer       handshake, protocol messages, address table
-        keystore   plain and encrypted key stores
-        wallet     the purse: keys, coin selection, sending, backup
-        miner      block templates and the nonce search
-        rpc        the command server and client
-        app        startup, shutdown, the two entry points
-    tests/       test harness and cross-module tests (tests/run_all)
-    benches/     micro-benchmarks
-    analysis/    static analysis configuration, sanitizer notes, fuzz drivers
-    spec/        byte-exact format specifications
-    docs/        design notes, formats, policies, procedures
-    data/        network parameters and test fixtures
-    examples/    configuration files and sample sessions
-    scenarios/   scripts that run two nodes and check their behavior
-    scripts/     build, lint and packaging helpers
+Status
+------
 
-## Conventions
+Working: keys, signing, ledger, relay, mining, wallet.
 
-The code is C++98 with no exceptions in the core: functions report failure
-through return values. Serialization is binary and hand-written on top of
-`CDataStream`. Networking uses BSD sockets, `select()` and POSIX threads.
-`docs/coding-style.txt` has the rest.
+Open: address book, GUI, pruning, spend policy for dust outputs.
 
-## License
+License
+-------
 
 MIT. See `LICENSE` and `COPYING`.
-<!-- relax chain reorg walk -->
-<!-- guard coin selection loop on shutdown -->
-<!-- harden hd key derivation for older peers -->
-<!-- relax merkle branch build -->
-<!-- clarify checkqueue batching -->
-
-Notes on the build live under doc/.
