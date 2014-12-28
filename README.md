@@ -1,6 +1,6 @@
-<h1>
-  <img src="data/logo.png" width="48" height="48" align="middle" alt="bitbux">
-  &nbsp;bitbux
+<h1 align="center">
+  <img src="data/logo.png" alt="" width="64"><br>
+  Bitbux
 </h1>
 
 **Version 0.1.0** — Peer to peer electronic cash over TCP/IP.
