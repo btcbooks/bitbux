@@ -1,0 +1,16 @@
+// Entry point of the Bitbux node.
+
+#include "app_init.h"
+#include "app_shutdown.h"
+
+int main(int argc, char** argv)
+{
+    if (!AppInit(argc, argv)) {
+        // AppInit has already reported the reason and stopped what it had
+        // started; the code is zero when only the usage text was wanted.
+        return AppExitCode();
+    }
+    AppWaitForShutdown();
+    AppShutdown();
+    return APP_EXIT_OK;
+}
