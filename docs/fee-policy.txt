@@ -1,0 +1,49 @@
+Fee policy
+==========
+
+Fee of a transaction = sum of its inputs - sum of its outputs. It goes to
+whoever includes the transaction in a block.
+
+Rates
+-----
+
+    minimum relay fee   1000 grains per started 1000 bytes
+    purse default       1000 grains per started 1000 bytes (settxfee,
+                        paytxfee)
+
+    fee(size) = rate * ceil(size / 1000)
+
+A typical payment with one input and two outputs is about 226 bytes and
+pays 1000 grains, that is 0.00001 bux.
+
+Dust
+----
+
+An output below 500 grains is not relayed, and the purse never creates
+one: change that small is left to the fee. Data carrier outputs with zero
+value are the exception.
+
+Standard transactions
+---------------------
+
+Relayed and mined by default only if: version 1, at most 100000 bytes,
+input scripts are pushes only and at most 500 bytes, output scripts are
+one of the standard forms. Anything else is still valid inside a block.
+
+Block assembly
+--------------
+
+Pool transactions are sorted by fee per byte, highest first, and added
+while they fit in 524288 bytes (half of the block limit) and the
+signature operation budget. A transaction that spends another pool
+transaction is placed after it.
+
+Rationale
+---------
+
+The system is meant for small payments, so the fee has to stay far below
+the amounts moved; at the same time every transaction is stored by every
+node, so storing one must not be free. Charging by size ties the price to
+the cost imposed on others. The rate is a relay policy, not a ledger rule:
+it can be changed by node operators without breaking agreement on the
+chain.
