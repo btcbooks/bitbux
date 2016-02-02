@@ -1,0 +1,70 @@
+Database layout
+===============
+
+Data directory (~/.bitbux, or <datadir>/regnet on the regression network):
+
+    bitbux.conf        settings
+    journal.log        the journal
+    bitbuxd.pid        process identifier of the running node
+    .lock              held while a node uses the directory
+    purse.dat          keys and purse transactions (Berkeley DB)
+    peers.dat          known peer addresses (flat file with checksum)
+    seeds.txt          optional operator-provided peer list
+    txindex.dat        transaction index and best chain tip (Berkeley DB)
+    blocktree.dat      block tree (Berkeley DB)
+    dblog/             Berkeley DB log files
+    ledger/blk0001.dat block files
+
+Block files
+-----------
+
+Append-only. Record: network magic (4), length (4), block wire form. A new
+file starts before one would exceed 1 GiB. A position is the file number
+and the offset of the block bytes.
+
+blocktree.dat
+-------------
+
+    key    text("blk") || block hash
+    value  format version (int32, 1), previous hash, height, file,
+           position, version, Merkle root, time, bits, nonce
+
+One record per known block, including side branches. The in-memory tree
+is rebuilt from these at startup and chain work is recomputed.
+
+txindex.dat
+-----------
+
+    key    text("tx") || transaction hash
+    value  format version (int32, 1), position (file, block offset,
+           offset in block), height, per output: position of the spending
+           transaction (file -1 while unspent)
+
+    key    text("bestchain")
+    value  hash of the tip of the best chain
+
+Only transactions of the best chain are indexed.
+
+Atomicity
+---------
+
+Connecting or disconnecting blocks changes many index records and the
+tip. All of it is written inside one Berkeley DB transaction, so after a
+crash the index and the tip agree. Block files and the block tree are
+written first and are harmless when the transaction never commits: a
+stored but unconnected block is connected again at the next start.
+
+The environment is opened with recovery. Checkpoints are written every ten
+minutes and at shutdown, and log files that are no longer needed are
+removed.
+
+peers.dat
+---------
+
+    magic (4), format version (uint32, 1), count (uint32),
+    records: peer address, source endpoint, attempts (int32),
+             last try (int64), last success (int64)
+    checksum: first 4 bytes of the double SHA-256 of everything before it
+
+Written to a temporary file and renamed into place. A damaged file is
+ignored and rebuilt from the network.
