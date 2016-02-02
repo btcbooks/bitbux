@@ -1,0 +1,57 @@
+Building on Unix
+================
+
+Requirements
+------------
+
+    g++ (or another compiler accepting -std=c++98), GNU make, autoconf
+    OpenSSL development files      libcrypto with secp256k1
+    Berkeley DB 4.6+ with C++      db_cxx.h and libdb_cxx
+
+Debian and derivatives:
+
+    apt-get install build-essential autoconf libssl-dev libdb++-dev
+
+Steps
+-----
+
+    ./scripts/bootstrap.sh       runs autoconf, creates ./configure
+    ./configure                  writes config.mk
+    make                         builds bitbuxd and bitbux
+    make check                   builds and runs tests/run_all
+
+configure options
+-----------------
+
+    --with-openssl=DIR     prefix of an OpenSSL installation
+    --with-bdb=DIR         prefix of a Berkeley DB installation
+    --prefix=DIR           where "make install" puts the programs
+    CXX=... CXXFLAGS=...   compiler and flags
+
+Without configure
+-----------------
+
+The Makefile carries defaults and can be driven directly:
+
+    make CXX=g++ BDB_LIBS=-ldb_cxx-5.3 CPPFLAGS=-I/opt/bdb/include LDFLAGS=-L/opt/bdb/lib
+
+Other targets
+-------------
+
+    make bench       benchmark programs in benches/
+    make fuzz        standalone fuzz drivers in analysis/fuzz/
+    make lint        style and whitespace checks
+    make install     copy the programs to $(bindir)
+    make clean       remove build output
+    make distclean   also remove what configure generated
+
+Notes
+-----
+
+* Object files go to build/, mirroring the source tree. The modules are
+  collected in build/libbitbux.a; the programs link against it.
+* Current OpenSSL releases mark the low-level SHA and EC interfaces as
+  deprecated. The build passes -Wno-deprecated-declarations for that.
+* On systems where the Berkeley DB library carries a version suffix,
+  configure tries the usual names; BDB_LIBS overrides the result.
+* The code assumes a 64-bit long long and two's complement integers.
