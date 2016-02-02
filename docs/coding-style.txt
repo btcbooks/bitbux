@@ -1,0 +1,79 @@
+Coding style
+============
+
+Language
+--------
+
+C++ as standardized in 1998. No later language or library features. The
+only libraries are the standard one, OpenSSL (libcrypto), Berkeley DB and
+POSIX. Source files are ASCII.
+
+Layout
+------
+
+    * four spaces, no tabs
+    * opening brace on the same line; braces even around one statement
+
+          if (count == 0) {
+              return false;
+          }
+
+    * one declaration per line; pointers and references bind to the type:
+      const CBlock& block, CNode* node
+
+Names
+-----
+
+    classes             CamelCase with a C prefix      CBlockIndex
+    functions           CamelCase                      CheckBlock
+    data members        m_ prefix                      m_height
+    globals             g_ prefix                      g_chainLock
+    constants, enums    upper case                     MAX_BLOCK_SIZE
+    files               <module>_<topic>.h / .cpp      tx_builder.cpp
+    header guards       BITBUX_<MODULE>_<TOPIC>_H
+
+Numbers with a meaning get a name; no bare literals in the logic.
+
+Headers and sources
+-------------------
+
+A header holds its guard, includes, type declarations and prototypes, and
+nothing with a body. Implementation, including constructors and one-line
+accessors, lives in the .cpp. Helpers local to one file go in an unnamed
+namespace. Integer widths that matter are spelled with the types from
+core_types.h (uint32, int64 and so on), never int, long or size_t.
+
+Errors
+------
+
+No exceptions in the core. A function that can fail returns bool or a
+code and, where the caller needs it, fills a reason string. Every failure
+is either reported in the journal or handed to the caller. The one place
+that catches exceptions is the Berkeley DB wrapper, which turns them into
+return values.
+
+Serialization
+-------------
+
+Hand-written through CDataStream with operator<< and operator>>; one
+valid encoding per value; counts are bounded before memory is reserved.
+
+Threads
+-------
+
+Shared state is guarded by CCriticalSection and CScopedLock. Loops poll
+ShutdownRequested() so that the node stops promptly.
+
+Comments
+--------
+
+Say why, or what a block of logic achieves. Do not restate the line
+below. Public declarations carry a comment describing behavior and
+failure cases.
+
+Tests
+-----
+
+Every module has tests under its tests/ directory; test names start with
+the module name. A fix for a defect comes with a test that fails without
+it.
