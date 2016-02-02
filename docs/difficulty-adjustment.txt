@@ -1,0 +1,52 @@
+Difficulty adjustment
+=====================
+
+Goal: one block every 5 minutes on average regardless of how much hashing
+power is on the network.
+
+Rule
+----
+
+The target changes only at heights that are multiples of 576 (two days).
+For the block at such a height:
+
+    first  = block 575 blocks before the last block of the period
+    actual = time(last) - time(first)
+    actual = max(actual, timespan / 4)
+    actual = min(actual, timespan * 4)           timespan = 172800 s
+    new    = old * actual / timespan
+    new    = min(new, limit target)
+
+All other blocks must carry the bits of their parent. The formulas for the
+compact form are in spec/target-encoding.txt.
+
+Sequence
+--------
+
+    height 0 .. 575      limit target
+    height 576           first adjustment, from blocks 0 .. 575
+    height 1152          second adjustment, and so on every 576 blocks
+
+Constraints
+-----------
+
+* At most a factor of 4 per period in either direction. A sudden loss of
+  hashing power therefore takes several periods to compensate.
+* Timestamps are chosen by miners. Two rules keep them honest enough for
+  this purpose: a block time must exceed the median of the previous 11
+  blocks, and must not be more than 2 hours ahead of network time.
+* The target never becomes easier than the limit of the network.
+
+Regression network
+------------------
+
+No adjustment: every block uses the limit target 0x207fffff, so that half
+of all nonces succeed and tests can produce blocks instantly.
+
+Why a fixed window
+------------------
+
+A window of 576 blocks averages out the luck of individual blocks (the
+standard deviation of the measured rate is about 4 percent) while still
+reacting within days. Adjusting every block would track faster but would
+let a miner with a large share steer the difficulty with its timestamps.
