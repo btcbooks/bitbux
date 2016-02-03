@@ -1,0 +1,53 @@
+Wire format
+===========
+
+All structures are serialized by hand through CDataStream. The same bytes
+are used on the network, in the block files and for hashing.
+
+Primitives
+----------
+
+    bool, uint8            1 byte
+    uint16                 2 bytes little-endian
+    uint32, int32          4 bytes little-endian
+    uint64, int64          8 bytes little-endian
+    uint160, uint256       20 / 32 bytes, least significant byte first
+    compact size           1, 3, 5 or 9 bytes (below), shortest form only
+    byte string, text      compact size + bytes
+    list                   compact size + elements
+
+    compact size
+        0 .. 252               1 byte
+        253 .. 0xffff          0xfd + uint16
+        0x10000 .. 0xffffffff  0xfe + uint32
+        larger                 0xff + uint64      (rejected above 0x02000000)
+
+Structures
+----------
+
+    outpoint       hash 32, index 4
+    input          outpoint, script (byte string), sequence 4
+    output         amount 8 (signed), script (byte string)
+    transaction    version 4, inputs (list), outputs (list), lock time 4
+    block header   see spec/block-header.txt, 80 bytes
+    block          header, transactions (list)
+    locator        hashes (list, at most 64)
+    endpoint       IPv4 address 4, port 2 big-endian
+    peer address   time 4, services 8, endpoint
+    inventory      type 4, hash 32
+
+Reading
+-------
+
+A read past the end does not throw: it marks the stream as failed and
+yields zeros. Callers read a whole structure and then test the stream
+once. Counts are checked against the bytes actually left before anything
+is allocated, so a forged count cannot reserve memory.
+
+Why hand-written
+----------------
+
+The hash of a transaction or a block is the hash of these bytes. A general
+purpose encoding with optional fields or more than one valid form of the
+same value would let two nodes disagree about a hash, so the format has
+exactly one encoding per value and the code that writes it is explicit.
