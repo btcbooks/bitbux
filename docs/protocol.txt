@@ -1,0 +1,70 @@
+Peer protocol
+=============
+
+Nodes form an unstructured network over TCP (port 7813). Each keeps up to
+8 outgoing connections and accepts incoming ones up to a total of 64.
+
+Sequence of a connection
+------------------------
+
+    1. hello / welcome handshake (spec/handshake.txt)
+    2. getpeers -> peers             learn other addresses
+    3. getchain -> have              learn which blocks the peer has
+    4. want -> block                 download them
+    5. steady state: have / want / block / tx as new objects appear,
+       ping / pong for liveness
+
+Announcing and fetching
+-----------------------
+
+A node never pushes a block or a transaction unasked. It announces the
+hash with "have"; a peer that lacks the object asks with "want" and gets
+it as "block" or "tx". Each connection remembers what the other side is
+known to have, so nothing is announced back to where it came from.
+
+Catching up
+-----------
+
+"getchain" carries a block locator: hashes of the sender's best chain,
+dense near the tip and exponentially sparser towards the first block. The
+receiver finds the first hash it has on its own best chain and answers
+with up to 500 following hashes. When the requester fetches the last of
+them it is told the tip, which makes it ask again; this repeats until the
+chains agree.
+
+A block whose parent is unknown is kept aside (at most 256 of them) and
+the missing range is requested with getchain. When the parent arrives the
+waiting blocks are connected.
+
+Transactions
+------------
+
+A received transaction is checked against the best chain and the memory
+pool. If it is valid and pays the relay fee it enters the pool and is
+announced to the other peers. "getpool" lets a node that just connected
+ask for what is waiting.
+
+Misbehavior
+-----------
+
+Each connection has a score. Malformed payloads, bad checksums, invalid
+blocks and invalid transactions add to it; at 100 the peer is
+disconnected. A bad message header closes the connection at once because
+the stream can no longer be parsed.
+
+Addresses
+---------
+
+Known addresses are kept with the time last seen, the number of failed
+attempts and the time of the last success, and saved to peers.dat every 15
+minutes. Outgoing connections are spread over different /16 networks.
+Addresses that kept failing for a week, or were not seen for 30 days, are
+dropped first when the table is full.
+
+Constraints
+-----------
+
+    message payload        at most 4 MiB
+    block                  at most 1 MiB
+    handshake              60 seconds
+    idle connection        dropped after 90 minutes of silence
