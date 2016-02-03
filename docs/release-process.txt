@@ -1,0 +1,53 @@
+Release process
+===============
+
+1. Prepare
+----------
+
+    * CLIENT_VERSION and CLIENT_VERSION_STRING in modules/core (core_limits)
+    * AC_INIT version in configure.ac
+    * the agent string in USER_AGENT
+    * README.md status section
+
+2. Verify
+---------
+
+    sh scripts/lint.sh
+    sh scripts/check-whitespace.sh
+    ./scripts/bootstrap.sh && ./configure && make clean && make
+    make check
+    for s in scenarios/*.sh; do [ "$s" = scenarios/lib.sh ] || sh "$s"; done
+
+Run the tests once more under the address sanitizer
+(analysis/sanitizers.txt). Nothing is released with a failing test or
+scenario.
+
+3. Protocol changes
+-------------------
+
+A change to a wire structure, to a consensus rule or to a file format
+needs, in the same change set: a new PROTOCOL_VERSION or format version
+number, an update of the matching file in spec/ or docs/, new fixtures in
+data/fixtures, and a note in the release announcement. Rules that decide
+which blocks are valid are never changed in a patch release.
+
+4. Build and package
+--------------------
+
+    sh scripts/build-release.sh       optimized build, stripped programs
+    sh scripts/package-tar.sh         bitbux-<version>.tar.gz
+
+Record the SHA-256 of the archive and of each program.
+
+5. Tag and publish
+------------------
+
+    git tag -s v<version>
+    publish the archive, the checksums and the announcement
+
+6. Afterwards
+-------------
+
+Watch the journal of a few long-running nodes for a day. A defect that
+can split the chain or lose coins is fixed in a patch release at once;
+everything else waits for the next regular release.
