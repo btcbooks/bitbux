@@ -1,0 +1,61 @@
+Purse file format
+=================
+
+The purse (purse.dat) is a Berkeley DB B-tree inside the node's database
+environment. Each record has a typed key:
+
+    key   = text(type) || key bytes        text = compact size + characters
+    value = depends on the type
+
+    type       key bytes            value
+    key        public key (33)      secret (32), purse not encrypted
+    ckey       public key (33)      encrypted secret (48)
+    mkey       (none)               master key record
+    label      key identifier (20)  label text
+    tx         transaction hash     purse transaction
+    setting    name                 raw bytes ("version", "feeperkb")
+
+Purse transaction
+-----------------
+
+    transaction         wire form
+    height              int32, -1 while unconfirmed
+    time received       int64
+    spent flags         list of bytes, one per output
+    from me             1 byte
+
+Loading
+-------
+
+All records are read in key order. Plain keys are checked: the secret
+must reproduce the stored public key, otherwise the record is skipped and
+reported in the journal. After the transactions are loaded the spent
+flags are recomputed from the purse's own transactions.
+
+A purse without records is new: it gets a "version" setting and its first
+key.
+
+Balance
+-------
+
+    confirmed    outputs paid to purse keys, unspent, with at least one
+                 confirmation; coinbase outputs only after maturity
+    unconfirmed  the same for transactions still in the memory pool
+
+Sending
+-------
+
+Coins are chosen largest first, preferring a single coin that covers the
+amount. Change goes to a fresh key. Change smaller than 500 grains is
+added to the fee instead of creating an output that costs more to spend
+than it holds. The fee is the rate per kilobyte times the started
+kilobytes of the transaction, never below the relay minimum.
+
+Backup
+------
+
+"backuppurse <path>" checkpoints the environment and copies the file. A
+backup holds every key generated up to that moment; keys created later
+(including change keys) are not in it, so back up after sending.
+
+Encryption is described in keystore-format.txt.
