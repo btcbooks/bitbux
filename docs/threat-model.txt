@@ -1,0 +1,64 @@
+Threat model
+============
+
+What the system defends
+-----------------------
+
+    1. Coins move only with a signature of the key they were paid to.
+    2. A coin is spent at most once on the best chain.
+    3. New coins appear only according to the subsidy schedule.
+
+Assumption: honest nodes control more hashing power than any cooperating
+group of attackers.
+
+Double spending
+---------------
+
+An attacker pays, receives the goods and then tries to replace the
+payment with a conflicting one. To do so the attacker must produce a
+branch with more work than the one containing the payment. The chance
+drops exponentially with the number of blocks on top of the payment.
+Recipients of small amounts may accept zero confirmations and take the
+risk; recipients of large amounts wait. scenarios/double-spend-attempt.sh
+walks through the case.
+
+Network level
+-------------
+
+    forged or oversized messages   length limit, checksum, strict parsing,
+                                   misbehavior score
+    memory exhaustion              bounded buffers, bounded orphan pools,
+                                   counts checked against remaining bytes
+    flooding with cheap transactions  minimum relay fee per kilobyte, dust
+                                   threshold, standard script forms only
+    isolating a node               outgoing connections spread over /16
+                                   networks; operator may pin peers
+    wrong clock from peers         median of many samples, each bounded
+
+A node that is fully surrounded by an attacker can be shown a false chain
+for as long as the attacker can afford the proof of work at the current
+difficulty; it cannot be made to accept an invalid transaction.
+
+Script
+------
+
+Scripts are bounded in size, operations, stack depth and element size, so
+evaluation time is bounded. Signature checks per block are capped.
+
+Local machine
+-------------
+
+    theft of the purse file     optional passphrase encryption of secrets
+    loss of the purse file      backups; there is no recovery otherwise
+    command port                bound to loopback by default, address
+                                patterns, optional password; the password
+                                travels in clear text, so do not expose the
+                                port to an untrusted network
+    second node on one data directory   lock file
+
+Out of scope
+------------
+
+Privacy of payments beyond using a fresh key per payment; an attacker with
+a majority of the hashing power; compromise of the machine while the purse
+is unlocked; weaknesses in SHA-256, RIPEMD-160 or secp256k1 themselves.
