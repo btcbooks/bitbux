@@ -1,0 +1,110 @@
+# Bitbux chain parameters.
+#
+# A readable copy of the two CChainParams tables compiled into the node
+# (modules/core/src/core_chain_params.cpp). The node never reads this file;
+# the code is the authority and this file is kept equal to it. Each block
+# below lists every member of CChainParams as "key = value".
+#
+# Conventions:
+#   - amounts are in grains; 1 bux = 100000000 grains
+#   - "bits" values are the compact target encoding: the top byte is the
+#     length of the target in bytes, the low three bytes its leading digits
+#   - block hashes and the Merkle root are printed the way uint256::GetHex
+#     prints them (most significant byte first, i.e. digest bytes reversed)
+#   - times are seconds since 1970-01-01 00:00:00 UTC
+
+# ----------------------------------------------------------------------
+# Main network: the public network.
+# ----------------------------------------------------------------------
+[main]
+network             = 0
+name                = main
+
+# Wire identity. The magic opens every network message and every block
+# record of the ledger files.
+magic               = b1 7b c5 08
+default_port        = 7813
+rpc_port            = 7814
+
+# Version bytes of the Base58Check text encodings.
+address_version     = 25
+secret_version      = 153
+
+# Proof of work. The easiest target allowed is
+# 00000fffff000000000000000000000000000000000000000000000000000000.
+pow_limit_bits      = 0x1e0fffff
+# Seconds between blocks the retarget rule aims for (five minutes).
+target_spacing      = 300
+# Blocks between retargets (576 blocks of 300 seconds are two days).
+retarget_interval   = 576
+# One retarget changes the target by at most this factor either way.
+max_adjust_factor   = 4
+no_retarget         = false
+
+# Issuance: 40 bux per block, halved every 420000 blocks, which adds up
+# to 33600000 bux. A coinbase output can be spent after 120 confirmations.
+initial_subsidy     = 4000000000
+halving_interval    = 420000
+coinbase_maturity   = 120
+
+# First block. The time is 2026-12-17 00:00:00 UTC.
+genesis_time        = 1797465600
+genesis_bits        = 0x1e0fffff
+genesis_nonce       = 241323
+genesis_message     = Bitbux ledger opens: postage for a letter, a page, a file
+genesis_hash        = 00000842a4d7de31e4ed138b91a0031a73ed7b689f98668324f346f8efd06431
+genesis_merkle_root = c7965c558a42b30f974ca2a6a4af2c0119a89aeec1b1493b762dc7afc1f8f9de
+
+# ----------------------------------------------------------------------
+# Regression network ("regnet"): a private network for local testing and
+# for the scripts under scenarios/. Selected with -regnet.
+# ----------------------------------------------------------------------
+[regnet]
+network             = 1
+name                = regnet
+
+magic               = b1 7b 7e 57
+default_port        = 17813
+rpc_port            = 17814
+
+address_version     = 85
+secret_version      = 213
+
+# Half of all hashes satisfy this target, so a block is found at once:
+# 7fffff0000000000000000000000000000000000000000000000000000000000.
+pow_limit_bits      = 0x207fffff
+target_spacing      = 300
+retarget_interval   = 576
+max_adjust_factor   = 4
+# The target never moves: every block is mined at the limit.
+no_retarget         = true
+
+# The subsidy halves every 1000 blocks and a coinbase output matures
+# after 5 confirmations, so that tests reach both rules quickly.
+initial_subsidy     = 4000000000
+halving_interval    = 1000
+coinbase_maturity   = 5
+
+# Same first transaction and time as the main network; only bits and
+# nonce differ, hence the different hash.
+genesis_time        = 1797465600
+genesis_bits        = 0x207fffff
+genesis_nonce       = 0
+genesis_message     = Bitbux ledger opens: postage for a letter, a page, a file
+genesis_hash        = 52f5d1bdd0ef60f5ecd9194438e9ff6505fed42a981e3f0db3779ef526981742
+genesis_merkle_root = c7965c558a42b30f974ca2a6a4af2c0119a89aeec1b1493b762dc7afc1f8f9de
+
+# ----------------------------------------------------------------------
+# Shared by both networks (modules/core/include/core_limits.h).
+# ----------------------------------------------------------------------
+[common]
+protocol_version          = 10100
+min_peer_protocol_version = 10100
+client_version            = 0.1.0
+user_agent                = /bitbux:0.1.0/
+
+# The first transaction: version 1, one input with the null outpoint, the
+# input script is a push of the 57 bytes of genesis_message, sequence
+# ffffffff; one output of initial_subsidy with the one-byte script 66
+# (OP_RETURN, unspendable); lock time 0. The serialized blocks are in
+# fixtures/blocks/genesis-main.hex and fixtures/blocks/genesis-regnet.hex.
