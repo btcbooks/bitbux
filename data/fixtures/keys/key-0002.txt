@@ -1,0 +1,9 @@
+label: fixture key 2
+derivation: SHA-256 of the ASCII text "bitbux fixture key 2"
+secret_hex: 45e4a467a6a554f427bad3b42c95c529e5d2fbde1452e31d898cae51578ee095
+secret_main: 68wgKQKLGNcNjSeKzEu2ef98P3zK2CSSknH4tjvSX4Kf6EHJ2hk
+secret_regnet: 89aLuKFFPuBxpfWeP28ysu7bKtwQ2Szyy8XXXjCEANivhZQXXKQ
+pubkey_hex: 030849f69db5acf03b3d05b17e4a1fd83dac842f37881bbbfec7a0203bb796ee4a
+keyid_hex: d42784d50f1874fcbd16059da52b0333bb5487f4
+address_main: BPnrDCjoPjjobPh5KnhmZG4j6iTdq2cqyN
+address_regnet: bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ
