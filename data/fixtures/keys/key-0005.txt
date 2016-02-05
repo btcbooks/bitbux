@@ -1,0 +1,9 @@
+label: fixture key 5
+derivation: SHA-256 of the ASCII text "bitbux fixture key 5"
+secret_hex: bde671aed10c51b73981f45e83c0946426b2194b665fe19b0087777926e680fd
+secret_main: 69rXjgwBt2fNczwzjt19Q6JYj2hdyBcbmnbJ173RfsLbYFptqAA
+secret_regnet: 8AVCKbs71ZExiDpK8fF6dLH1fseiySB8z8qke6KDKBjs9bS7KM1
+pubkey_hex: 0305ae0ec58be7baa6f9a7280d431ad0af041768300f74428a001656e6a988181a
+keyid_hex: d7836b142272d8c531da5a8a5d46593ba7a3f719
+address_main: BQ6cL4VF7T5jAFJZTsNCyVnwZYPv46quVY
+address_regnet: bYNoQaNXiGtJEFfkw3ML5289KorWfx6c6D
