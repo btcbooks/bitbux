@@ -1,0 +1,58 @@
+# Bitbux magic numbers and version bytes.
+#
+# Every constant that marks data as belonging to Bitbux and to one of its
+# two networks. Bytes are hex, in the order they appear on the wire or on
+# disk. The values are compiled in from
+# modules/core/src/core_chain_params.cpp.
+
+# ----------------------------------------------------------------------
+# Message magic: the first four bytes of the 24-byte header of every
+# network message (magic, 12-byte command, 4-byte length, 4-byte
+# checksum). A connection that sends another magic is closed.
+# ----------------------------------------------------------------------
+main.message_magic   = b1 7b c5 08
+regnet.message_magic = b1 7b 7e 57
+
+# ----------------------------------------------------------------------
+# Block file record magic. A ledger file <datadir>/ledger/blkNNNN.dat is
+# a sequence of records: 4 magic bytes, 4-byte little-endian length, the
+# block in wire form. The magic is the message magic of the network.
+# ----------------------------------------------------------------------
+main.block_record_magic   = b1 7b c5 08
+regnet.block_record_magic = b1 7b 7e 57
+
+# ----------------------------------------------------------------------
+# peers.dat magic. The saved address table starts with the message magic
+# of the network, followed by a 4-byte format version (1), a 4-byte entry
+# count, the entries, and 4 checksum bytes (the first four bytes of the
+# double SHA-256 of everything before them).
+# ----------------------------------------------------------------------
+main.peers_file_magic   = b1 7b c5 08
+regnet.peers_file_magic = b1 7b 7e 57
+peers_file_version      = 1
+
+# ----------------------------------------------------------------------
+# Address version byte. An address is Base58Check of the 20-byte key id:
+# Base58(version || key id || first 4 bytes of sha256d(version || key id)),
+# always 34 characters for these versions.
+# ----------------------------------------------------------------------
+main.address_version   = 25      # 0x19, every address starts with "B"
+regnet.address_version = 85      # 0x55, every address starts with "b"
+
+# ----------------------------------------------------------------------
+# Secret version byte. An exported secret ("dumpkey", "importkey") is
+# Base58Check of the 32-byte secret under this version, 51 characters.
+# ----------------------------------------------------------------------
+main.secret_version   = 153      # 0x99, every encoded secret starts with "6"
+regnet.secret_version = 213      # 0xd5, every encoded secret starts with "8"
+
+# An address or secret of one network fails to decode on the other one,
+# because the version byte is checked before anything else is used.
+
+# ----------------------------------------------------------------------
+# Examples (fixture key 1, see fixtures/keys/key-0001.txt).
+# ----------------------------------------------------------------------
+example.address_main   = BGuchePBmvMkLRbMaASmi8BF6sCt5sEudn
+example.address_regnet = bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
+example.secret_main    = 68fV257gEwDsT7DbxXLr8sYUmU822U2ZQMxpv5n6tuEmshU1XaU
+example.secret_regnet  = 89J9bz3bNToTYL5vMJaoN7WwiK572ib6ciDHZ53tYDe3V2fmMxq
