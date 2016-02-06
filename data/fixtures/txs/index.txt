@@ -1,0 +1,22 @@
+# Bitbux transaction fixtures.
+#
+# Every .hex file holds one transaction in wire form as a single line of hex.
+# Lines below: file, txid (as uint256::GetHex prints it: digest bytes reversed),
+# size in bytes, then a description up to the end of the line.
+#
+# p2pkh-spend.hex details:
+#   signed input     0, previous output script 70 b2 14 <keyid of key 1> 81 b4
+#   signature hash   debca63790fc0ef0efa5798bc5f01dfa44f385f70503bfdc05a75859ff11b33a
+#                    (digest order; double SHA-256 of the transaction with the
+#                    previous output script in the input, followed by 01 00 00 00)
+#   nonce k          SHA-256 of the ASCII text "bitbux fixture signature nonce 1",
+#                    reduced modulo the group order
+#   signature        3044022020bf6d59b26eff93621ffa48176911774cf036ef97cad91b22b7d568f0cd6dce02200eb197c7f7220f77104688376b92ec7790b83cd67c4eac3e8a5b1357a10d2c0c
+#                    (strict DER, low S; the input script appends hash type 01)
+#   input script     push(signature || 01) push(public key of fixture key 1)
+# The transaction passes the script and signature checks against the
+# coinbase output. A node accepts it into a block only once that coinbase
+# has the 5 confirmations the regression network asks for.
+genesis-coinbase.hex c7965c558a42b30f974ca2a6a4af2c0119a89aeec1b1493b762dc7afc1f8f9de 119 the only transaction of both genesis blocks; 40 bux to an unspendable OP_RETURN output
+coinbase-height-1.hex 6330e4bdfabb220e5cca5b45ad6cf342df9c74d75f3e81f75fea914de2888a92 87 coinbase of regnet-block-0001; input script 50 00; 40 bux to the key hash of fixture key 1
+p2pkh-spend.hex 57e2674e7a0a46e070cfbffb88395763056d786473abca31e1ea4ccde7f6599a 191 spends output 0 of coinbase-height-1 to fixture key 2; 3999999000 grains out, fee 1000 grains; signed by fixture key 1 with SIGHASH_ALL
