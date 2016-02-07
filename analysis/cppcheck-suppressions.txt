@@ -1,0 +1,14 @@
+# Test registration relies on static objects that are never read again.
+unusedVariable:tests/harness.h
+# Public data members with the m_ prefix are part of the style; classes
+# without a user constructor for every member are aggregates on purpose.
+uninitMemberVar:modules/core/include/core_chain_params.h
+# System headers are not on the search path of the checker.
+missingIncludeSystem
+# Functions of the library are called from the programs, which the checker
+# does not see when it is run per module.
+unusedFunction
+# The fuzz entry points take a C array by pointer and length by contract.
+constParameter:analysis/fuzz/header_fuzz.cpp
+constParameter:analysis/fuzz/script_fuzz.cpp
+constParameter:analysis/fuzz/stream_fuzz.cpp
