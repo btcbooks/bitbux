@@ -1,0 +1,34 @@
+# Bitbux seed list.
+#
+# A node that knows no peers yet takes its first addresses from here. The
+# node reads the file "seeds.txt" in its data directory at start, if it
+# exists, and adds every entry to its address table. Nothing is compiled
+# in: the operator of a node decides whom to contact first. Copy this file
+# into the data directory (or let scripts/fetch-seeds.sh write it from a
+# list you supply) and add the nodes you know.
+#
+# Format
+#   - one entry per line: host or host:port
+#   - host is an IPv4 address in dotted form or a host name; host names
+#     are resolved when the node starts
+#   - without a port the default port of the selected network is used
+#     (7813 on the main network, 17813 on the regression network)
+#   - "#" starts a comment that runs to the end of the line
+#   - blank lines are ignored; an entry must not contain white space
+#   - lines that cannot be understood are counted in the journal and
+#     skipped; duplicates are stored once
+#
+# Examples (documentation addresses that lead nowhere; replace them with
+# nodes you run or trust, and remove the leading "#"):
+#
+#   192.0.2.10
+#   192.0.2.11:7813
+#   198.51.100.7:7900        # a node listening on a non-default port
+#   node1.example.org
+#   node2.example.org:7813
+#
+# A seed is only a first contact. Once connected, the node learns more
+# addresses from its peers and keeps them in peers.dat. To pin a node to
+# particular peers use the "addnode" or "connect" settings instead.
+#
+# This file ships without entries on purpose.
