@@ -1,0 +1,34 @@
+# Bitbux network ports.
+#
+# Two TCP ports per network: one for the peer-to-peer protocol and one
+# for the command protocol used by the "bitbux" command line tool.
+
+# network   peer-to-peer   command
+main        7813           7814
+regnet      17813          17814
+
+# Settings that change them (command line "-name=value" or a
+# "name=value" line in bitbux.conf):
+#
+#   port      peer-to-peer port to listen on
+#   bind      local address for the peer-to-peer listening socket;
+#             default: every local address (0.0.0.0)
+#   listen    1 (default) accepts incoming peers, 0 only connects out
+#   rpcport   command port
+#   rpcbind   local address for the command port; default: 127.0.0.1
+#   rpcallowip  which remote addresses may use the command port;
+#             default: 127.0.0.1 only
+#
+# Defaults at a glance:
+#
+#   peer-to-peer   0.0.0.0:7813     (regnet: 0.0.0.0:17813)
+#   command        127.0.0.1:7814   (regnet: 127.0.0.1:17814)
+#
+# The peer-to-peer port is meant to be reachable from other nodes. The
+# command port gives full control over the node and its purse: leave it
+# on the loopback address, or restrict it with rpcallowip and set
+# rpcpassword before binding it elsewhere. Traffic on it is not
+# encrypted.
+#
+# Several nodes on one machine need distinct port and rpcport values and
+# distinct data directories; see examples/node-a.conf and node-b.conf.
