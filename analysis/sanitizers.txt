@@ -1,0 +1,49 @@
+Building with the sanitizers
+============================
+
+The Makefile takes CXXFLAGS and LDFLAGS from the command line, so no file
+needs editing. Always start from a clean tree: objects built with different
+instrumentation must not be mixed.
+
+Address and undefined behavior
+------------------------------
+
+    make clean
+    make check CXXFLAGS="-O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer" \
+               LDFLAGS="-fsanitize=address,undefined"
+
+Recommended runtime options:
+
+    ASAN_OPTIONS=detect_leaks=1:strict_string_checks=1
+    UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=1
+
+Threads
+-------
+
+    make clean
+    make check CXXFLAGS="-O1 -g -fsanitize=thread" LDFLAGS="-fsanitize=thread"
+
+    TSAN_OPTIONS=second_deadlock_stack=1
+
+The thread sanitizer cannot be combined with the address sanitizer.
+
+Known noise
+-----------
+
+* Berkeley DB keeps memory for the lifetime of an environment; a leak
+  report whose stack is entirely inside libdb_cxx after a test that was
+  killed is not a finding of this tree.
+* OpenSSL allocates global tables on first use that are never released.
+* The signal handlers write flags of type sig_atomic_t; the thread
+  sanitizer reports these as races unless the build marks them volatile,
+  which the tree does.
+
+What to look for first
+----------------------
+
+The reorganization tests (modules/chain/tests), the select loop tests
+(modules/net/tests) and the purse tests exercise the most shared state.
+Run them alone with a filter:
+
+    ./tests/run_all chain_reorg
+    ./tests/run_all net_manager
