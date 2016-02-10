@@ -1,0 +1,110 @@
+Illustrative transcript: looking at a running node
+==================================================
+
+This is an annotated example session, written by hand to show the shape
+of the commands and answers. Hashes, addresses, counts and times are
+example values; your node prints its own. Lines starting with "$" are
+typed at the shell, everything else is printed by the tool. Lines
+starting with "#" are remarks.
+
+The "bitbux" tool sends one command to the node over the command port
+and prints the answer lines. It reads the port and the password from
+the same bitbux.conf as the node, so the options that select the data
+directory must be the same for both programs.
+
+# Start a node on the regression network and let it detach.
+
+$ bitbuxd -regnet -daemon
+
+# Ask for the overview. Each line is "key=value".
+
+$ bitbux -regnet getinfo
+version=0.1.0
+protocol=10100
+network=regnet
+blocks=0
+connections=0
+balance=0.00
+difficulty=1.00000000
+generate=0
+purse_locked=0
+
+# "blocks" is the height of the best chain: 0 means only the first block
+# is known. Its hash is fixed for each network.
+
+$ bitbux -regnet getblockcount
+0
+
+$ bitbux -regnet getbestblockhash
+52f5d1bdd0ef60f5ecd9194438e9ff6505fed42a981e3f0db3779ef526981742
+
+$ bitbux -regnet getblockhash 0
+52f5d1bdd0ef60f5ecd9194438e9ff6505fed42a981e3f0db3779ef526981742
+
+# A block prints as "key=value" lines followed by one "tx=" line per
+# transaction. The exact set of keys is listed by "bitbux help".
+
+$ bitbux -regnet getblock 52f5d1bdd0ef60f5ecd9194438e9ff6505fed42a981e3f0db3779ef526981742
+hash=52f5d1bdd0ef60f5ecd9194438e9ff6505fed42a981e3f0db3779ef526981742
+height=0
+version=1
+previous=0000000000000000000000000000000000000000000000000000000000000000
+merkleroot=c7965c558a42b30f974ca2a6a4af2c0119a89aeec1b1493b762dc7afc1f8f9de
+time=1797465600
+bits=207fffff
+nonce=0
+size=200
+tx=c7965c558a42b30f974ca2a6a4af2c0119a89aeec1b1493b762dc7afc1f8f9de
+
+# Peers. Nobody is connected yet.
+
+$ bitbux -regnet getconnectioncount
+0
+
+# Name a peer by hand. "getpeerinfo" then prints one line per connection.
+
+$ bitbux -regnet addnode 192.0.2.10:17813
+$ bitbux -regnet getconnectioncount
+1
+$ bitbux -regnet getpeerinfo
+192.0.2.10:17813 outbound version=10100 agent=/bitbux:0.1.0/ height=0
+
+# An address of the purse, with a label. Regression network addresses
+# start with "b", main network addresses with "B".
+
+$ bitbux -regnet getnewaddress savings
+bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
+
+$ bitbux -regnet validateaddress bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
+valid=1
+mine=1
+
+$ bitbux -regnet listaddresses
+bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg savings
+
+# A main network address is not valid here.
+
+$ bitbux -regnet validateaddress BGuchePBmvMkLRbMaASmi8BF6sCt5sEudn
+valid=0
+mine=0
+
+# Mistakes are reported on standard error as "error <code>: <message>"
+# and the tool exits with status 1. Code 1 is an unknown method, code 2
+# a problem with the arguments.
+
+$ bitbux -regnet getblockhash
+error 2: getblockhash needs a height
+$ echo $?
+1
+
+# When no node is listening the tool says so and exits with status 2.
+
+$ bitbux -regnet -rpcport=1 getinfo
+cannot reach the node at 127.0.0.1:1
+$ echo $?
+2
+
+# The list of commands, and a clean stop.
+
+$ bitbux -regnet help
+$ bitbux -regnet stop
