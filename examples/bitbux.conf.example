@@ -1,0 +1,119 @@
+# Bitbux configuration file (example).
+#
+# Copy this file to "bitbux.conf" in the data directory ($HOME/.bitbux
+# unless -datadir says otherwise) and remove the leading "#" of the lines
+# you want to change. Both programs read it: the node "bitbuxd" and the
+# command line tool "bitbux".
+#
+# Format: one "name=value" per line. "#" at the start of a line or after
+# white space starts a comment. Every setting can also be given on the
+# command line as "-name=value" (or "-name" for a switch); the command
+# line wins over this file. Switches take 1/yes/true or 0/no/false.
+# Settings marked "may repeat" can appear on several lines.
+#
+# Every line below shows the default value.
+
+# ----------------------------------------------------------------------
+# Files and network selection
+# ----------------------------------------------------------------------
+
+# Directory holding this file, the journal, the purse and the ledger.
+# Only useful on the command line, because this file is looked up inside
+# the data directory.
+#datadir=~/.bitbux
+
+# Configuration file to read instead of <datadir>/bitbux.conf. Command
+# line only.
+#conf=bitbux.conf
+
+# Use the regression network: a private network with a trivial proof of
+# work, its own ports (17813/17814), its own address format and the data
+# directory <datadir>/regnet.
+#regnet=0
+
+# File name of the purse inside the data directory.
+#purse=purse.dat
+
+# Walk the whole ledger again at start and pick up every transaction
+# that belongs to the purse. Done automatically for a new purse.
+#rescan=0
+
+# ----------------------------------------------------------------------
+# Peer-to-peer network
+# ----------------------------------------------------------------------
+
+# Port for connections from other nodes (17813 with regnet=1).
+#port=7813
+
+# Local address of the listening socket. Empty: every local address.
+#bind=
+
+# Accept connections from other nodes. With 0 the node only connects
+# out.
+#listen=1
+
+# Connect only to this node and to nobody else. May repeat. The address
+# table and the seed list are not used while this is set.
+#connect=192.0.2.10:7813
+
+# Connect to this node in addition to the peers found otherwise, and
+# keep trying while it is unreachable. May repeat.
+#addnode=192.0.2.11:7813
+
+# Upper bound on connections, incoming and outgoing together.
+#maxconnections=64
+
+# ----------------------------------------------------------------------
+# Command port (used by the "bitbux" tool)
+# ----------------------------------------------------------------------
+
+# Port of the command protocol (17814 with regnet=1).
+#rpcport=7814
+
+# Local address the command port is bound to.
+#rpcbind=127.0.0.1
+
+# Remote addresses allowed to send commands. May repeat. Forms: an exact
+# address, a wildcard such as 192.0.2.*, or a prefix such as
+# 192.0.2.0/24. Without any line only 127.0.0.1 is allowed.
+#rpcallowip=127.0.0.1
+
+# When set, every connection to the command port must start with
+# "auth <password>"; the "bitbux" tool does that by itself when it reads
+# the same value. Empty: no password is asked. Choose a long random
+# value and keep this file readable by its owner only (chmod 600).
+#rpcpassword=
+
+# ----------------------------------------------------------------------
+# Running
+# ----------------------------------------------------------------------
+
+# Detach from the terminal and run in the background. The process id is
+# written to <datadir>/bitbuxd.pid.
+#daemon=0
+
+# Write debug chatter to the journal as well.
+#debug=0
+
+# Copy every journal line to the terminal.
+#printtoconsole=0
+
+# Print the usage text and exit. Command line only.
+#help=0
+
+# ----------------------------------------------------------------------
+# Purse and block generation
+# ----------------------------------------------------------------------
+
+# Fee offered by the purse, in bux per started 1000 bytes of a
+# transaction. The same value is changed at run time with
+# "bitbux settxfee <amount>". Transactions paying less than the default
+# are not relayed.
+#paytxfee=0.00001
+
+# Search for blocks in the background; the reward goes to a key of the
+# purse. Switched at run time with "bitbux setgenerate <0|1> [threads]".
+#gen=0
+
+# Number of threads searching for blocks when gen=1 (at most 16).
+#genthreads=1
