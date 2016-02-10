@@ -1,0 +1,72 @@
+Illustrative transcript: generating blocks
+==========================================
+
+This is an annotated example session, written by hand to show the shape
+of the commands and answers. Hashes and rates are example values; your
+node prints its own. Lines starting with "$" are typed at the shell,
+lines starting with "#" are remarks.
+
+One regression network node is running:
+
+$ bitbuxd -regnet -daemon
+
+# "generate" finds the given number of blocks right away and prints
+# their hashes, one per line. It is meant for the regression network,
+# where every second hash is good enough.
+
+$ bitbux -regnet generate 3
+451592628e340bdb558b52d331a0afa6ccaf25bad147bd522d0f19b402309942
+0074907bbeedb487434c5a611fa932e77c85e67a046489419ead5be62cf77e25
+45547637fda9ea9e4c95dff2b94e7ee2e679ec33e7f59ef008ede418bea68230
+
+$ bitbux -regnet getblockcount
+3
+
+$ bitbux -regnet getbestblockhash
+45547637fda9ea9e4c95dff2b94e7ee2e679ec33e7f59ef008ede418bea68230
+
+# Each block pays 40 bux to a key of the purse. The reward counts
+# towards the balance once 5 more blocks follow (120 on the main
+# network), so nothing is spendable yet.
+
+$ bitbux -regnet getbalance
+0.00
+
+$ bitbux -regnet generate 5
+$ bitbux -regnet getbalance
+120.00
+
+# Background generation: the node keeps searching on its own until it
+# is switched off. The second argument is the number of threads.
+
+$ bitbux -regnet getgenerate
+0
+$ bitbux -regnet setgenerate 1 2
+$ bitbux -regnet getgenerate
+1
+
+$ bitbux -regnet getmininginfo
+blocks=11
+difficulty=1.00000000
+generate=1
+threads=2
+hashrate=183000.00
+pooled=0
+
+$ bitbux -regnet setgenerate 0
+
+# Difficulty compares the current target with the easiest one the
+# network allows. On the regression network the target never changes.
+
+$ bitbux -regnet getdifficulty
+1.00000000
+
+# The same switch exists as a start option: "bitbuxd -gen -genthreads=2"
+# or "gen=1" and "genthreads=2" in bitbux.conf.
+
+# On the main network a block takes real work: the target is adjusted
+# every 576 blocks so that blocks stay about 300 seconds apart, and
+# "generate" with a large count may run for a very long time. Use
+# "setgenerate" there.
+
+$ bitbux -regnet stop
