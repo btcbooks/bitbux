@@ -1,0 +1,102 @@
+Illustrative transcript: paying from one node to another
+========================================================
+
+This is an annotated example session, written by hand to show the shape
+of the commands and answers. Hashes, addresses and amounts are example
+values; your nodes print their own. Lines starting with "$" are typed at
+the shell, lines starting with "#" are remarks.
+
+Two regression network nodes run on one machine, set up as in
+run-two-nodes.sh. To keep the lines short, two shell functions stand for
+the tool with the options of each node:
+
+$ a() { bitbux -datadir=/tmp/bux-a -conf=/tmp/bux-a/bitbux.conf "$@"; }
+$ b() { bitbux -datadir=/tmp/bux-b -conf=/tmp/bux-b/bitbux.conf "$@"; }
+
+# Node A needs coins. On the regression network a block is found at
+# once, and a block reward can be spent after 5 further blocks, so six
+# blocks give one spendable reward of 40 bux.
+
+$ a generate 6
+$ a getbalance
+40.00
+
+# Node B hands out an address.
+
+$ b getnewaddress shop
+bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ
+
+# Node A pays 12.5 bux to it. The answer is the transaction id.
+
+$ a send bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ 12.5
+57e2674e7a0a46e070cfbffb88395763056d786473abca31e1ea4ccde7f6599a
+
+# The payment waits in the memory pool of both nodes until a block
+# includes it. B sees it as unconfirmed.
+
+$ a getpoolinfo
+size=1
+57e2674e7a0a46e070cfbffb88395763056d786473abca31e1ea4ccde7f6599a
+
+$ b getbalance
+0.00
+$ b getunconfirmedbalance
+12.50
+
+# One more block confirms it.
+
+$ a generate 1
+$ b getbalance
+12.50
+
+$ b gettx 57e2674e7a0a46e070cfbffb88395763056d786473abca31e1ea4ccde7f6599a
+hash=57e2674e7a0a46e070cfbffb88395763056d786473abca31e1ea4ccde7f6599a
+height=7
+confirmations=1
+size=226
+value_out=39.99999
+hex=01000000...
+
+# (The "hex=" line carries the whole transaction; it is shortened here.)
+
+# A spent 12.5 bux plus the fee of 0.00001 bux. The reward of block 2
+# has matured in the meantime, which adds 40 bux.
+
+$ a getbalance
+67.49999
+
+$ a listtransactions 3
+
+# The fee offered per started 1000 bytes can be raised for later
+# payments.
+
+$ a settxfee 0.0005
+
+# Paying more than the purse holds is refused with code 11, and nothing
+# is sent.
+
+$ a send bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ 5000
+error 11: insufficient funds
+$ echo $?
+1
+
+# An address with a typing mistake fails its checksum and is refused
+# with code 2 before any coin moves.
+
+$ a send bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWx 1
+error 2: invalid address
+
+# Protecting the purse. After "encryptpurse" the secrets are stored
+# encrypted and the purse is locked; sending needs "unlock" first.
+
+$ a encryptpurse "correct horse battery staple"
+$ a send bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ 1
+error 12: purse locked
+$ a unlock "correct horse battery staple" 60
+$ a send bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ 1
+8c0f1d9a43b6e7f25a1c0d3e9b8a7f6e5d4c3b2a190817263544536271809fae
+$ a lock
+
+# A copy of the purse file, taken while the node runs.
+
+$ a backuppurse /tmp/purse-backup.dat
