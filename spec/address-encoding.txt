@@ -1,0 +1,44 @@
+Address encoding
+================
+
+A payment is made to a key identifier:
+
+    key_id = RIPEMD-160(SHA-256(pubkey))          20 bytes
+
+where pubkey is the 33-byte compressed public key (0x02 or 0x03, then the
+32-byte X coordinate, big-endian).
+
+Text form
+---------
+
+    payload  = version (1 byte) || key_id (20 bytes)
+    checksum = first 4 bytes of SHA-256(SHA-256(payload))
+    address  = Base58(payload || checksum)
+
+    network   version   first character
+    main      25        B
+    regnet    85        b
+
+A secret key is encoded the same way with a 32-byte payload:
+
+    network   version   first character   length
+    main      153       6                 51
+    regnet    213       8                 51
+
+Decoding
+--------
+
+    1. Base58-decode; fail on a character outside the alphabet.
+    2. Fail if fewer than 5 bytes result.
+    3. Split off the last 4 bytes and compare with the checksum.
+    4. Fail if the version byte is not the expected one.
+    5. Fail if the payload is not 20 bytes (address) or 32 bytes (secret).
+
+Pseudocode
+----------
+
+    encode(version, data):
+        p = byte(version) + data
+        return base58(p + sha256(sha256(p))[0:4])
+
+Vectors are in data/fixtures/addresses.txt and data/fixtures/keys.
