@@ -1,0 +1,52 @@
+Block header
+============
+
+80 bytes. Its double SHA-256 is the block hash and the proof of work.
+
+    offset  size  field
+    0       4     version         int32, currently 1
+    4       32    previous hash   hash of the preceding block header
+    36      32    Merkle root     see merkle-root.txt
+    68      4     time            uint32, seconds since 1970-01-01 UTC
+    72      4     bits            uint32, compact target (target-encoding.txt)
+    76      4     nonce           uint32
+
+    block_hash = SHA-256(SHA-256(header[0:80]))
+
+The hash is compared with the target as a 256-bit number whose least
+significant byte is digest byte 0. It is printed with the bytes reversed.
+
+Block
+-----
+
+    header          80 bytes
+    tx count        compact size
+    transactions    each: version (4), input count, inputs, output count,
+                    outputs, lock time (4)
+
+    input:   previous tx hash (32), output index (4), script length,
+             script, sequence (4)
+    output:  amount in grains (8, signed), script length, script
+
+Compact size: a value below 253 is one byte; otherwise 0xfd + 2 bytes,
+0xfe + 4 bytes or 0xff + 8 bytes; the shortest form is mandatory.
+
+Rules on the header
+-------------------
+
+    * bits decode to a positive target not above the limit of the network
+    * block_hash <= target
+    * time <= adjusted network time + 2 hours
+    * time > median of the previous 11 block times
+    * bits equal the value required after the parent block
+
+First block of the main network
+-------------------------------
+
+    version   1
+    previous  0
+    merkle    c7965c558a42b30f974ca2a6a4af2c0119a89aeec1b1493b762dc7afc1f8f9de
+    time      1797465600
+    bits      0x1e0fffff
+    nonce     241323
+    hash      00000842a4d7de31e4ed138b91a0031a73ed7b689f98668324f346f8efd06431
