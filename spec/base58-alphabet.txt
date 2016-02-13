@@ -1,0 +1,46 @@
+Base58
+======
+
+Alphabet, value 0 first:
+
+    123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz
+
+    value  0..8    '1'..'9'
+    value  9..16   'A'..'H'
+    value 17..21   'J'..'N'
+    value 22..32   'P'..'Z'
+    value 33..43   'a'..'k'
+    value 44..57   'm'..'z'
+
+The characters 0, O, I and l are not used.
+
+Encoding
+--------
+
+The input is read as one big-endian number and written in base 58, most
+significant digit first. Every leading zero byte of the input is written
+as one leading '1'.
+
+    encode(bytes):
+        zeros = number of leading 0x00 bytes
+        n = big-endian integer of bytes
+        digits = ""
+        while n > 0:
+            digits = ALPHABET[n mod 58] + digits
+            n = n div 58
+        return "1" * zeros + digits
+
+Decoding
+--------
+
+    decode(text):
+        zeros = number of leading '1' characters
+        n = 0
+        for c in text:
+            v = value of c, fail if c is not in the alphabet
+            n = n * 58 + v
+        return 0x00 * zeros + big-endian bytes of n (no leading zero byte)
+
+The empty string encodes the empty byte string. The implementation keeps
+a 128-entry table from character code to digit value, -1 for characters
+outside the alphabet.
