@@ -1,0 +1,44 @@
+Handshake
+=========
+
+No message other than hello is accepted before the handshake is complete.
+
+    connecting side (A)                      accepting side (B)
+
+    hello  -------------------------------->
+                                             checks version and nonce
+           <-------------------------------- hello
+           <-------------------------------- welcome
+    welcome ------------------------------->
+
+    both sides: ready
+
+hello payload
+-------------
+
+    size  field
+    4     protocol version   int32, currently 10100
+    8     services           uint64 bit field; bit 0: full ledger
+    8     time               int64, sender clock, seconds
+    6     receiver address   4 address bytes, port (2 bytes, big-endian)
+    8     nonce              uint64, random per connection
+    var   agent              compact size + text, at most 128 bytes
+    4     best height        int32
+
+Rules
+-----
+
+    * version below 10100: disconnect
+    * a second hello on the same connection: disconnect
+    * nonce equal to one this node sent recently: the node connected to
+      itself; disconnect
+    * no hello within 60 seconds of connecting: disconnect
+    * time: the difference to the local clock becomes one sample for the
+      network-adjusted time (median of samples, each within 70 minutes)
+
+After the handshake the connecting side sends getpeers once and getchain
+with its block locator; a side that sees a greater best height on the other
+side also sends getchain. Every 120 seconds a ping is sent; a peer that
+leaves three pings unanswered is dropped.
+
+Agent string of this implementation: /bitbux:0.1.0/
