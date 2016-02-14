@@ -1,0 +1,39 @@
+Merkle root
+===========
+
+The header commits to the transactions of a block through the root of a
+binary hash tree.
+
+    leaf_i = SHA-256(SHA-256(serialized transaction i))
+
+    root(leaves):
+        if leaves is empty: return 32 zero bytes
+        level = leaves
+        while len(level) > 1:
+            if len(level) is odd: append a copy of the last element
+            level = [ H(level[2k] || level[2k+1]) for k in 0 .. len/2 - 1 ]
+        return level[0]
+
+    H(x) = SHA-256(SHA-256(x)), over the 64 bytes of two hashes in wire order
+
+One transaction: the root is its hash.
+
+Inclusion branch
+----------------
+
+For the leaf at index i the branch is the list of siblings from the leaf
+level upwards. A verifier folds it:
+
+    h = leaf
+    for depth, sibling in enumerate(branch):
+        if bit depth of i is 1:  h = H(sibling || h)
+        else:                    h = H(h || sibling)
+    accept if h == root
+
+Duplicate caveat
+----------------
+
+Because an odd level repeats its last node, a list that ends with two
+identical transactions has the same root as the list without the repeat.
+A block containing the same transaction twice is rejected, which removes
+the ambiguity.
