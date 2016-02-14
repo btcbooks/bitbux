@@ -1,0 +1,54 @@
+Target encoding
+===============
+
+The bits field of a header holds a 256-bit target in 32 bits.
+
+    bits = EE MM MM MM
+           EE        exponent, number of bytes of the target
+           MM MM MM  mantissa; bit 23 is a sign bit and must be 0
+
+    target = mantissa * 256^(exponent - 3)       exponent > 3
+    target = mantissa >> 8 * (3 - exponent)      exponent <= 3
+
+Invalid: sign bit set, zero target, value wider than 256 bits.
+
+    bits         target (hex, most significant first)
+    0x1e0fffff   00000fffff followed by 54 zeros      main network limit
+    0x207fffff   7fffff followed by 58 zeros          regression network limit
+    0x03000001   63 zeros followed by 1
+
+Encoding a target
+-----------------
+
+    size = number of significant bytes of target
+    mantissa = top three bytes (target >> 8 * (size - 3), or shifted left
+               when size < 3)
+    if mantissa has bit 23 set: mantissa >>= 8, size += 1
+    bits = size << 24 | mantissa
+
+Proof of work
+-------------
+
+    valid  <=>  int(block_hash, little-endian) <= target
+                and target <= limit of the network
+
+Work
+----
+
+    work(block)  = 2^256 div (target + 1)
+    chain work   = sum of work over the block and its ancestors
+
+The best chain is the valid chain with the most chain work; the first one
+seen wins a tie.
+
+Adjustment
+----------
+
+Every 576 blocks (main network):
+
+    actual = time(last block of period) - time(first block of period)
+    actual = clamp(actual, timespan / 4, timespan * 4)   timespan = 576 * 300 s
+    new    = old * actual / timespan
+    new    = min(new, limit)
+
+See docs/difficulty-adjustment.txt for the reasoning.
