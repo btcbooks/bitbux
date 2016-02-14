@@ -1,0 +1,41 @@
+Subsidy schedule
+================
+
+The first transaction of a block (the coinbase) may create
+
+    subsidy(height) + fees of the other transactions in the block
+
+    subsidy(height) = 40 bux >> (height div 420000)      (main network)
+
+computed on grains (1 bux = 100,000,000 grains) with integer shift; zero
+once the shift count reaches 64.
+
+    heights                 subsidy (bux)   issued in the period
+    0       ..  419999      40              16,800,000
+    420000  ..  839999      20               8,400,000
+    840000  .. 1259999      10               4,200,000
+    1260000 .. 1679999       5               2,100,000
+    and so on               halves          halves
+
+Total issuance converges on 33,600,000 bux, which is also the upper bound
+on any amount (MAX_MONEY). With a block every five minutes a period lasts
+about four years.
+
+The regression network halves every 1000 blocks.
+
+Rules
+-----
+
+    * a coinbase output may be spent only once the block containing it has
+      120 blocks on top of it (5 on the regression network)
+    * the input script of a coinbase starts with the block height as a
+      script number, which makes every coinbase unique
+    * the output of the first block is unspendable by its script
+
+Pseudocode
+----------
+
+    subsidy(height):
+        halvings = height div HALVING_INTERVAL
+        if halvings >= 64: return 0
+        return INITIAL_SUBSIDY >> halvings
