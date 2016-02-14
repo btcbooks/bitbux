@@ -1,0 +1,56 @@
+Message framing
+===============
+
+Every message on a peer connection is a 24-byte header followed by the
+payload.
+
+    offset  size  field
+    0       4     magic       b1 7b c5 08 (main), b1 7b 7e 57 (regnet)
+    4       12    command     ASCII name, padded with zero bytes
+    16      4     length      uint32, payload size in bytes
+    20      4     checksum    first 4 bytes of SHA-256(SHA-256(payload))
+
+Rules for the receiver
+----------------------
+
+    * wrong magic, or a command that is empty, contains a byte outside
+      0x21..0x7e or has a non-zero byte after the first zero:
+      the connection is closed
+    * length above 4194304 (4 MiB): the connection is closed
+    * checksum mismatch: the message is dropped and counted against the peer
+    * an unknown command with a valid frame is ignored
+
+The checksum of an empty payload is 5d f6 e0 e2.
+
+Commands
+--------
+
+    hello      protocol version, services, time, receiver address, nonce,
+               agent string, best height
+    welcome    (empty) acknowledges a hello
+    ping       uint64 nonce
+    pong       uint64 nonce, echo of the ping
+    getpeers   (empty)
+    peers      count + (time 4, services 8, address 4, port 2 big-endian)
+    have       count + (type 4, hash 32); type 1 transaction, 2 block
+    want       same layout as have; asks for the objects
+    getchain   block locator (count + hashes), stop hash
+    block      a serialized block
+    tx         a serialized transaction
+    getpool    (empty) asks for the hashes of the memory pool
+
+Limits: 50000 entries in have/want, 1000 in peers, 64 hashes in a locator,
+500 hashes in the answer to getchain.
+
+Reassembly pseudocode
+---------------------
+
+    loop:
+        if buffer < 24 bytes: wait
+        parse header without consuming
+        if header invalid: close
+        if length > limit: close
+        if buffer < 24 + length: wait
+        consume 24 + length bytes
+        if checksum differs: penalize, continue
+        dispatch(command, payload)
