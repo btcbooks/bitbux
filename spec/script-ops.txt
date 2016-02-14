@@ -1,0 +1,98 @@
+Script operations
+=================
+
+A script is a byte string executed left to right on a stack of byte
+strings. A second (alternate) stack exists. Numbers are little-endian with
+the sign in the top bit of the last byte, at most 4 bytes as operands,
+shortest form required; zero is the empty string. A value is false when
+all its bytes are zero (a lone sign bit in the last byte counts as zero).
+
+Limits: script 10000 bytes, pushed element 512 bytes, 200 operations above
+0x5f, 512 elements on both stacks together, 16 keys per multi-signature.
+
+Pushes and constants
+--------------------
+    0x00        OP_FALSE        push the empty string
+    0x01-0x4b                   push the next N bytes
+    0x4c        OP_PUSHLEN1     next byte is the length
+    0x4d        OP_PUSHLEN2     next 2 bytes are the length
+    0x4e        OP_PUSHLEN4     next 4 bytes are the length
+    0x4f        OP_NEG1         push -1
+    0x50-0x5f   OP_1 .. OP_16   push 1 .. 16
+
+Flow control
+------------
+    0x60  OP_NOP       nothing
+    0x61  OP_IF        run the branch if the popped value is true
+    0x62  OP_NOTIF     run the branch if the popped value is false
+    0x63  OP_ELSE      switch branch
+    0x64  OP_ENDIF     end the conditional
+    0x65  OP_VERIFY    fail unless the popped value is true
+    0x66  OP_RETURN    fail
+
+Stack
+-----
+    0x70  OP_DUP       a -> a a
+    0x71  OP_DROP      a ->
+    0x72  OP_SWAP      a b -> b a
+    0x73  OP_OVER      a b -> a b a
+    0x74  OP_ROT       a b c -> b c a
+    0x75  OP_PICK      xn .. x0 n -> xn .. x0 xn
+    0x76  OP_ROLL      xn .. x0 n -> .. x0 xn
+    0x77  OP_DEPTH     -> stack size
+    0x78  OP_SIZE      a -> a len(a)
+    0x79  OP_NIP       a b -> b
+    0x7a  OP_TUCK      a b -> b a b
+    0x7b  OP_2DUP      a b -> a b a b
+    0x7c  OP_2DROP     a b ->
+    0x7d  OP_TOALT     move the top to the alternate stack
+    0x7e  OP_FROMALT   move the top of the alternate stack back
+    0x7f  OP_IFDUP     duplicate the top if it is true
+
+Comparison of byte strings
+--------------------------
+    0x80  OP_EQUAL         a b -> (a == b)
+    0x81  OP_EQUALVERIFY   OP_EQUAL then OP_VERIFY
+
+Arithmetic
+----------
+    0x90  OP_ADD       a b -> a + b         0x9a  OP_NUMEQUAL
+    0x91  OP_SUB       a b -> a - b         0x9b  OP_NUMEQUALVERIFY
+    0x92  OP_NEGATE    a -> -a              0x9c  OP_NUMNOTEQUAL
+    0x93  OP_ABS       a -> |a|             0x9d  OP_LESSTHAN       a < b
+    0x94  OP_NOT       a -> (a == 0)        0x9e  OP_GREATERTHAN    a > b
+    0x95  OP_0NOTEQUAL a -> (a != 0)        0x9f  OP_LESSTHANOREQUAL
+    0x96  OP_1ADD      a -> a + 1           0xa0  OP_GREATERTHANOREQUAL
+    0x97  OP_1SUB      a -> a - 1           0xa1  OP_MIN
+    0x98  OP_BOOLAND   a b -> a && b        0xa2  OP_MAX
+    0x99  OP_BOOLOR    a b -> a || b        0xa3  OP_WITHIN  x min max -> min <= x < max
+
+Hashing and signatures
+----------------------
+    0xb0  OP_RIPEMD160          a -> RIPEMD-160(a)
+    0xb1  OP_SHA256             a -> SHA-256(a)
+    0xb2  OP_HASH160            a -> RIPEMD-160(SHA-256(a))
+    0xb3  OP_HASH256            a -> SHA-256(SHA-256(a))
+    0xb4  OP_CHECKSIG           sig pubkey -> bool
+    0xb5  OP_CHECKSIGVERIFY     OP_CHECKSIG then OP_VERIFY
+    0xb6  OP_CHECKMULTISIG      sig1..sigM M pub1..pubN N -> bool
+    0xb7  OP_CHECKMULTISIGVERIFY
+    0xb8  OP_CODESEPARATOR      signatures commit to the script after this point
+
+Every other byte is unassigned and fails when executed.
+
+Standard forms
+--------------
+    pay to key identifier   70 b2 14 <20 bytes> 81 b4
+                            OP_DUP OP_HASH160 <id> OP_EQUALVERIFY OP_CHECKSIG
+                            spent by: <signature> <pubkey>
+    pay to public key       21 <33 bytes> b4
+                            spent by: <signature>
+    data carrier            66 [<data>]      never spendable
+
+A signature in a script is the DER encoding followed by one hash-type
+byte: 1 ALL, 2 NONE, 3 SINGLE, optionally OR 0x80 (only this input).
+
+Verification of an input: the input script must consist of pushes only; it
+is run first, then the output script on the same stack; the result is the
+truth value of the top element.
