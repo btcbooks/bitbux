@@ -1,0 +1,23 @@
+# Local hooks only: the checks are the same shell scripts the analysis
+# workflow runs, so a commit that passes here passes there.
+repos:
+  - repo: local
+    hooks:
+      - id: bitbux-whitespace
+        name: whitespace and line endings
+        entry: sh scripts/check-whitespace.sh
+        language: system
+        pass_filenames: false
+
+      - id: bitbux-lint
+        name: forbidden constructs
+        entry: sh scripts/lint.sh
+        language: system
+        pass_filenames: false
+        files: \.(h|cpp)$
+
+      - id: bitbux-shell-syntax
+        name: shell script syntax
+        entry: sh -n
+        language: system
+        files: \.sh$
