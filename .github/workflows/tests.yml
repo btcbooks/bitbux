@@ -1,0 +1,71 @@
+# Runs the unit tests, then the two-node scenarios.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    name: make check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the sources
+        uses: actions/checkout@v4
+
+      - name: Install the compiler and the libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential autoconf libssl-dev libdb++-dev
+
+      - name: Generate ./configure
+        run: sh ./scripts/bootstrap.sh
+
+      - name: Configure
+        run: ./configure
+
+      - name: Build and run the tests
+        run: make check
+
+  scenarios:
+    name: scenarios
+    runs-on: ubuntu-latest
+    needs: unit
+    timeout-minutes: 30
+    steps:
+      - name: Check out the sources
+        uses: actions/checkout@v4
+
+      - name: Install the compiler and the libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential autoconf libssl-dev libdb++-dev
+
+      - name: Generate ./configure
+        run: sh ./scripts/bootstrap.sh
+
+      - name: Configure
+        run: ./configure
+
+      - name: Build bitbuxd and bitbux
+        run: make
+
+      - name: Run the two-node example
+        run: sh examples/run-two-nodes.sh
+
+      - name: Run every scenario
+        run: |
+          failed=""
+          for scenario in scenarios/*.sh; do
+            case "$scenario" in
+              */lib.sh) continue ;;
+            esac
+            if ! sh "$scenario"; then
+              failed="$failed $scenario"
+            fi
+          done
+          if [ -n "$failed" ]; then
+            echo "failed scenarios:$failed"
+            exit 1
+          fi
+          echo "all scenarios passed"
