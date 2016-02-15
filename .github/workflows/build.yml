@@ -1,0 +1,33 @@
+# Builds the two programs from a clean checkout.
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    name: configure and make
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the sources
+        uses: actions/checkout@v4
+
+      - name: Install the compiler and the libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential autoconf libssl-dev libdb++-dev
+
+      - name: Generate ./configure
+        run: sh ./scripts/bootstrap.sh
+
+      - name: Configure
+        run: ./configure
+
+      - name: Build bitbuxd and bitbux
+        run: make
+
+      - name: Show what was built
+        run: |
+          ls -l bitbuxd bitbux
+          ./bitbuxd -help || true
