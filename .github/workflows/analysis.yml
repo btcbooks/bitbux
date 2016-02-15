@@ -1,0 +1,56 @@
+# Static checks: cppcheck over the modules, the lint rules and the
+# whitespace rules.
+name: analysis
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  cppcheck:
+    name: cppcheck
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the sources
+        uses: actions/checkout@v4
+
+      - name: Install cppcheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cppcheck
+
+      - name: Run cppcheck
+        run: |
+          includes=""
+          for dir in modules/*/include; do
+            includes="$includes -I $dir"
+          done
+          cppcheck --language=c++ --std=c++03 \
+            --enable=warning,performance,portability \
+            --inline-suppr \
+            --suppressions-list=analysis/cppcheck-suppressions.txt \
+            --error-exitcode=1 \
+            --quiet \
+            $includes \
+            modules
+
+  lint:
+    name: lint and whitespace
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the sources
+        uses: actions/checkout@v4
+
+      - name: Forbidden constructs
+        run: sh scripts/lint.sh
+
+      - name: Whitespace
+        run: sh scripts/check-whitespace.sh
+
+      - name: Shell syntax
+        run: |
+          for script in scripts/*.sh scenarios/*.sh examples/*.sh analysis/*.sh; do
+            if [ -f "$script" ]; then
+              sh -n "$script"
+            fi
+          done
