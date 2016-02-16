@@ -1,0 +1,14 @@
+# Written by ./configure from config.mk.in; included by the Makefile.
+
+CXX = @CXX@
+AR = @AR@
+CXXFLAGS = @CXXFLAGS@
+CPPFLAGS = @CPPFLAGS@
+LDFLAGS = @LDFLAGS@
+LIBS = @LIBS@
+BDB_LIBS = @BDB_LIBS@
+SSL_LIBS = @SSL_LIBS@
+THREAD_LIBS = @THREAD_LIBS@
+prefix = @prefix@
+exec_prefix = @exec_prefix@
+bindir = @bindir@
