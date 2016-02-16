@@ -1,0 +1,16 @@
+Bitbux is distributed under the terms of the MIT license. The full text is
+in the file LICENSE in this directory.
+
+    Copyright (c) 2026 The Bitbux developers
+
+The software links against two libraries that carry their own terms:
+
+    OpenSSL        cryptographic primitives (libcrypto)
+    Berkeley DB    transactional key/value storage (C++ interface)
+
+Neither library is included in this distribution. Anyone who distributes
+binaries built from this tree is responsible for meeting the terms of the
+libraries those binaries are linked with.
+
+The files under data/fixtures are test data generated for this project and
+are covered by the same license as the source code.
