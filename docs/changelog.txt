@@ -9,3 +9,4 @@ development log
 2023-08-04  document the script cache
 2023-07-31  guard the timeouts
 2023-08-14  rework the fee estimate
+2023-08-24  document the retry budget
