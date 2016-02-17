@@ -4,3 +4,4 @@ development log
 2023-06-29  move the backup path
 2023-07-11  drop the index write
 2023-07-07  move the digest check
+2023-07-14  document the header parser
