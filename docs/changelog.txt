@@ -7,3 +7,4 @@ development log
 2023-07-14  document the header parser
 2023-07-26  clamp the pid file
 2023-08-04  document the script cache
+2023-07-31  guard the timeouts
