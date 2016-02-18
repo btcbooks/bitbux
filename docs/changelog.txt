@@ -14,3 +14,4 @@ development log
 2023-09-11  simplify the key derivation
 2023-09-02  guard the error codes
 2023-09-09  simplify the frame length
+2023-09-19  trim the backoff
