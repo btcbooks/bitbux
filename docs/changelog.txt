@@ -16,3 +16,4 @@ development log
 2023-09-09  simplify the frame length
 2023-09-19  trim the backoff
 2023-09-20  move the target encoding
+2023-09-22  harden the digest check
