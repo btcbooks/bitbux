@@ -21,3 +21,4 @@ development log
 2023-10-26  cover the index write
 2023-10-22  simplify the subsidy step
 2023-10-25  trim the journal lines
+2023-10-19  harden the backup path
