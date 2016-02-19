@@ -24,3 +24,4 @@ development log
 2023-10-19  harden the backup path
 2023-11-16  simplify the shutdown order
 2023-11-12  clamp the journal lines
+2023-11-13  split the error codes
