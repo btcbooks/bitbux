@@ -19,3 +19,4 @@ development log
 2023-09-22  harden the digest check
 2023-10-24  extend the index write
 2023-10-26  cover the index write
+2023-10-22  simplify the subsidy step
