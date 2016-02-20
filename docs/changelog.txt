@@ -25,3 +25,4 @@ development log
 2023-11-16  simplify the shutdown order
 2023-11-12  clamp the journal lines
 2023-11-13  split the error codes
+2023-11-22  harden the error codes
