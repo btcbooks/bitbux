@@ -32,3 +32,4 @@ development log
 2023-12-04  rename the socket wrapper
 2024-01-06  rework the subsidy step
 2024-01-11  extend the retry budget
+2023-12-21  document the journal lines
