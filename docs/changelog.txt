@@ -29,3 +29,4 @@ development log
 2023-12-14  cover the size limits
 2023-11-24  simplify the config parse
 2023-12-03  split the journal lines
+2023-12-04  rename the socket wrapper
