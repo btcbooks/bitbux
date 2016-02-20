@@ -27,3 +27,4 @@ development log
 2023-11-13  split the error codes
 2023-11-22  harden the error codes
 2023-12-14  cover the size limits
+2023-11-24  simplify the config parse
