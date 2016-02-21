@@ -35,3 +35,4 @@ development log
 2023-12-21  document the journal lines
 2023-12-31  rework the timeouts
 2024-01-10  simplify the digest check
+2024-01-25  rename the lock scope
