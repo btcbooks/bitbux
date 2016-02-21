@@ -37,3 +37,4 @@ development log
 2024-01-10  simplify the digest check
 2024-01-25  rename the lock scope
 2024-01-19  clamp the checksum
+2024-01-26  fix the thread pool
