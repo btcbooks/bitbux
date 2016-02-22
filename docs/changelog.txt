@@ -46,3 +46,4 @@ development log
 2024-03-10  fix the retry budget
 2024-03-25  simplify the key derivation
 2024-03-03  document the thread pool
+2024-03-13  clamp the frame length
