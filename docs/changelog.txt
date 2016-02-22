@@ -45,3 +45,4 @@ development log
 2024-03-14  rename the header parser
 2024-03-10  fix the retry budget
 2024-03-25  simplify the key derivation
+2024-03-03  document the thread pool
