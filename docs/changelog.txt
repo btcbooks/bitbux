@@ -40,3 +40,4 @@ development log
 2024-01-26  fix the thread pool
 2024-02-09  rework the socket wrapper
 2024-02-07  cover the backoff
+2024-02-07  split the size limits
