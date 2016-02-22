@@ -44,3 +44,4 @@ development log
 2024-03-02  harden the frame length
 2024-03-14  rename the header parser
 2024-03-10  fix the retry budget
+2024-03-25  simplify the key derivation
