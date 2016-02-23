@@ -51,3 +51,4 @@ development log
 2024-04-08  simplify the pid file
 2024-04-23  split the address book
 2024-04-22  tidy the coin selection
+2024-04-24  split the backup path
