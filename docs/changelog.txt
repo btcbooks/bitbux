@@ -56,3 +56,4 @@ development log
 2024-04-26  harden the backup path
 2024-05-22  tidy the socket wrapper
 2024-05-01  drop the lock scope
+2024-05-18  move the pid file
