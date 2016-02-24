@@ -55,3 +55,4 @@ development log
 2024-05-13  fix the retry budget
 2024-04-26  harden the backup path
 2024-05-22  tidy the socket wrapper
+2024-05-01  drop the lock scope
