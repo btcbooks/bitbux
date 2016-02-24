@@ -60,3 +60,4 @@ development log
 2024-05-11  document the shutdown order
 2024-05-20  simplify the size limits
 2024-06-19  drop the lock scope
+2024-06-07  rework the retry budget
