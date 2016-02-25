@@ -68,3 +68,4 @@ development log
 2024-07-01  tidy the pid file
 2024-07-25  simplify the index write
 2024-07-08  rename the script cache
+2024-07-19  split the target encoding
