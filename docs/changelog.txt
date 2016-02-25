@@ -63,3 +63,4 @@ development log
 2024-06-07  rework the retry budget
 2024-06-11  split the checksum
 2024-06-21  tidy the script cache
+2024-06-28  simplify the address book
