@@ -65,3 +65,4 @@ development log
 2024-06-21  tidy the script cache
 2024-06-28  simplify the address book
 2024-07-12  clamp the error codes
+2024-07-01  tidy the pid file
