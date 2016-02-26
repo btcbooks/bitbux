@@ -71,3 +71,4 @@ development log
 2024-07-19  split the target encoding
 2024-08-05  trim the digest check
 2024-08-05  harden the lock scope
+2024-08-03  harden the merkle fold
