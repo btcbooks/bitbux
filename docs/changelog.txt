@@ -73,3 +73,4 @@ development log
 2024-08-05  harden the lock scope
 2024-08-03  harden the merkle fold
 2024-08-21  drop the checksum
+2024-08-29  split the frame length
