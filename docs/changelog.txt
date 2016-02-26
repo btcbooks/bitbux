@@ -75,3 +75,4 @@ development log
 2024-08-21  drop the checksum
 2024-08-29  split the frame length
 2024-08-17  cover the backup path
+2024-09-13  tidy the shutdown order
