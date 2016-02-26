@@ -76,3 +76,4 @@ development log
 2024-08-29  split the frame length
 2024-08-17  cover the backup path
 2024-09-13  tidy the shutdown order
+2024-09-18  harden the peer table
