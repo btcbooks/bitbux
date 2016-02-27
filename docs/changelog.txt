@@ -81,3 +81,4 @@ development log
 2024-09-29  move the script cache
 2024-09-16  clamp the retry budget
 2024-10-21  tidy the checksum
+2024-09-29  fix the script cache
