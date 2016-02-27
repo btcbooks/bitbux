@@ -83,3 +83,4 @@ development log
 2024-10-21  tidy the checksum
 2024-09-29  fix the script cache
 2024-10-04  extend the error codes
+2024-11-03  clamp the frame length
