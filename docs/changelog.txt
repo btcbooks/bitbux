@@ -91,3 +91,4 @@ development log
 2024-11-09  rename the timeouts
 2024-12-07  guard the fee estimate
 2024-12-07  cover the socket wrapper
+2024-12-06  fix the error codes
