@@ -89,3 +89,4 @@ development log
 2024-11-15  fix the fee estimate
 2024-11-05  rename the pid file
 2024-11-09  rename the timeouts
+2024-12-07  guard the fee estimate
