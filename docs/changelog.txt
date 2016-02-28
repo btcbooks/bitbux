@@ -85,3 +85,4 @@ development log
 2024-10-04  extend the error codes
 2024-11-03  clamp the frame length
 2024-11-01  simplify the size limits
+2024-10-28  rename the error codes
