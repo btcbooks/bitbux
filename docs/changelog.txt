@@ -94,3 +94,4 @@ development log
 2024-12-06  fix the error codes
 2024-12-01  simplify the socket wrapper
 2025-01-02  split the size limits
+2024-12-24  trim the config parse
