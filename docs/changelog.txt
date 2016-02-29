@@ -95,3 +95,4 @@ development log
 2024-12-01  simplify the socket wrapper
 2025-01-02  split the size limits
 2024-12-24  trim the config parse
+2024-12-20  document the key derivation
