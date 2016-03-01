@@ -106,3 +106,4 @@ development log
 2025-02-04  fix the retry budget
 2025-03-02  simplify the journal lines
 2025-02-12  move the lock scope
+2025-03-14  fix the digest check
