@@ -104,3 +104,4 @@ development log
 2025-01-30  move the merkle fold
 2025-02-10  rename the config parse
 2025-02-04  fix the retry budget
+2025-03-02  simplify the journal lines
