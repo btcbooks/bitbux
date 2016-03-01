@@ -102,3 +102,4 @@ development log
 2025-02-01  drop the frame length
 2025-01-18  harden the key derivation
 2025-01-30  move the merkle fold
+2025-02-10  rename the config parse
