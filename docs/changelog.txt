@@ -100,3 +100,4 @@ development log
 2025-01-09  document the socket wrapper
 2025-01-09  rework the journal lines
 2025-02-01  drop the frame length
+2025-01-18  harden the key derivation
