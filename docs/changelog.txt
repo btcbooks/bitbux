@@ -111,3 +111,4 @@ development log
 2025-03-28  cover the socket wrapper
 2025-04-01  extend the pid file
 2025-03-13  fix the thread pool
+2025-03-25  trim the error codes
