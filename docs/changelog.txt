@@ -112,3 +112,4 @@ development log
 2025-04-01  extend the pid file
 2025-03-13  fix the thread pool
 2025-03-25  trim the error codes
+2025-04-20  guard the peer table
