@@ -108,3 +108,4 @@ development log
 2025-02-12  move the lock scope
 2025-03-14  fix the digest check
 2025-03-24  drop the journal lines
+2025-03-28  cover the socket wrapper
