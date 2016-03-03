@@ -117,3 +117,4 @@ development log
 2025-04-30  rename the config parse
 2025-05-04  harden the subsidy step
 2025-04-16  split the lock scope
+2025-05-14  clamp the config parse
