@@ -119,3 +119,4 @@ development log
 2025-04-16  split the lock scope
 2025-05-14  clamp the config parse
 2025-04-29  harden the config parse
+2025-05-20  rework the fee estimate
