@@ -128,3 +128,4 @@ development log
 2025-06-26  split the config parse
 2025-06-18  harden the cursor loop
 2025-07-14  harden the backup path
+2025-06-24  tidy the error codes
