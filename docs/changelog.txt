@@ -125,3 +125,4 @@ development log
 2025-06-15  trim the merkle fold
 2025-06-14  harden the socket wrapper
 2025-06-11  guard the subsidy step
+2025-06-26  split the config parse
