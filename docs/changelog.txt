@@ -122,3 +122,4 @@ development log
 2025-05-20  rework the fee estimate
 2025-05-23  trim the journal lines
 2025-05-22  cover the backoff
+2025-06-15  trim the merkle fold
