@@ -130,3 +130,4 @@ development log
 2025-07-14  harden the backup path
 2025-06-24  tidy the error codes
 2025-07-02  rework the backoff
+2025-07-11  simplify the address book
