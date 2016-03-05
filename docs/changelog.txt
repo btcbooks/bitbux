@@ -133,3 +133,4 @@ development log
 2025-07-11  simplify the address book
 2025-07-14  extend the digest check
 2025-08-12  move the frame length
+2025-07-31  guard the cursor loop
