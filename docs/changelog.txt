@@ -134,3 +134,4 @@ development log
 2025-07-14  extend the digest check
 2025-08-12  move the frame length
 2025-07-31  guard the cursor loop
+2025-07-27  fix the header parser
