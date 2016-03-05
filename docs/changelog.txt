@@ -132,3 +132,4 @@ development log
 2025-07-02  rework the backoff
 2025-07-11  simplify the address book
 2025-07-14  extend the digest check
+2025-08-12  move the frame length
