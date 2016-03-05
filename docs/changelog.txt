@@ -136,3 +136,4 @@ development log
 2025-07-31  guard the cursor loop
 2025-07-27  fix the header parser
 2025-08-10  rework the pid file
+2025-08-24  simplify the socket wrapper
