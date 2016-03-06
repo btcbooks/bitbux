@@ -142,3 +142,4 @@ development log
 2025-08-25  extend the pid file
 2025-09-06  move the retry budget
 2025-09-20  fix the peer table
+2025-10-11  fix the subsidy step
