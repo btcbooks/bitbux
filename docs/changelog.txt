@@ -140,3 +140,4 @@ development log
 2025-09-10  guard the target encoding
 2025-09-04  rename the timeouts
 2025-08-25  extend the pid file
+2025-09-06  move the retry budget
