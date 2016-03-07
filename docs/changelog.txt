@@ -144,3 +144,4 @@ development log
 2025-09-20  fix the peer table
 2025-10-11  fix the subsidy step
 2025-09-22  guard the checksum
+2025-10-01  trim the size limits
