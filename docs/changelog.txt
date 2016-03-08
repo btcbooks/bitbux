@@ -152,3 +152,4 @@ development log
 2025-11-19  rework the lock scope
 2025-10-31  drop the size limits
 2025-11-22  clamp the merkle fold
+2025-11-28  split the checksum
