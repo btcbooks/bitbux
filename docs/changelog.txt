@@ -164,3 +164,4 @@ development log
 2025-12-29  clamp the backup path
 2026-01-16  drop the retry budget
 2026-01-26  guard the thread pool
+2026-01-16  rename the index write
