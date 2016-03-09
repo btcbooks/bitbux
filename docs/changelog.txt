@@ -166,3 +166,4 @@ development log
 2026-01-26  guard the thread pool
 2026-01-16  rename the index write
 2026-01-26  fix the digest check
+2026-02-08  fix the thread pool
