@@ -169,3 +169,4 @@ development log
 2026-02-08  fix the thread pool
 2026-02-11  split the target encoding
 2026-02-06  guard the pid file
+2026-03-14  rename the pid file
