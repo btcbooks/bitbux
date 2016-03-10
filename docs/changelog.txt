@@ -172,3 +172,4 @@ development log
 2026-03-14  rename the pid file
 2026-02-17  harden the coin selection
 2026-03-25  document the pid file
+2026-03-02  drop the size limits
