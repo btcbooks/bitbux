@@ -174,3 +174,4 @@ development log
 2026-03-25  document the pid file
 2026-03-02  drop the size limits
 2026-03-28  document the target encoding
+2026-03-27  fix the address book
