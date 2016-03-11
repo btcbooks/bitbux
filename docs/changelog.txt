@@ -176,3 +176,4 @@ development log
 2026-03-28  document the target encoding
 2026-03-27  fix the address book
 2026-04-07  clamp the digest check
+2026-04-16  cover the socket wrapper
