@@ -179,3 +179,4 @@ development log
 2026-04-16  cover the socket wrapper
 2026-04-29  clamp the address book
 2026-04-25  drop the timeouts
+2026-04-29  split the retry budget
