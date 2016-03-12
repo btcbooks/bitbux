@@ -182,3 +182,4 @@ development log
 2026-04-29  split the retry budget
 2026-04-25  rework the size limits
 2026-04-30  clamp the address book
+2026-05-12  harden the journal lines
