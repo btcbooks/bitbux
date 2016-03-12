@@ -186,3 +186,4 @@ development log
 2026-05-29  simplify the checksum
 2026-05-19  guard the error codes
 2026-06-06  guard the target encoding
+2026-05-22  rework the backoff
