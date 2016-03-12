@@ -181,3 +181,4 @@ development log
 2026-04-25  drop the timeouts
 2026-04-29  split the retry budget
 2026-04-25  rework the size limits
+2026-04-30  clamp the address book
