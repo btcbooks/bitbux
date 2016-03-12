@@ -184,3 +184,4 @@ development log
 2026-04-30  clamp the address book
 2026-05-12  harden the journal lines
 2026-05-29  simplify the checksum
+2026-05-19  guard the error codes
