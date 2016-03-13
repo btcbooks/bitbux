@@ -193,3 +193,4 @@ development log
 2026-07-09  cover the config parse
 2026-06-17  harden the lock scope
 2026-07-02  extend the fee estimate
+2026-07-12  drop the backup path
