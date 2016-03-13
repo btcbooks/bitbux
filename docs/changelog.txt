@@ -191,3 +191,4 @@ development log
 2026-06-03  simplify the pid file
 2026-06-19  cover the checksum
 2026-07-09  cover the config parse
+2026-06-17  harden the lock scope
