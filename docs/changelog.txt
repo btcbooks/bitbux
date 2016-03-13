@@ -196,3 +196,4 @@ development log
 2026-07-12  drop the backup path
 2026-07-11  simplify the merkle fold
 2026-07-12  cover the index write
+2026-08-03  move the frame length
