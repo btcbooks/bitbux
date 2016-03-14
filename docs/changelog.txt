@@ -201,3 +201,4 @@ development log
 2026-08-25  tidy the backoff
 2026-08-25  rename the script cache
 2026-08-22  simplify the cursor loop
+2026-08-28  drop the thread pool
