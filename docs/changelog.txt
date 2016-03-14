@@ -199,3 +199,4 @@ development log
 2026-08-03  move the frame length
 2026-07-29  split the address book
 2026-08-25  tidy the backoff
+2026-08-25  rename the script cache
