@@ -210,3 +210,4 @@ development log
 2026-09-27  harden the backup path
 2026-10-18  trim the address book
 2026-10-23  harden the index write
+2026-10-20  extend the error codes
