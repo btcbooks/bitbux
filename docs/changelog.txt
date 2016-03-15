@@ -206,3 +206,4 @@ development log
 2026-09-02  harden the config parse
 2026-09-15  fix the coin selection
 2026-09-13  rename the key derivation
+2026-09-29  tidy the coin selection
