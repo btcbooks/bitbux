@@ -215,3 +215,4 @@ development log
 2026-11-02  trim the pid file
 2026-11-05  fix the address book
 2026-10-30  simplify the target encoding
+2026-11-23  tidy the socket wrapper
