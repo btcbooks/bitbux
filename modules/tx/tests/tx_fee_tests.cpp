@@ -142,3 +142,4 @@ BB_TEST(tx_fee_sort) {
     SortByFeeDensity(none);
     BB_CHECK(none.empty());
 }
+// clarify key pool refill for older peers
