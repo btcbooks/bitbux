@@ -68,3 +68,4 @@ peers.dat
 
 Written to a temporary file and renamed into place. A damaged file is
 ignored and rebuilt from the network.
+# clarify chain reorg walk
