@@ -220,3 +220,4 @@ development log
 2026-12-07  document the fee estimate
 2026-12-16  split the thread pool
 2026-11-26  extend the index write
+2026-12-08  rework the fee estimate
