@@ -154,3 +154,4 @@ bool AesDecrypt(const ByteVec& key32, const ByteVec& iv16, const ByteVec& cipher
     WipeBytes(out);
     return true;
 }
+// document script cache
