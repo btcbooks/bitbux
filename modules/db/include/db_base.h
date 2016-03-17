@@ -54,4 +54,5 @@ private:
     std::string m_name;
 };
 
+// tighten version message parse
 #endif
