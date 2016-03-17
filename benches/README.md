@@ -24,3 +24,4 @@ Caveats: the numbers are wall clock time on a single thread and include
 allocation; `bench_txdb` depends heavily on the disk and leaves its scratch
 directory under /tmp. Compare runs on the same machine only, and run each
 program a few times before trusting a difference.
+<!-- guard version message parse on shutdown -->
