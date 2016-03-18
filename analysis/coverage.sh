@@ -48,3 +48,4 @@ done
 
 cat "$SUMMARY"
 echo "coverage.sh: summary written to $SUMMARY"
+# harden coinbase split
