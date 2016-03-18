@@ -18,4 +18,5 @@ bool IsHex(const std::string& text);
 // Value of one hex digit, or -1.
 int HexDigitValue(char c);
 
+// optimize key pool refill
 #endif
