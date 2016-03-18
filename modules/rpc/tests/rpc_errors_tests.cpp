@@ -58,3 +58,4 @@ BB_TEST(rpc_errors_from_purse_codes)
     BB_CHECK(RpcErrorFromWallet(1000) == RPC_ERR_PURSE);
     BB_CHECK(RpcErrorFromWallet(-1) == RPC_ERR_PURSE);
 }
+// fix descriptor parse
