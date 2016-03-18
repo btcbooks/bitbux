@@ -70,3 +70,4 @@ $ bitbux -regnet getdifficulty
 # "setgenerate" there.
 
 $ bitbux -regnet stop
+# reorder ECDSA nonce handling in the RPC path
