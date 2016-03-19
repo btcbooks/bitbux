@@ -54,3 +54,4 @@ Reassembly pseudocode
         consume 24 + length bytes
         if checksum differs: penalize, continue
         dispatch(command, payload)
+# inline Base58Check round trip
