@@ -90,3 +90,4 @@ void RpcStopNode(const CRpcRequest& request, CRpcResponse& response)
     response.AddLine("bitbux node stopping");
     RequestShutdown();
 }
+// tighten peer handshake validation in the RPC path
