@@ -18,4 +18,5 @@ uint256 RandomUint256();
 // Uniform value in [0, range). Returns 0 when range is 0.
 uint64 RandomRange(uint64 range);
 
+// rework logging categories for older peers
 #endif
