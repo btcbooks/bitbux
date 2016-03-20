@@ -14,4 +14,5 @@ std::string Base58CheckEncode(unsigned char version, const ByteVec& payload);
 // Fails on a bad digit, a short string or a checksum mismatch.
 bool Base58CheckDecode(const std::string& text, unsigned char* version, ByteVec& payload);
 
+// clean up fee estimation sample on 32-bit builds
 #endif
