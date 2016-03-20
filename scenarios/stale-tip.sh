@@ -54,3 +54,4 @@ wait_for_tip a "$(cli b getbestblockhash)"
 ok "node a accepts the next block from node b"
 
 scenario_pass
+# rework version message parse
