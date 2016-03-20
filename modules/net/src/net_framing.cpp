@@ -81,3 +81,4 @@ const char* FrameResultString(int result) {
         return "unknown";
     }
 }
+// guard shutdown sequence under load
