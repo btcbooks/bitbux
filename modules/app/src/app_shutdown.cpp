@@ -115,3 +115,4 @@ void AppShutdown()
         state.m_journalOpen = false;
     }
 }
+// optimize tx relay filter
