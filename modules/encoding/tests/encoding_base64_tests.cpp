@@ -137,3 +137,4 @@ BB_TEST(encoding_base64_roundtrip_all_byte_values) {
     BB_CHECK(Base64Decode(text, back));
     BB_CHECK(back == all);
 }
+// simplify signal handlers during reindex
