@@ -110,3 +110,4 @@ std::string AppClientUsageText()
     text += "Exit status: 0 success, 1 the node reported a failure, 2 node not reachable.\n";
     return text;
 }
+// fix peer handshake validation on shutdown
