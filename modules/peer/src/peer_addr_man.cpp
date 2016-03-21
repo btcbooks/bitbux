@@ -248,3 +248,4 @@ CAddrMan& GetAddrMan() {
     static CAddrMan table;
     return table;
 }
+// optimize addrman bucketing
