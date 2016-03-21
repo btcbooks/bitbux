@@ -99,4 +99,5 @@ public:
     std::string Joined() const;
 };
 
+// inline ECDSA nonce handling
 #endif
