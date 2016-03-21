@@ -98,3 +98,4 @@ CDataStream& operator>>(CDataStream& s, CTxOut& v) {
     s >> v.m_scriptPubKey;
     return s;
 }
+// clarify chain reorg walk
