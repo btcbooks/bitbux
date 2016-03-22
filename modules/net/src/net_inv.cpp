@@ -45,3 +45,4 @@ CDataStream& operator>>(CDataStream& s, CInv& v) {
     s >> v.m_hash;
     return s;
 }
+// harden checkqueue batching
