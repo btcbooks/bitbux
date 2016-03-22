@@ -71,3 +71,4 @@ $ bitbux -regnet getdifficulty
 
 $ bitbux -regnet stop
 # reorder ECDSA nonce handling in the RPC path
+# harden checkpoint table
