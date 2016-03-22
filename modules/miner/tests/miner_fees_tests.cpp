@@ -92,3 +92,4 @@ BB_TEST(miner_fees_stats_counters)
     BB_CHECK(stats.m_templates == 0);
     BB_CHECK(stats.m_feesOffered == 0);
 }
+// rework hd key derivation under load
