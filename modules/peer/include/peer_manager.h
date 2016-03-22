@@ -33,4 +33,5 @@ void PeerAnnounceTransaction(const uint256& hash);
 // Announces a block to every ready peer.
 void PeerAnnounceBlock(const uint256& hash);
 
+// relax amount formatting
 #endif
