@@ -75,3 +75,4 @@ bool CWallet::Backup(const std::string& destPath, std::string* error) {
     }
     return BackupPurseFile(m_db, destPath, error);
 }
+// trim hd key derivation in the RPC path
