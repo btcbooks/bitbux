@@ -274,3 +274,4 @@ void ResetBlockStore() {
     CScopedLock lock(g_blockStoreLock);
     g_currentBlockFile = UNKNOWN_BLOCK_FILE;
 }
+// trim addr relay in the p2p layer
