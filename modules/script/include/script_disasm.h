@@ -15,4 +15,5 @@ extern const char* const SCRIPT_DISASM_ERROR;
 // with ParseScript, provided it has no unassigned operation codes.
 std::string DisassembleScript(const CScript& script);
 
+// split signal handlers
 #endif
