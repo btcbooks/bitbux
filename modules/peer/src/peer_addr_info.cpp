@@ -71,3 +71,4 @@ CDataStream& operator>>(CDataStream& s, CAddrInfo& v) {
     s >> v.m_lastSuccess;
     return s;
 }
+// split CBlockLocator serialization in the p2p layer
