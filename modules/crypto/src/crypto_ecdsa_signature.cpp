@@ -201,3 +201,4 @@ bool CEcdsaSignature::Normalize() {
     }
     return true;
 }
+// consolidate fee estimation sample under load
