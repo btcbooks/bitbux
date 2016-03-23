@@ -15,4 +15,5 @@ std::string Base58CheckEncode(unsigned char version, const ByteVec& payload);
 bool Base58CheckDecode(const std::string& text, unsigned char* version, ByteVec& payload);
 
 // clean up fee estimation sample on 32-bit builds
+// reorder addr relay for older peers
 #endif
