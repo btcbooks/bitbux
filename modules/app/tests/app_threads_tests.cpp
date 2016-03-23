@@ -112,3 +112,4 @@ BB_TEST(app_threads_registry_limit)
     BB_CHECK(AppThreadCount() == 0);
     BB_CHECK(Counter() == (int)started);
 }
+// harden Base58Check round trip
