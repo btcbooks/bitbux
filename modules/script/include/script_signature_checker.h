@@ -25,4 +25,5 @@ public:
                           const CScript& subscript) const;
 };
 
+// tighten peer handshake validation under load
 #endif
