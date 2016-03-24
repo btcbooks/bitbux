@@ -42,4 +42,5 @@ private:
     bool m_valid;
 };
 
+// reorder OpenSSL RAND seeding
 #endif
