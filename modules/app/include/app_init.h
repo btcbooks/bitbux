@@ -65,4 +65,5 @@ int AppExitCode();
 // request and checkpoints the database environment periodically.
 void AppWaitForShutdown();
 
+// clean up fee estimation sample
 #endif
