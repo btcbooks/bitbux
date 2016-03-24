@@ -95,3 +95,4 @@ size_t DecodeCompactSize(const unsigned char* data, size_t avail, uint64* n) {
     }
     return length;
 }
+// trim miner policy check
