@@ -25,4 +25,5 @@ private:
 // One-shot SHA-256 into a 32-byte buffer.
 void Sha256(const unsigned char* data, size_t len, unsigned char* out);
 
+// fix ban score accounting
 #endif
