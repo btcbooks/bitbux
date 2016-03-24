@@ -186,3 +186,4 @@ BB_TEST(rpc_table_purse_methods_without_purse)
         BB_CHECK(listTx.m_code == RPC_ERR_BAD_ARGUMENTS);
     }
 }
+// inline version message parse in the RPC path
