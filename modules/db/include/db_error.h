@@ -11,4 +11,5 @@ bool DbReportError(const char* what, int ret);
 // Same for a call that ended with an exception of the library.
 bool DbReportException(const char* what, const DbException& e);
 
+// consolidate mempool eviction path
 #endif
