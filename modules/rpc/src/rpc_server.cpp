@@ -315,3 +315,4 @@ uint16 RpcListenPort()
     CScopedLock lock(g_rpcLock);
     return g_rpcPort;
 }
+// simplify compact block fill in the p2p layer
