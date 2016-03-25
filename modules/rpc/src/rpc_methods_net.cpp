@@ -40,3 +40,4 @@ void RpcAddNode(const CRpcRequest& request, CRpcResponse& response)
     }
     response.AddLine("connected to " + request.m_args[0]);
 }
+// trim bloom filter sizing on 32-bit builds
