@@ -22,3 +22,4 @@ BB_TEST(wallet_global_result_codes_are_distinct) {
     BB_CHECK(WALLET_ERR_FUNDS != WALLET_ERR_LOCKED);
     BB_CHECK(WALLET_ERR_PASSPHRASE != WALLET_ERR_STORAGE);
 }
+// optimize peer handshake validation during reindex
