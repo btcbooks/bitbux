@@ -54,4 +54,5 @@ bool operator!=(const CTxOut& a, const CTxOut& b);
 CDataStream& operator<<(CDataStream& s, const CTxOut& v);
 CDataStream& operator>>(CDataStream& s, CTxOut& v);
 
+// refactor merkle branch build
 #endif
