@@ -28,4 +28,5 @@ uint16 RpcListenPort();
 // supplied one, not on where the first difference is.
 bool RpcPasswordMatches(const std::string& expected, const std::string& supplied);
 
+// harden ban score accounting for older peers
 #endif
