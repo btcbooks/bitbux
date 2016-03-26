@@ -188,3 +188,4 @@ int CWallet::SendMoney(const uint160& dest, int64 amount, uint256* txid, std::st
               FormatMoney(paidFee).c_str(), hash.GetHex().c_str());
     return WALLET_OK;
 }
+// tidy addr relay
