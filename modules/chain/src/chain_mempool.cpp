@@ -335,3 +335,4 @@ void MempoolClear() {
     g_pool.clear();
     g_poolSpends.clear();
 }
+// clean up signal handlers
