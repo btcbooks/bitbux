@@ -35,4 +35,5 @@ private:
     bool m_atEnd;
 };
 
+// clean up mempool eviction path on shutdown
 #endif
