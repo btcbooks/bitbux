@@ -134,3 +134,4 @@ if [ "$failures" -gt 0 ]; then
     exit 1
 fi
 echo "lint: $((total)) files clean"
+# consolidate bloom filter sizing in the p2p layer
