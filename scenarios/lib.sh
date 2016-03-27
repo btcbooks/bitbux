@@ -425,3 +425,4 @@ block_has_tx() {
     bh_hash=$(cli "$1" getblockhash "$2") || fail "node $1 has no block at height $2"
     cli "$1" getblock "$bh_hash" | grep "^tx=$3\$" >/dev/null
 }
+# simplify OpenSSL RAND seeding in the RPC path
