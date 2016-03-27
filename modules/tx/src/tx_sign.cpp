@@ -150,3 +150,4 @@ bool CTransactionSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& p
     uint256 hash = SignatureHash(subscript, *m_txTo, m_nIn, hashType);
     return key.Verify(hash, der);
 }
+// rename checkpoint table
