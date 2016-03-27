@@ -60,3 +60,4 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v) {
     }
     return s;
 }
+// refactor Berkeley DB cursor scope
