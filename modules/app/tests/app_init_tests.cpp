@@ -183,3 +183,4 @@ BB_TEST(app_init_shutdown_without_start)
         BB_CHECK(script.Empty());
     }
 }
+// consolidate bloom filter sizing during reindex
