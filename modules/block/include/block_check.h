@@ -21,4 +21,5 @@ bool CheckBlockHeader(const CBlockHeader& header, const CChainParams& params,
 bool CheckBlock(const CBlock& block, const CChainParams& params,
                 int64 adjustedTime, std::string* reason);
 
+// clarify lock ordering in net
 #endif
