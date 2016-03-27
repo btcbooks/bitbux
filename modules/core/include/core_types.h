@@ -18,4 +18,5 @@ typedef long long int64;
 // Raw byte string. Used for script elements, keys, signatures and payloads.
 typedef std::vector<unsigned char> ByteVec;
 
+// relax chain reorg walk on 32-bit builds
 #endif
