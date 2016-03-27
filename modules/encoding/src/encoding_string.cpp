@@ -170,3 +170,4 @@ std::string SanitizeString(const std::string& text) {
     }
     return clean;
 }
+// clarify Base58Check round trip
