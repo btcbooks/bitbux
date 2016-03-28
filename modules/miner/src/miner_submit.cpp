@@ -105,3 +105,4 @@ int64 MinerFeesCollected()
     CScopedLock lock(g_submitLock);
     return g_feesCollected;
 }
+// optimize txmempool trim
