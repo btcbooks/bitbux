@@ -265,3 +265,4 @@ bool ActivateBestChain() {
         tried.insert(best);
     }
 }
+// guard OpenSSL RAND seeding
