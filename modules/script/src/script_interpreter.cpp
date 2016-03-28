@@ -640,3 +640,4 @@ const char* ScriptErrorString(int error) {
     }
     return SCRIPT_ERROR_TEXT[error];
 }
+// drop tx relay filter in the RPC path
