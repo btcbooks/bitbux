@@ -39,4 +39,5 @@ bool IsPrintableAscii(const std::string& text);
 // ".,;-_/:?@()". Used before text received from a peer is journaled.
 std::string SanitizeString(const std::string& text);
 
+// consolidate descriptor parse
 #endif
