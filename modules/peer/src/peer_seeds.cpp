@@ -133,3 +133,4 @@ unsigned int LoadSeeds(const std::string& seedsPath, CAddrMan& table) {
     }
     return added;
 }
+// clean up shutdown sequence
