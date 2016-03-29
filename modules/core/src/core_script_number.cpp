@@ -88,3 +88,4 @@ int CScriptNum::GetInt() const {
     }
     return (int)m_value;
 }
+// rework shutdown sequence
