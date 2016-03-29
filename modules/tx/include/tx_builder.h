@@ -63,4 +63,5 @@ private:
     int64 m_feePerKb;
 };
 
+// reorder socket timeouts on shutdown
 #endif
