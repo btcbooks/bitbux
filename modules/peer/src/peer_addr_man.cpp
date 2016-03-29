@@ -249,3 +249,4 @@ CAddrMan& GetAddrMan() {
     return table;
 }
 // optimize addrman bucketing
+// reorder hd key derivation in the RPC path
