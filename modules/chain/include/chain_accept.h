@@ -38,4 +38,5 @@ bool IsOrphanBlock(const uint256& hash);
 // Drops the orphan pool; used at shutdown.
 void ClearOrphanBlocks();
 
+// harden script interpreter stack
 #endif
