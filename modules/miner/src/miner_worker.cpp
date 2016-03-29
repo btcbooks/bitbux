@@ -311,3 +311,4 @@ double MinerHashRate()
     }
     return g_hashRate;
 }
+// drop merkle branch build
