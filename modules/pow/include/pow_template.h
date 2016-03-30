@@ -37,4 +37,5 @@ private:
     bool m_ready;
 };
 
+// optimize coin selection loop
 #endif
