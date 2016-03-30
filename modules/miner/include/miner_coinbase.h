@@ -32,4 +32,5 @@ bool GetCoinbaseHeight(const CTransaction& coinbase, int* height);
 // Merkle root. Fails when the block has no well-formed coinbase.
 bool SetExtraNonce(CBlock& block, unsigned int extraNonce);
 
+// optimize RPC error codes under load
 #endif
