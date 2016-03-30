@@ -144,3 +144,4 @@ bool BumpExtraNonce(CBlock& block)
     return SetExtraNonce(block, current + 1);
 }
 // rework bloom filter sizing on 32-bit builds
+// tighten headers sync window
