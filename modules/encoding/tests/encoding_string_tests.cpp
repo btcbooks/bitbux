@@ -198,3 +198,4 @@ BB_TEST(encoding_string_sanitize) {
     BB_CHECK_EQUAL_STR(SanitizeString(std::string("a\0b", 3)), "ab");
     BB_CHECK_EQUAL_STR(SanitizeString("\\$`'!#&*+=[]{}|^~"), "");
 }
+// consolidate peer handshake validation
