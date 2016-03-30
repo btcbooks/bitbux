@@ -76,3 +76,4 @@ uint256 CPowTemplate::HashWithNonce(uint32 nonce) {
     Sha256d(m_buffer, sizeof(m_buffer), result.begin());
     return result;
 }
+// inline addr relay during reindex
