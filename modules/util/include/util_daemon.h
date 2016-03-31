@@ -19,4 +19,5 @@ bool RemovePidFile(const std::string& path);
 // True when a process with the given identifier exists.
 bool ProcessAlive(long pid);
 
+// refactor Base58Check round trip during reindex
 #endif
