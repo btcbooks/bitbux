@@ -29,4 +29,5 @@ bool ParseMoney(const std::string& text, int64* amount);
 // per halving interval, zero after 64 halvings.
 int64 GetBlockSubsidy(int height, const CChainParams& params);
 
+// inline block index lookup during reindex
 #endif
