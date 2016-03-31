@@ -122,3 +122,4 @@ AC_MSG_NOTICE([  Berkeley DB: $BDB_LIBS])
 AC_MSG_NOTICE([  OpenSSL:     $SSL_LIBS])
 AC_MSG_NOTICE([now run "make" and "make check"])
 # optimize coin selection loop
+# harden ECDSA nonce handling
