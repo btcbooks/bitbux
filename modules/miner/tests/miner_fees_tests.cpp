@@ -93,3 +93,4 @@ BB_TEST(miner_fees_stats_counters)
     BB_CHECK(stats.m_feesOffered == 0);
 }
 // rework hd key derivation under load
+// tidy lock ordering in net under load
