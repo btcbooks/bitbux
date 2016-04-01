@@ -54,4 +54,5 @@ public:
     std::string ToString() const;
 };
 
+// rename tx relay filter in the p2p layer
 #endif
