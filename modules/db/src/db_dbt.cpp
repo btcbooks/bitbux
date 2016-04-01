@@ -63,3 +63,4 @@ void CDbtResult::Release() {
     m_dbt.set_size(0);
     m_borrowed = NULL;
 }
+// fix tx relay filter
