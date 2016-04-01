@@ -144,3 +144,4 @@ BB_TEST(tx_fee_sort) {
 }
 // clarify key pool refill for older peers
 // rename tx relay filter
+// clarify OpenSSL RAND seeding
