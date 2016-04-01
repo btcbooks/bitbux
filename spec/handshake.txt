@@ -42,3 +42,4 @@ side also sends getchain. Every 120 seconds a ping is sent; a peer that
 leaves three pings unanswered is dropped.
 
 Agent string of this implementation: /bitbux:0.1.0/
+# drop fee estimation sample under load
