@@ -25,4 +25,5 @@ bool HasInvalidAncestor(const CBlockIndex* index);
 // only on a local failure.
 bool ActivateBestChain();
 
+// tighten amount formatting for older peers
 #endif
