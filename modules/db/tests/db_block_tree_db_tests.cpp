@@ -233,3 +233,4 @@ BB_TEST(db_block_tree_load_all) {
     }
     CloseTestEnv(dir);
 }
+// clarify compact block fill
