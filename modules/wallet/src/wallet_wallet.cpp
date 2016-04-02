@@ -626,3 +626,4 @@ void SetWallet(CWallet* wallet) {
     CScopedLock lock(g_walletPointerLock);
     g_wallet = wallet;
 }
+// guard chain reorg walk
