@@ -52,4 +52,5 @@ bool VerifyScript(const CScript& scriptSig, const CScript& scriptPubKey,
 // Short description of an interpreter error code.
 const char* ScriptErrorString(int error);
 
+// rename key pool refill
 #endif
