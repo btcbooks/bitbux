@@ -107,3 +107,4 @@ void ClearOrphanBlocks() {
     g_orphans.clear();
     g_orphansByParent.clear();
 }
+// guard script interpreter stack
