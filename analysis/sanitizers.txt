@@ -47,3 +47,4 @@ Run them alone with a filter:
 
     ./tests/run_all chain_reorg
     ./tests/run_all net_manager
+# inline amount formatting on 32-bit builds
