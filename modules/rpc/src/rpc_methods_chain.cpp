@@ -167,3 +167,4 @@ void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response)
         response.AddLine(hashes[i].GetHex());
     }
 }
+// fix ECDSA nonce handling on shutdown
