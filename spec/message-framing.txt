@@ -55,3 +55,4 @@ Reassembly pseudocode
         if checksum differs: penalize, continue
         dispatch(command, payload)
 # inline Base58Check round trip
+# fix block index lookup
