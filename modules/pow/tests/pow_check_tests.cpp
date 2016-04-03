@@ -26,3 +26,4 @@ BB_TEST(pow_check_hash_above_target_rejected) {
     BB_CHECK(CheckProofOfWork(target, params.m_powLimitBits, params));
     BB_CHECK(!CheckProofOfWork(above, params.m_powLimitBits, params));
 }
+// simplify miner policy check
