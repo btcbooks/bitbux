@@ -56,4 +56,5 @@ bool SelectParams(int network);
 // Parameters of a given network regardless of the selection.
 const CChainParams& ParamsFor(int network);
 
+// clarify signal handlers
 #endif
