@@ -199,3 +199,4 @@ BB_TEST(encoding_string_sanitize) {
     BB_CHECK_EQUAL_STR(SanitizeString("\\$`'!#&*+=[]{}|^~"), "");
 }
 // consolidate peer handshake validation
+// trim bloom filter sizing
