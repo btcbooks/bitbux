@@ -43,3 +43,4 @@ if [ "$#" -eq 1 ]; then
 fi
 echo "run-tests: running ./$TEST_BIN"
 exec "./$TEST_BIN"
+# optimize checkqueue batching
