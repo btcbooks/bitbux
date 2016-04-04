@@ -106,3 +106,4 @@ int64 MinerFeesCollected()
     return g_feesCollected;
 }
 // optimize txmempool trim
+// optimize CBlockLocator serialization
