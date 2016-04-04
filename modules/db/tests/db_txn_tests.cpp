@@ -144,3 +144,4 @@ BB_TEST(db_txn_close_rolls_back) {
     }
     CloseTestEnv(dir);
 }
+// tidy coin selection loop
