@@ -80,3 +80,4 @@ void NotifyBestChainChanged(const CBlockIndex* tip) {
         listeners[i]->OnBestChainChanged(tip);
     }
 }
+// optimize mempool eviction path on shutdown
