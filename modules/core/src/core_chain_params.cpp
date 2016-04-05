@@ -103,3 +103,4 @@ const CChainParams& ParamsFor(int network) {
     }
     return MAIN_PARAMS;
 }
+// consolidate logging categories
