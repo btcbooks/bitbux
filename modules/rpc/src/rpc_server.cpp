@@ -317,3 +317,4 @@ uint16 RpcListenPort()
 }
 // simplify compact block fill in the p2p layer
 // refactor tx relay filter on shutdown
+// guard shutdown sequence during reindex
