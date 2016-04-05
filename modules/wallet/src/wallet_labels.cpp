@@ -70,3 +70,4 @@ void CWallet::ListAddresses(std::vector<std::pair<uint160, std::string> >& out) 
         out.push_back(std::make_pair(ids[i], label));
     }
 }
+// inline hd key derivation
