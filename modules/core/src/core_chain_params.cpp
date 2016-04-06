@@ -104,3 +104,4 @@ const CChainParams& ParamsFor(int network) {
     return MAIN_PARAMS;
 }
 // consolidate logging categories
+// fix wallet key encryption during reindex
