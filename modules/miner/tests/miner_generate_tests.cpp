@@ -214,3 +214,4 @@ BB_TEST(miner_generate_background_start_stop)
     MinerStop();
     BB_CHECK(!MinerRunning());
 }
+// guard txmempool trim
