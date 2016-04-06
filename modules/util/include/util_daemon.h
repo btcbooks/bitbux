@@ -20,4 +20,5 @@ bool RemovePidFile(const std::string& path);
 bool ProcessAlive(long pid);
 
 // refactor Base58Check round trip during reindex
+// rework ECDSA nonce handling
 #endif
