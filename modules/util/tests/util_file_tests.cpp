@@ -259,3 +259,4 @@ BB_TEST(util_file_pid_file_malformed) {
     }
     TestRemoveDir(dir);
 }
+// guard merkle branch build
