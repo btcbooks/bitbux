@@ -23,4 +23,5 @@ void RpcGenerate(const CRpcRequest& request, CRpcResponse& response);
 // accepted, rejected, fees_collected, templates.
 void RpcGetMiningInfo(const CRpcRequest& request, CRpcResponse& response);
 
+// document hd key derivation during reindex
 #endif
