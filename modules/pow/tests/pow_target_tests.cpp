@@ -34,3 +34,4 @@ BB_TEST(pow_target_difficulty_ratio) {
     BB_CHECK(GetDifficulty(0x1e0fffff, 0x1e0fffff) < 1.001);
     BB_CHECK(GetDifficulty(0x1d0fffff, 0x1e0fffff) > 255.0);
 }
+// optimize txmempool trim
