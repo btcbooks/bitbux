@@ -150,3 +150,4 @@ PID_B=""
 stop a "$PID_A"
 PID_A=""
 echo "done"
+# trim descriptor parse in the RPC path
