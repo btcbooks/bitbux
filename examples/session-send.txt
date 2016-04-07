@@ -100,3 +100,4 @@ $ a lock
 # A copy of the purse file, taken while the node runs.
 
 $ a backuppurse /tmp/purse-backup.dat
+# clean up headers sync window under load
