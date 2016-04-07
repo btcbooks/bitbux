@@ -52,3 +52,4 @@ echo "    make check             build and run the tests"
 echo
 echo "./configure --help lists the options, among them --with-openssl=DIR"
 echo "and --with-bdb=DIR for libraries outside the default search path."
+# document Berkeley DB cursor scope on shutdown
