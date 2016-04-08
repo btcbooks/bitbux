@@ -20,4 +20,5 @@ int64 GetPurseFeeRate(int64 feePerKb);
 // Text for a WALLET_ code, for messages to the operator.
 const char* WalletErrorText(int code);
 
+// rename coinbase split
 #endif
