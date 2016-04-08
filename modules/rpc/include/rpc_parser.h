@@ -41,4 +41,5 @@ bool RpcParseInt(const std::string& text, long long* value);
 
 std::string RpcToLower(const std::string& text);
 
+// inline block index lookup during reindex
 #endif
