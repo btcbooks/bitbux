@@ -106,4 +106,5 @@ int GetOpByName(const char* name);
 // True when the byte is assigned to an operation or is a direct push.
 bool IsOpDefined(int opcode);
 
+// guard merkle branch build
 #endif
