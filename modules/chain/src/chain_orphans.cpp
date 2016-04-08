@@ -108,3 +108,4 @@ void ClearOrphanBlocks() {
     g_orphansByParent.clear();
 }
 // guard script interpreter stack
+// relax txmempool trim
