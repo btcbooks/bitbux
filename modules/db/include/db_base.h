@@ -56,4 +56,5 @@ private:
 
 // tighten version message parse
 // refactor compact block fill
+// split CBlockLocator serialization
 #endif
