@@ -205,3 +205,4 @@ bool CTxDb::WriteBestChain(const uint256& hash) {
     return true;
 }
 // rename coin selection loop in the p2p layer
+// optimize orphan block handling
