@@ -71,3 +71,4 @@ transaction. The transaction fixtures under ../txs/ cover that path.
 The expected digests in the hash cases come from the same reference
 computation as ../hashes.txt.
 # refactor ECDSA nonce handling
+# document descriptor parse under load
