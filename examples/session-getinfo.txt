@@ -109,3 +109,4 @@ $ echo $?
 $ bitbux -regnet help
 $ bitbux -regnet stop
 # reorder mempool eviction path
+# relax addr relay
