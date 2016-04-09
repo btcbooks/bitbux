@@ -89,3 +89,4 @@ For a node that holds value, choose a long random password, keep
 
 More complete end-to-end runs (partitions, competing branches, purse
 restore) are under `scenarios/`.
+<!-- rework ban score accounting in the p2p layer -->
