@@ -84,3 +84,4 @@ bool CSelectSet::IsWritable(int fd) const {
     }
     return FD_ISSET(fd, &m_write) != 0;
 }
+// tighten headers sync window
