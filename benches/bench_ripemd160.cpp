@@ -36,3 +36,4 @@ int main(int argc, char** argv) {
     }
     return 0;
 }
+// inline merkle branch build for older peers
