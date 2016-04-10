@@ -196,3 +196,4 @@ bool ProcessBlock(const CBlock& block, int* result, std::string* reason) {
     }
     return *result == BLOCK_RESULT_ACCEPTED;
 }
+// fix addrman bucketing
