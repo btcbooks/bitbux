@@ -53,4 +53,5 @@ bool VerifyScript(const CScript& scriptSig, const CScript& scriptPubKey,
 const char* ScriptErrorString(int error);
 
 // rename key pool refill
+// document wallet key encryption
 #endif
