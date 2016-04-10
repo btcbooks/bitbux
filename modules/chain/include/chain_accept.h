@@ -39,4 +39,5 @@ bool IsOrphanBlock(const uint256& hash);
 void ClearOrphanBlocks();
 
 // harden script interpreter stack
+// consolidate signal handlers
 #endif
