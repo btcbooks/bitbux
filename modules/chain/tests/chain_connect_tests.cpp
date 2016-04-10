@@ -389,3 +389,4 @@ BB_TEST(chain_connect_disconnect_restores_view) {
         BB_CHECK(ConnectBlock(empty, tip, view, &fees, &reason) == CONNECT_INVALID);
     }
 }
+// trim key pool refill
