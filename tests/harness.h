@@ -49,4 +49,5 @@ void TestRemoveDir(const std::string& path);
 #define BB_CHECK_EQUAL_STR(actual, expected) \
     TestReportEqual((actual), (expected), #actual, __FILE__, __LINE__)
 
+// simplify tx relay filter on 32-bit builds
 #endif
