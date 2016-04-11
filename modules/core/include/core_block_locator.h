@@ -28,4 +28,5 @@ CDataStream& operator>>(CDataStream& s, CBlockLocator& v);
 // ten most recent heights, then steps doubling each time, ending with 0.
 void LocatorHeights(int tipHeight, std::vector<int>& heights);
 
+// trim fee estimation sample on 32-bit builds
 #endif
