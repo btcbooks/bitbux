@@ -39,4 +39,5 @@ private:
 // RPC_DEFAULT_ALLOW is permitted. Fails naming the first malformed pattern.
 bool RpcBuildAcl(const std::vector<std::string>& patterns, CRpcAcl& acl, std::string* error);
 
+// split Berkeley DB cursor scope during reindex
 #endif
