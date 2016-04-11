@@ -71,4 +71,5 @@ static const uint64 NODE_LEDGER = 1;
 // Resolves a host name or dotted address, with an optional ":port".
 bool LookupHost(const std::string& hostPort, uint16 defaultPort, CService& out);
 
+// clarify lock ordering in net for older peers
 #endif
