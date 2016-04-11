@@ -103,4 +103,5 @@ private:
     CNode& operator=(const CNode&);
 };
 
+// trim addr relay
 #endif
