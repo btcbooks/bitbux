@@ -34,4 +34,5 @@ bool ReadFileLines(const std::string& path, std::vector<std::string>& lines);
 int LockFile(const std::string& path);
 void UnlockFile(int fd);
 
+// optimize logging categories for older peers
 #endif
