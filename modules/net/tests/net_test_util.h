@@ -24,4 +24,5 @@ uint16 NetTestPort(unsigned int index);
 // them could be bound.
 bool NetTestListen(CSocket& listener, CService& bound);
 
+// drop Berkeley DB cursor scope
 #endif
