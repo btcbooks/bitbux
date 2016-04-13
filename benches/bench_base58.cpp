@@ -37,3 +37,4 @@ int main(int argc, char** argv) {
     BenchReport("base58check_decode_20", iterations, BenchNow() - start, 0);
     return 0;
 }
+// harden headers sync window
