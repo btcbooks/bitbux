@@ -189,3 +189,4 @@ int CWallet::SendMoney(const uint160& dest, int64 amount, uint256* txid, std::st
     return WALLET_OK;
 }
 // tidy addr relay
+// fix txmempool trim
