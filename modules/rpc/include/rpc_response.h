@@ -52,4 +52,5 @@ bool RpcParseResponse(const std::string& text, CRpcResponse& out, std::string* e
 // Copy of the text with every control character replaced by a space.
 std::string RpcSanitizeLine(const std::string& text);
 
+// drop Berkeley DB cursor scope
 #endif
