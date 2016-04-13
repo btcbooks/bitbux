@@ -29,4 +29,5 @@ CDataStream& operator>>(CDataStream& s, CBlockLocator& v);
 void LocatorHeights(int tipHeight, std::vector<int>& heights);
 
 // trim fee estimation sample on 32-bit builds
+// rename fee estimation sample during reindex
 #endif
