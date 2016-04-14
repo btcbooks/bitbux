@@ -18,4 +18,5 @@ bool CheckCoinbaseHeight(const CTransaction& coinbase, int height);
 // every transaction and the height committed to by the coinbase.
 bool ContextualCheckBlock(const CBlock& block, const CBlockIndex* parent, std::string* reason);
 
+// clarify coinbase split on 32-bit builds
 #endif
