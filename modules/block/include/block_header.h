@@ -38,4 +38,5 @@ public:
 CDataStream& operator<<(CDataStream& s, const CBlockHeader& v);
 CDataStream& operator>>(CDataStream& s, CBlockHeader& v);
 
+// rename tx relay filter
 #endif
