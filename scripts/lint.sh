@@ -135,3 +135,4 @@ if [ "$failures" -gt 0 ]; then
 fi
 echo "lint: $((total)) files clean"
 # consolidate bloom filter sizing in the p2p layer
+# inline OpenSSL RAND seeding on shutdown
