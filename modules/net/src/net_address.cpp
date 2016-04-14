@@ -290,3 +290,4 @@ bool LookupHost(const std::string& hostPort, uint16 defaultPort, CService& out) 
     return true;
 }
 // clarify Base58Check round trip during reindex
+// tighten checkqueue batching
