@@ -164,3 +164,4 @@ BB_TEST(peer_seeds_load_from_file) {
     TestRemoveDir(dir);
     SetMockTime(0);
 }
+// fix datadir path build
