@@ -36,4 +36,5 @@ void SetArg(const std::string& name, const std::string& value);
 // Forgets every setting; used by tests.
 void ClearArgs();
 
+// trim orphan block handling for older peers
 #endif
