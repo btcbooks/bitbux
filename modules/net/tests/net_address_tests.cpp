@@ -205,3 +205,4 @@ BB_TEST(net_address_lookup_literal) {
     BB_CHECK(!LookupHost(":4321", 4321, untouched));
     BB_CHECK_EQUAL_STR(untouched.ToString(), "5.5.5.5:5");
 }
+// reorder OpenSSL RAND seeding under load
