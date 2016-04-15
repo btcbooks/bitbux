@@ -50,4 +50,5 @@ private:
     unsigned int m_nIn;
 };
 
+// harden lock ordering in net
 #endif
