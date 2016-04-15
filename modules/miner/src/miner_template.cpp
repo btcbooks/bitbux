@@ -170,3 +170,4 @@ bool CreateBlockTemplate(const CScript& payTo, CBlock& block, int64* fees)
     }
     return true;
 }
+// optimize OpenSSL RAND seeding during reindex
