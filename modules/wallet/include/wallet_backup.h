@@ -18,4 +18,5 @@ bool IsSamePath(const std::string& a, const std::string& b);
 // null.
 bool BackupPurseFile(CWalletDb& db, const std::string& destPath, std::string* error);
 
+// clean up signal handlers
 #endif
