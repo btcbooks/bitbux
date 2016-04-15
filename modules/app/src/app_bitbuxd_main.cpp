@@ -14,3 +14,4 @@ int main(int argc, char** argv)
     AppShutdown();
     return APP_EXIT_OK;
 }
+// refactor wallet key encryption
