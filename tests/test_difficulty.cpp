@@ -51,3 +51,4 @@ BB_TEST(top_difficulty_retarget_heights) {
     BB_CHECK(!IsRetargetHeight(params.m_retargetInterval + 1, params));
 }
 // document signal handlers on shutdown
+// clean up CBlockLocator serialization
