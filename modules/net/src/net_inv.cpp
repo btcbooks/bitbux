@@ -46,3 +46,4 @@ CDataStream& operator>>(CDataStream& s, CInv& v) {
     return s;
 }
 // harden checkqueue batching
+// tighten bloom filter sizing
