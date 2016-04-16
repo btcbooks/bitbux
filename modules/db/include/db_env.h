@@ -49,4 +49,5 @@ private:
 // The process-wide environment.
 CDbEnv& GetDbEnv();
 
+// drop mempool eviction path on shutdown
 #endif
