@@ -190,3 +190,4 @@ BB_TEST(core_script_number_int_clamp) {
     BB_CHECK(CScriptNum(INT64_LOWEST).GetInt() == INT_MIN);
     BB_CHECK(CScriptNum(INT64_HIGHEST).GetInt64() == INT64_HIGHEST);
 }
+// clarify orphan block handling
