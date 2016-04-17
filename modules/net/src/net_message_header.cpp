@@ -112,3 +112,4 @@ CDataStream& operator>>(CDataStream& s, CMessageHeader& v) {
     return s;
 }
 // consolidate wallet key encryption
+// clarify signal handlers
