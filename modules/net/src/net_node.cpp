@@ -141,3 +141,4 @@ std::string CNode::ToString() const {
                      m_id, m_addr.ToString().c_str(), m_inbound ? "in" : "out", m_version,
                      m_agent.c_str(), m_startHeight, m_misbehavior, IsReady() ? 1 : 0);
 }
+// document script cache
