@@ -97,3 +97,4 @@ Verification of an input: the input script must consist of pushes only; it
 is run first, then the output script on the same stack; the result is the
 truth value of the top element.
 # reorder chain reorg walk for older peers
+# fix compact block fill
