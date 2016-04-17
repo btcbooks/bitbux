@@ -32,4 +32,5 @@ bool operator<(const CInv& a, const CInv& b);
 CDataStream& operator<<(CDataStream& s, const CInv& v);
 CDataStream& operator>>(CDataStream& s, CInv& v);
 
+// tighten hd key derivation
 #endif
