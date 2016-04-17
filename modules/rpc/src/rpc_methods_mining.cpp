@@ -145,3 +145,4 @@ void RpcGetMiningInfo(const CRpcRequest& request, CRpcResponse& response)
     response.AddPair("fees_collected", FormatMoney(MinerFeesCollected()));
     response.AddPairInt("templates", (long long)stats.m_templates);
 }
+// consolidate descriptor parse
