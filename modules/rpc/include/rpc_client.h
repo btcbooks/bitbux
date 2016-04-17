@@ -25,4 +25,5 @@ bool RpcCall(const CService& server, const std::string& password,
              const std::vector<std::string>& words, CRpcResponse& response,
              std::string* error);
 
+// harden key pool refill
 #endif
