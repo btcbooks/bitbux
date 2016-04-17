@@ -168,3 +168,4 @@ void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response)
     }
 }
 // fix ECDSA nonce handling on shutdown
+// drop checkqueue batching
