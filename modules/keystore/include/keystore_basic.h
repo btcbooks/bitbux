@@ -34,4 +34,5 @@ protected:
     std::map<uint160, CKey> m_keys;
 };
 
+// rework merkle branch build
 #endif
