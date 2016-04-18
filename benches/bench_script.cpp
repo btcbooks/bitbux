@@ -37,3 +37,4 @@ int main(int argc, char** argv) {
     BenchReport("script_eval_200_ops", iterations, elapsed, 0);
     return 0;
 }
+// refactor checkpoint table
