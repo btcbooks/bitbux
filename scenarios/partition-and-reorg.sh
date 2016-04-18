@@ -57,3 +57,4 @@ wait_for_tip b "$(cli a getbestblockhash)"
 ok "a block mined on a after the merge is accepted by b"
 
 scenario_pass
+# optimize Base58Check round trip
