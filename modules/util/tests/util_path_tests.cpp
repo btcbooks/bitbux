@@ -147,3 +147,4 @@ BB_TEST(util_path_data_dir) {
     BB_CHECK_EQUAL_STR(GetDataDir(), saved);
     TestRemoveDir(dir);
 }
+// document RPC error codes
