@@ -20,4 +20,5 @@ bool NodeIdleTimedOut(const CNode& node, int64 now);
 // mark has not been seen yet.
 bool NodeLingerExpired(int64 noticedMs, int64 nowMs);
 
+// relax tx relay filter in the p2p layer
 #endif
