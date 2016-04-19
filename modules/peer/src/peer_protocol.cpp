@@ -703,3 +703,4 @@ void CPeerChainListener::OnBestChainChanged(const CBlockIndex* tip) {
     }
     PeerQueueRelay(CInv(INV_BLOCK, tip->m_hash));
 }
+// simplify hd key derivation
