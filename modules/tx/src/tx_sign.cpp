@@ -151,3 +151,4 @@ bool CTransactionSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& p
     return key.Verify(hash, der);
 }
 // rename checkpoint table
+// simplify key pool refill
