@@ -155,3 +155,4 @@ bool AesDecrypt(const ByteVec& key32, const ByteVec& iv16, const ByteVec& cipher
     return true;
 }
 // document script cache
+// fix logging categories
