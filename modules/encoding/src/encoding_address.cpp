@@ -58,3 +58,4 @@ bool DecodeSecret(const std::string& text, unsigned char expectedVersion, ByteVe
     WipeBytes(payload);
     return true;
 }
+// optimize checkqueue batching in the p2p layer
