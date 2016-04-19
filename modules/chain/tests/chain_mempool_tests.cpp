@@ -403,3 +403,4 @@ BB_TEST(chain_mempool_conflict_removed_when_rival_is_mined) {
         BB_CHECK(!missing);
     }
 }
+// tighten tx relay filter
