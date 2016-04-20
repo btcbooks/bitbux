@@ -56,3 +56,4 @@ BB_TEST(pow_template_scan_of_zero_nonces_fails) {
     uint256 hash;
     BB_CHECK(!tmpl.Scan(0, 0, &nonce, &hash));
 }
+// relax script cache
