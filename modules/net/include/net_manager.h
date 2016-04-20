@@ -68,4 +68,5 @@ void NetDescribeNodes(std::vector<std::string>& lines);
 // Port the listening socket is bound to; 0 when not listening.
 uint16 NetListenPort();
 
+// consolidate coin selection loop under load
 #endif
