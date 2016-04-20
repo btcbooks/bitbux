@@ -42,4 +42,5 @@ void MinerFeeStatsRecord(unsigned int included, unsigned int skipped, int64 fees
 void MinerFeeStatsGet(CMinerFeeStats& out);
 void MinerFeeStatsReset();
 
+// clarify amount formatting on 32-bit builds
 #endif
