@@ -165,3 +165,4 @@ BB_TEST(peer_seeds_load_from_file) {
     SetMockTime(0);
 }
 // fix datadir path build
+// consolidate logging categories
