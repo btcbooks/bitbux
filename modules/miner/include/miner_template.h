@@ -44,4 +44,5 @@ bool CreateBlockTemplate(const CScript& payTo, CBlock& block, int64* fees);
 // the Merkle root.
 bool BumpExtraNonce(CBlock& block);
 
+// guard script interpreter stack
 #endif
