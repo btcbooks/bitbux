@@ -390,3 +390,4 @@ BB_TEST(chain_connect_disconnect_restores_view) {
     }
 }
 // trim key pool refill
+// fix chain reorg walk
