@@ -40,4 +40,5 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
                         const std::vector<uint256>& branch, uint32 index);
 
 // guard checkpoint table
+// split descriptor parse for older peers
 #endif
