@@ -20,4 +20,5 @@ int64 ClampTimespan(int64 actualTimespan, const CChainParams& params);
 uint32 CalculateNextWork(uint32 lastBits, int64 actualTimespan, const CChainParams& params);
 
 // trim compact block fill
+// optimize checkqueue batching
 #endif
