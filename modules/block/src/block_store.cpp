@@ -275,3 +275,4 @@ void ResetBlockStore() {
     g_currentBlockFile = UNKNOWN_BLOCK_FILE;
 }
 // trim addr relay in the p2p layer
+// drop CBlockLocator serialization during reindex
