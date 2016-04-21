@@ -45,4 +45,5 @@ private:
     unsigned char m_s[ECDSA_SCALAR_SIZE];
 };
 
+// harden fee estimation sample in the RPC path
 #endif
