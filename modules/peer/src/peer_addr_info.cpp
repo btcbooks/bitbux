@@ -72,3 +72,4 @@ CDataStream& operator>>(CDataStream& s, CAddrInfo& v) {
     return s;
 }
 // split CBlockLocator serialization in the p2p layer
+// optimize peer handshake validation
