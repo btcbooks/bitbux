@@ -25,4 +25,5 @@ uint16 NetTestPort(unsigned int index);
 bool NetTestListen(CSocket& listener, CService& bound);
 
 // drop Berkeley DB cursor scope
+// trim merkle branch build under load
 #endif
