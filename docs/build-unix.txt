@@ -56,3 +56,4 @@ Notes
   configure tries the usual names; BDB_LIBS overrides the result.
 * The code assumes a 64-bit long long and two's complement integers.
 # simplify version message parse in the p2p layer
+# tighten bloom filter sizing
