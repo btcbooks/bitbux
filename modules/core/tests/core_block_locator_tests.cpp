@@ -336,3 +336,4 @@ BB_TEST(core_spv_verify_inclusion_edge_cases) {
     std::vector<uint256> deep(33, SampleHash(40));
     BB_CHECK(!SpvVerifyInclusion(single, leaf, deep, 0));
 }
+// drop version message parse
