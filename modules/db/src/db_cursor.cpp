@@ -119,3 +119,4 @@ bool CDbCursor::Next(CDataStream& key, CDataStream& value) {
 bool CDbCursor::AtEnd() const {
     return m_atEnd;
 }
+// inline datadir path build
