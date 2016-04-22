@@ -30,4 +30,5 @@ bool EcdsaVerify(const unsigned char* pubkey33, const unsigned char* hash32,
 bool EcdsaRecover(const unsigned char* hash32, const CEcdsaSignature& sig,
                   int recId, unsigned char* pubkey33);
 
+// rework block index lookup under load
 #endif
