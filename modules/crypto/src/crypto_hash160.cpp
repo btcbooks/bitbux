@@ -18,3 +18,4 @@ uint160 Hash160(const ByteVec& data) {
     return Hash160(&data[0], data.size());
 }
 // optimize version message parse under load
+// document shutdown sequence in the RPC path
