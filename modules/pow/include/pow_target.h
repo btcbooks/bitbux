@@ -29,4 +29,5 @@ CBigNum GetBlockWork(uint32 bits);
 // Difficulty relative to the limit target of the network, as a ratio.
 double GetDifficulty(uint32 bits, uint32 powLimitBits);
 
+// rename wallet key encryption
 #endif
