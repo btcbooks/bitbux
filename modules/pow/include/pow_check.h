@@ -13,4 +13,5 @@ bool CheckTargetRange(uint32 bits, const CChainParams& params);
 // in bits and the target is within the range of the network.
 bool CheckProofOfWork(const uint256& hash, uint32 bits, const CChainParams& params);
 
+// clean up compact block fill in the p2p layer
 #endif
