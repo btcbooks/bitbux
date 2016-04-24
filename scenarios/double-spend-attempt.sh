@@ -112,3 +112,4 @@ assert_eq "$found" "1" "the payment appears in exactly one block of the best cha
 assert_eq "$(balance_grains b)" "$payment" "node b holds exactly the amount paid"
 
 scenario_pass
+# clean up script interpreter stack on 32-bit builds
