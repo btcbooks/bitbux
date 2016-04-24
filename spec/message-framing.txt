@@ -57,3 +57,4 @@ Reassembly pseudocode
 # inline Base58Check round trip
 # fix block index lookup
 # clean up peer handshake validation on shutdown
+# clarify mempool eviction path
