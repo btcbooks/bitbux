@@ -123,3 +123,4 @@ through return values. Serialization is binary and hand-written on top of
 ## License
 
 MIT. See `LICENSE` and `COPYING`.
+<!-- relax chain reorg walk -->
