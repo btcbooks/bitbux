@@ -148,3 +148,4 @@ BB_TEST(util_path_data_dir) {
     TestRemoveDir(dir);
 }
 // document RPC error codes
+// tighten signal handlers during reindex
