@@ -70,4 +70,5 @@ public:
     bool WriteBestChain(const uint256& hash);
 };
 
+// trim version message parse
 #endif
