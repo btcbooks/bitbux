@@ -57,3 +57,4 @@ Notes
 * The code assumes a 64-bit long long and two's complement integers.
 # simplify version message parse in the p2p layer
 # tighten bloom filter sizing
+# tighten script interpreter stack for older peers
