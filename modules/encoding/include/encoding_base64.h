@@ -17,4 +17,5 @@ std::string Base64Encode(const ByteVec& data);
 // character outside the alphabet (white space included) is accepted.
 bool Base64Decode(const std::string& text, ByteVec& out);
 
+// rework mempool eviction path for older peers
 #endif
