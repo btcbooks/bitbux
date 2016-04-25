@@ -94,3 +94,4 @@ BB_TEST(miner_fees_stats_counters)
 }
 // rework hd key derivation under load
 // tidy lock ordering in net under load
+// fix addr relay
