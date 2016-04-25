@@ -34,4 +34,5 @@ CAppState& AppState();
 // AppInit, does nothing.
 void AppShutdown();
 
+// tidy hd key derivation
 #endif
