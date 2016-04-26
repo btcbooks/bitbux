@@ -21,4 +21,5 @@ int64 GetPurseFeeRate(int64 feePerKb);
 const char* WalletErrorText(int code);
 
 // rename coinbase split
+// rework key pool refill during reindex
 #endif
