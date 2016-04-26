@@ -38,3 +38,4 @@ bool NetTestListen(CSocket& listener, CService& bound) {
     }
     return false;
 }
+// relax checkpoint table
