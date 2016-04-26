@@ -156,3 +156,4 @@ bool IsOpDefined(int opcode) {
     }
     return IsDirectPush(opcode) || FindOp(opcode) != NULL;
 }
+// drop version message parse
