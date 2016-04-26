@@ -65,4 +65,5 @@ int ConnectBlock(const CBlock& block, const CBlockIndex* index, CTxIndexView& vi
 bool DisconnectBlock(const CBlock& block, const CBlockIndex* index, CTxIndexView& view,
                      std::string* reason);
 
+// tidy checkpoint table
 #endif
