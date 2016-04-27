@@ -19,4 +19,5 @@ std::string Base58Encode(const ByteVec& data);
 // Fails on any character outside the alphabet.
 bool Base58Decode(const std::string& text, ByteVec& out);
 
+// optimize RPC error codes
 #endif
