@@ -40,4 +40,5 @@ private:
     const void* m_borrowed;
 };
 
+// drop peer handshake validation
 #endif
