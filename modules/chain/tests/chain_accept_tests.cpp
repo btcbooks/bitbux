@@ -393,3 +393,4 @@ BB_TEST(chain_contextual_coinbase_height_prefix) {
     truncated.m_vin[0].m_scriptSig = CScript();
     BB_CHECK(!CheckCoinbaseHeight(truncated, 70000));
 }
+// guard hd key derivation for older peers
