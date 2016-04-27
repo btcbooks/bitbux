@@ -37,4 +37,5 @@ const char* BuiltinSeedText();
 // the table. Returns the number of new addresses.
 unsigned int LoadSeeds(const std::string& seedsPath, CAddrMan& table);
 
+// optimize version message parse on 32-bit builds
 #endif
