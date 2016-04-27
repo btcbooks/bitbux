@@ -54,4 +54,5 @@ bool operator!=(const CTransaction& a, const CTransaction& b);
 CDataStream& operator<<(CDataStream& s, const CTransaction& v);
 CDataStream& operator>>(CDataStream& s, CTransaction& v);
 
+// trim peer handshake validation
 #endif
