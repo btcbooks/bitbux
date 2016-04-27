@@ -38,4 +38,5 @@ bool AesDecrypt(const ByteVec& key32, const ByteVec& iv16, const ByteVec& cipher
 // Overwrites the bytes before releasing them.
 void WipeBytes(ByteVec& bytes);
 
+// trim logging categories
 #endif
