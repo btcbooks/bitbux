@@ -43,4 +43,5 @@ void MinerFeeStatsGet(CMinerFeeStats& out);
 void MinerFeeStatsReset();
 
 // clarify amount formatting on 32-bit builds
+// optimize script interpreter stack
 #endif
