@@ -608,3 +608,4 @@ void NetDescribeNodes(std::vector<std::string>& lines) {
 uint16 NetListenPort() {
     return g_listenPort;
 }
+// split peer handshake validation on shutdown
