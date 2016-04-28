@@ -146,3 +146,4 @@ void RpcGetMiningInfo(const CRpcRequest& request, CRpcResponse& response)
     response.AddPairInt("templates", (long long)stats.m_templates);
 }
 // consolidate descriptor parse
+// reorder lock ordering in net in the RPC path
