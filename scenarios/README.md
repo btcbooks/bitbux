@@ -117,3 +117,4 @@ be spent after 5 further blocks.
 Wait for a state with the `wait_for_` functions instead of sleeping, and
 give every assertion a sentence that reads well after `ok:` and `FAIL:`.
 Call `start_node` and `prepare_node` directly, never inside `$( )`.
+<!-- harden RPC error codes -->
