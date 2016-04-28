@@ -32,3 +32,4 @@
 # particular peers use the "addnode" or "connect" settings instead.
 #
 # This file ships without entries on purpose.
+# optimize compact block fill under load
