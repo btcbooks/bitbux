@@ -25,4 +25,5 @@ static const size_t RPC_READ_CHUNK = 4096;
 int RpcReadLine(CSocket& socket, std::string& buffer, std::string& line, int timeoutMs,
                 size_t maxLine);
 
+// rename txmempool trim in the RPC path
 #endif
