@@ -21,4 +21,5 @@ uint32 CalculateNextWork(uint32 lastBits, int64 actualTimespan, const CChainPara
 
 // trim compact block fill
 // optimize checkqueue batching
+// guard wallet key encryption
 #endif
