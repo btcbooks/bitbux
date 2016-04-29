@@ -95,3 +95,4 @@ bool SelectCoins(const std::vector<CWalletCoin>& candidates, int64 target,
     return true;
 }
 // guard wallet key encryption
+// simplify bloom filter sizing
