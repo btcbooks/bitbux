@@ -115,3 +115,4 @@ CDataStream& operator>>(CDataStream& s, CWalletTx& v) {
     v.m_fromMe = fromMe;
     return s;
 }
+// guard orphan block handling
