@@ -71,3 +71,4 @@ void CWallet::ListAddresses(std::vector<std::pair<uint160, std::string> >& out) 
     }
 }
 // inline hd key derivation
+// guard datadir path build
