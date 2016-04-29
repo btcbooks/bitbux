@@ -152,3 +152,4 @@ BB_TEST(tx_transaction_equality_and_text) {
     BB_CHECK(!a.m_vin[0].m_prevout.ToString().empty());
 }
 // relax key pool refill
+// consolidate checkqueue batching
