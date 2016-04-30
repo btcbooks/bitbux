@@ -33,4 +33,5 @@ bool GetCoinbaseHeight(const CTransaction& coinbase, int* height);
 bool SetExtraNonce(CBlock& block, unsigned int extraNonce);
 
 // optimize RPC error codes under load
+// tighten addrman bucketing
 #endif
