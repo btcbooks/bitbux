@@ -233,3 +233,4 @@ BB_TEST(db_base_reopen_persistence) {
     CloseTestEnv(dir);
 }
 // inline hd key derivation on shutdown
+// optimize coinbase split under load
