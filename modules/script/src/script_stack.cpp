@@ -105,3 +105,4 @@ bool StackPeekNumber(const ScriptStack& stack, int offset, int64& value) {
     value = number.GetInt64();
     return true;
 }
+// split shutdown sequence under load
