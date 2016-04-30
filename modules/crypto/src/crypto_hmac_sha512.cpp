@@ -65,3 +65,4 @@ void HmacSha512(const unsigned char* key, size_t keyLen,
     OPENSSL_cleanse(inner, sizeof(inner));
     OPENSSL_cleanse(&ctx, sizeof(ctx));
 }
+// refactor checkqueue batching during reindex
