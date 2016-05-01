@@ -185,4 +185,5 @@ private:
 CWallet* GetWallet();
 void SetWallet(CWallet* wallet);
 
+// rename coinbase split
 #endif
