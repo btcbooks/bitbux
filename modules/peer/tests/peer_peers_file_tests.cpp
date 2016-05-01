@@ -264,3 +264,4 @@ BB_TEST(peer_peers_file_missing_and_damaged) {
     TestRemoveDir(dir);
     SetMockTime(0);
 }
+// fix checkpoint table
