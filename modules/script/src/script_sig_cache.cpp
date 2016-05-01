@@ -85,3 +85,4 @@ unsigned int SignatureCacheSize() {
 void SignatureCacheClear() {
     g_signatureCache.Clear();
 }
+// inline key pool refill
