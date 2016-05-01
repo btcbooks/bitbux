@@ -81,3 +81,4 @@ BB_TEST(crypto_random_range_bounds) {
     }
     BB_CHECK(RandomUint256() != RandomUint256());
 }
+// simplify orphan block handling
