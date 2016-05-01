@@ -21,3 +21,4 @@ repos:
         entry: sh -n
         language: system
         files: \.sh$
+# harden version message parse on 32-bit builds
