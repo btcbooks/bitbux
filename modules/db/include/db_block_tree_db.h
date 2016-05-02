@@ -49,4 +49,5 @@ public:
     bool LoadAll(std::vector<std::pair<uint256, CDiskBlockIndex> >& out);
 };
 
+// tidy headers sync window
 #endif
