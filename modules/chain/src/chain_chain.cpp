@@ -73,3 +73,4 @@ void CChain::SetTip(CBlockIndex* tip) {
 void CChain::Clear() {
     m_chain.clear();
 }
+// clarify logging categories on shutdown
