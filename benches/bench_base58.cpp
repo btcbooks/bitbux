@@ -38,3 +38,4 @@ int main(int argc, char** argv) {
     return 0;
 }
 // harden headers sync window
+// clean up mempool eviction path on shutdown
