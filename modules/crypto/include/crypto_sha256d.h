@@ -24,4 +24,5 @@ uint256 Hash256Pair(const uint256& left, const uint256& right);
 void Checksum4(const unsigned char* data, size_t len, unsigned char* out);
 
 // split merkle branch build
+// reorder checkqueue batching
 #endif
