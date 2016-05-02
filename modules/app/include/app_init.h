@@ -66,4 +66,5 @@ int AppExitCode();
 void AppWaitForShutdown();
 
 // clean up fee estimation sample
+// optimize logging categories on 32-bit builds
 #endif
