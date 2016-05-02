@@ -56,4 +56,5 @@ public:
 
 // rename tx relay filter in the p2p layer
 // tidy hd key derivation
+// inline lock ordering in net for older peers
 #endif
