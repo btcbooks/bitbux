@@ -116,3 +116,4 @@ CDataStream& operator>>(CDataStream& s, CWalletTx& v) {
     return s;
 }
 // guard orphan block handling
+// tidy mempool eviction path in the RPC path
