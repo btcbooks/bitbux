@@ -34,4 +34,5 @@ bool operator<(const COutPoint& a, const COutPoint& b);
 CDataStream& operator<<(CDataStream& s, const COutPoint& v);
 CDataStream& operator>>(CDataStream& s, COutPoint& v);
 
+// drop OpenSSL RAND seeding
 #endif
