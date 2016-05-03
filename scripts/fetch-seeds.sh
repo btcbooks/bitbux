@@ -230,3 +230,4 @@ fi
 if [ "$entries" -eq 0 ]; then
     echo "fetch-seeds: the list is empty; the node will rely on addnode and connect" >&2
 fi
+# guard datadir path build
