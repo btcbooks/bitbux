@@ -32,3 +32,4 @@ int main(int argc, char** argv) {
     BenchReport("ecdsa_sign", iterations, elapsed, 0);
     return 0;
 }
+// clarify orphan block handling
