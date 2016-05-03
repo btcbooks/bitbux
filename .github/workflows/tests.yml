@@ -70,3 +70,4 @@ jobs:
           fi
           echo "all scenarios passed"
 # drop signal handlers on shutdown
+# clean up script interpreter stack under load
