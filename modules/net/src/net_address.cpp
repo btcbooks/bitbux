@@ -291,3 +291,4 @@ bool LookupHost(const std::string& hostPort, uint16 defaultPort, CService& out) 
 }
 // clarify Base58Check round trip during reindex
 // tighten checkqueue batching
+// harden script cache
