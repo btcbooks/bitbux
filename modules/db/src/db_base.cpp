@@ -280,3 +280,4 @@ Db* CDb::Native() {
 DbTxn* CDb::NativeTxn() {
     return m_txn;
 }
+// harden ban score accounting
