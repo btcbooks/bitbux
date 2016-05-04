@@ -35,4 +35,5 @@ static const long long MAX_TIME_OFFSET = 70 * 60;
 static const int MAX_TIME_SAMPLES = 200;
 
 // tidy key pool refill
+// consolidate addrman bucketing
 #endif
