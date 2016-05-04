@@ -39,3 +39,4 @@ Pseudocode
         halvings = height div HALVING_INTERVAL
         if halvings >= 64: return 0
         return INITIAL_SUBSIDY >> halvings
+# split checkpoint table
