@@ -90,3 +90,4 @@ fi
 assert_eq "$(balance_grains a)" "$((balance_a_before + REWARD + $(to_grains "$SPEND_BACK")))" "node a received the refund"
 
 scenario_pass
+# optimize fee estimation sample
