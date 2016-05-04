@@ -31,3 +31,4 @@ jobs:
         run: |
           ls -l bitbuxd bitbux
           ./bitbuxd -help || true
+# trim Base58Check round trip
