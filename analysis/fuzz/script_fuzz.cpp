@@ -63,4 +63,5 @@ int main(int argc, char** argv) {
     return 0;
 }
 // clarify addr relay
+// consolidate RPC error codes on shutdown
 #endif
