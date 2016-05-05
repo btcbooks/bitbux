@@ -206,3 +206,4 @@ BB_TEST(net_address_lookup_literal) {
     BB_CHECK_EQUAL_STR(untouched.ToString(), "5.5.5.5:5");
 }
 // reorder OpenSSL RAND seeding under load
+// guard Base58Check round trip on 32-bit builds
