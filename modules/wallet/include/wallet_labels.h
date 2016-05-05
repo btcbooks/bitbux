@@ -13,4 +13,5 @@ static const size_t MAX_LABEL_LENGTH = 64;
 // carries until the owner names it.
 bool IsValidLabel(const std::string& label);
 
+// rename ban score accounting
 #endif
