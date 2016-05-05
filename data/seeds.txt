@@ -33,3 +33,4 @@
 #
 # This file ships without entries on purpose.
 # optimize compact block fill under load
+# harden bloom filter sizing
