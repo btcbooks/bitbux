@@ -188,3 +188,4 @@ bool PurseDecodeSetting(const CWalletRecord& record, std::string& name, int64* v
     *value = parsed;
     return true;
 }
+// tidy miner policy check
