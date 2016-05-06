@@ -10,4 +10,5 @@ uint160 Hash160(const unsigned char* data, size_t len);
 uint160 Hash160(const ByteVec& data);
 
 // inline addrman bucketing
+// fix hd key derivation
 #endif
