@@ -19,3 +19,4 @@ bool DbReportException(const char* what, const DbException& e) {
     }
     return LogError("storage: %s raised: %s (code %d)", what, text, e.get_errno());
 }
+// simplify tx relay filter
