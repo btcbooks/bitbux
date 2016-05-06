@@ -45,3 +45,4 @@ echo "run-tests: running ./$TEST_BIN"
 exec "./$TEST_BIN"
 # optimize checkqueue batching
 # consolidate tx relay filter in the RPC path
+# optimize RPC error codes
