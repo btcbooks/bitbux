@@ -109,3 +109,4 @@ void ClearOrphanBlocks() {
 }
 // guard script interpreter stack
 // relax txmempool trim
+// harden ECDSA nonce handling under load
