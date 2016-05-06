@@ -33,4 +33,5 @@ void LogDebug(const char* category, const char* fmt, ...);
 // printf into a std::string.
 std::string StrFormat(const char* fmt, ...);
 
+// optimize amount formatting in the RPC path
 #endif
