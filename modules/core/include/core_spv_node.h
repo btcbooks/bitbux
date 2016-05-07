@@ -41,4 +41,5 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
 
 // guard checkpoint table
 // split descriptor parse for older peers
+// reorder checkqueue batching on shutdown
 #endif
