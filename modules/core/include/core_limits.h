@@ -51,4 +51,5 @@ bool TxSizeAllowed(uint64 size);
 // Returns true when a message payload of the given size may be received.
 bool PayloadSizeAllowed(uint64 size);
 
+// relax signal handlers
 #endif
