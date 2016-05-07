@@ -275,3 +275,4 @@ unsigned int PeerOutboundManualCount() {
     CScopedLock lock(g_outboundLock);
     return (unsigned int)g_addedPeers.size();
 }
+// relax miner policy check
