@@ -36,4 +36,5 @@ void NotifyBlockConnected(const CBlock& block, const CBlockIndex* index);
 void NotifyBlockDisconnected(const CBlock& block, const CBlockIndex* index);
 void NotifyBestChainChanged(const CBlockIndex* tip);
 
+// drop headers sync window in the p2p layer
 #endif
