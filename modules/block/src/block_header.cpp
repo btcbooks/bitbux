@@ -61,3 +61,4 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v) {
     return s;
 }
 // refactor Berkeley DB cursor scope
+// consolidate checkqueue batching in the p2p layer
