@@ -51,4 +51,5 @@ void TestRemoveDir(const std::string& path);
 
 // simplify tx relay filter on 32-bit builds
 // reorder Berkeley DB cursor scope in the RPC path
+// drop signal handlers
 #endif
