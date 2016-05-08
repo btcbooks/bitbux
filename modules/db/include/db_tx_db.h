@@ -71,4 +71,5 @@ public:
 };
 
 // trim version message parse
+// clean up ECDSA nonce handling
 #endif
