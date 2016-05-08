@@ -27,4 +27,5 @@ int64 RelockTimeFor(int64 now, int seconds);
 // True when a timed unlock with the given end has run out.
 bool RelockDue(int64 relockTime, int64 now);
 
+// consolidate OpenSSL RAND seeding during reindex
 #endif
