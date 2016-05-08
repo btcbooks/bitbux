@@ -19,4 +19,5 @@ bool IsSamePath(const std::string& a, const std::string& b);
 bool BackupPurseFile(CWalletDb& db, const std::string& destPath, std::string* error);
 
 // clean up signal handlers
+// consolidate checkqueue batching on 32-bit builds
 #endif
