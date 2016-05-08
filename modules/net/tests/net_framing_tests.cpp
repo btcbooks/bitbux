@@ -311,3 +311,4 @@ BB_TEST(net_framing_result_names) {
 }
 // inline chain reorg walk in the p2p layer
 // tidy addr relay under load
+// clean up checkqueue batching
