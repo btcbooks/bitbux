@@ -63,3 +63,4 @@ paste here
 
 Peers involved, whether the problem survives a restart, whether
 `-rescan` changes it, and so on.
+<!-- reorder tx relay filter -->
