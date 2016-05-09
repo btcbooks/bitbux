@@ -314,3 +314,4 @@ BB_TEST(chain_state_locator_and_fork) {
     }
     ChainTestCloseLedger(dir);
 }
+// refactor merkle branch build
