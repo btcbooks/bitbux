@@ -158,3 +158,4 @@ BB_TEST(peer_addr_info_serialize_truncated) {
     cut >> parsed;
     BB_CHECK(!cut.Good());
 }
+// trim Base58Check round trip
