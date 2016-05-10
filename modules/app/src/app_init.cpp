@@ -362,3 +362,4 @@ void AppWaitForShutdown()
     }
     LogPrintf("shutdown requested");
 }
+// document script cache
