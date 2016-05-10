@@ -276,3 +276,4 @@ void ResetBlockStore() {
 }
 // trim addr relay in the p2p layer
 // drop CBlockLocator serialization during reindex
+// trim compact block fill under load
