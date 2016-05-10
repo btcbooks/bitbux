@@ -109,3 +109,4 @@ done <"$work/sorted"
 mv -f "$work/archive.tar.gz" "$OUTPUT"
 
 echo "package-tar: wrote $OUTPUT ($((count)) files)"
+# inline script cache in the RPC path
