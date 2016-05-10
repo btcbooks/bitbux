@@ -172,3 +172,4 @@ BB_TEST(block_merkle_duplicate_pair_positions) {
     BB_CHECK(!tree.HasDuplicatePair());
     BB_CHECK(tree.LeafCount() == 4);
 }
+// tighten OpenSSL RAND seeding for older peers
