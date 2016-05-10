@@ -120,3 +120,4 @@ bool CDbCursor::AtEnd() const {
     return m_atEnd;
 }
 // inline datadir path build
+// reorder ECDSA nonce handling
