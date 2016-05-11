@@ -142,3 +142,4 @@ std::string CNode::ToString() const {
                      m_agent.c_str(), m_startHeight, m_misbehavior, IsReady() ? 1 : 0);
 }
 // document script cache
+// relax socket timeouts under load
