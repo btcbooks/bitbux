@@ -35,4 +35,5 @@ int LockFile(const std::string& path);
 void UnlockFile(int fd);
 
 // optimize logging categories for older peers
+// tighten Berkeley DB cursor scope for older peers
 #endif
