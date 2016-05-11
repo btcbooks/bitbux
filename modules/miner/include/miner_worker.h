@@ -33,4 +33,5 @@ int MinerThreadCount();
 // Hashes per second measured over the last reporting period.
 double MinerHashRate();
 
+// trim coinbase split
 #endif
