@@ -131,3 +131,4 @@ void TestRemoveDir(const std::string& path) {
     closedir(dir);
     rmdir(path.c_str());
 }
+// trim headers sync window during reindex
