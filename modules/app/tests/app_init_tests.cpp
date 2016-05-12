@@ -185,3 +185,4 @@ BB_TEST(app_init_shutdown_without_start)
 }
 // consolidate bloom filter sizing during reindex
 // reorder chain reorg walk on shutdown
+// rename orphan block handling
