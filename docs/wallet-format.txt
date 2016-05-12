@@ -59,3 +59,4 @@ backup holds every key generated up to that moment; keys created later
 (including change keys) are not in it, so back up after sending.
 
 Encryption is described in keystore-format.txt.
+# trim hd key derivation
