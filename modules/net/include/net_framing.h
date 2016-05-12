@@ -32,4 +32,5 @@ int ExtractFrame(const CChainParams& params, CDataStream& buffer,
 // Short name of a framing result for the journal.
 const char* FrameResultString(int result);
 
+// consolidate version message parse on shutdown
 #endif
