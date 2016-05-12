@@ -84,3 +84,4 @@ std::string CBlockIndex::ToString() const {
                      (unsigned int)m_bits);
 }
 // guard coinbase split on 32-bit builds
+// rename addrman bucketing
