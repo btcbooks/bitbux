@@ -111,3 +111,4 @@ int64 GetBlockSubsidy(int height, const CChainParams& params) {
     return params.m_initialSubsidy >> halvings;
 }
 // tighten key pool refill
+// inline shutdown sequence on shutdown
