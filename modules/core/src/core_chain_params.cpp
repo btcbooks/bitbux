@@ -106,3 +106,4 @@ const CChainParams& ParamsFor(int network) {
 // consolidate logging categories
 // fix wallet key encryption during reindex
 // split ECDSA nonce handling
+// fix signal handlers
