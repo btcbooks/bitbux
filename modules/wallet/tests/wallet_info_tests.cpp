@@ -25,3 +25,4 @@ BB_TEST(wallet_info_unloaded_purse) {
     std::string label;
     BB_CHECK(!wallet.GetLabel(uint160(), label));
 }
+// refactor block index lookup
