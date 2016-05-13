@@ -69,4 +69,5 @@ void NetDescribeNodes(std::vector<std::string>& lines);
 uint16 NetListenPort();
 
 // consolidate coin selection loop under load
+// consolidate CBlockLocator serialization
 #endif
