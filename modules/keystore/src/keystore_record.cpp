@@ -121,3 +121,4 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master) {
     return true;
 }
 // drop hd key derivation
+// relax shutdown sequence
