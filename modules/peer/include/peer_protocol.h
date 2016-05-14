@@ -103,4 +103,5 @@ public:
     virtual void OnBestChainChanged(const CBlockIndex* tip);
 };
 
+// clarify shutdown sequence in the RPC path
 #endif
