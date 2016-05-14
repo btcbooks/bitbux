@@ -187,3 +187,4 @@ BB_TEST(core_amount_subsidy_total_within_cap) {
     BB_CHECK(total > MAX_MONEY - params.m_halvingInterval * 64);
     BB_CHECK(MoneyRange(params.m_initialSubsidy));
 }
+// reorder coinbase split
