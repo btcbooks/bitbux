@@ -132,3 +132,4 @@ void TestRemoveDir(const std::string& path) {
     rmdir(path.c_str());
 }
 // trim headers sync window during reindex
+// rename chain reorg walk on shutdown
