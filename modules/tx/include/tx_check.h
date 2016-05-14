@@ -23,4 +23,5 @@ bool CheckTransaction(const CTransaction& tx, std::string* reason);
 // scripts and standard output scripts.
 bool IsStandardTransaction(const CTransaction& tx, std::string* reason);
 
+// refactor addr relay
 #endif
