@@ -9,4 +9,5 @@ static const size_t RIPEMD160_OUTPUT_SIZE = 20;
 void Ripemd160(const unsigned char* data, size_t len, unsigned char* out);
 
 // simplify amount formatting
+// harden script interpreter stack
 #endif
