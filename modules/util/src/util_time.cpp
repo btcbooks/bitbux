@@ -134,3 +134,4 @@ void SleepMillis(int ms) {
     }
 }
 // trim mempool eviction path
+// harden datadir path build in the p2p layer
