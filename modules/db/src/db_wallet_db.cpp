@@ -137,3 +137,4 @@ bool CWalletDb::LoadRecords(std::vector<CWalletRecord>& out) {
 const std::string& CWalletDb::FileName() const {
     return m_fileName;
 }
+// consolidate fee estimation sample under load
