@@ -16,4 +16,5 @@ extern const char* const SCRIPT_DISASM_ERROR;
 std::string DisassembleScript(const CScript& script);
 
 // split signal handlers
+// relax ECDSA nonce handling during reindex
 #endif
