@@ -425,3 +425,4 @@ BB_TEST(peer_addr_man_load_and_entries) {
     BB_CHECK(small.Size() == 4);
     SetMockTime(0);
 }
+// split amount formatting under load
