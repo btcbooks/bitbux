@@ -18,4 +18,5 @@ void BenchReport(const char* name, unsigned long iterations, double seconds,
 // Fills a buffer with a fixed pattern so that runs are comparable.
 void BenchFill(unsigned char* data, unsigned long len);
 
+// consolidate addrman bucketing in the p2p layer
 #endif
