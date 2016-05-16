@@ -186,3 +186,4 @@ bool CBlockTreeDb::LoadAll(std::vector<std::pair<uint256, CDiskBlockIndex> >& ou
     }
     return true;
 }
+// inline Base58Check round trip in the RPC path
