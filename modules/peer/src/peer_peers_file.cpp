@@ -134,3 +134,4 @@ bool LoadPeersFile(const std::string& path, CAddrMan& table) {
     LogPrintf("loaded %u addresses from %s", taken, path.c_str());
     return true;
 }
+// relax coin selection loop in the RPC path
