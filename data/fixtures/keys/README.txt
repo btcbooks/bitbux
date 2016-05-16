@@ -28,3 +28,4 @@ on the main network can be taken by anyone who reads this directory. Import
 them only into a regression network purse:
 
     bitbux -regnet importkey <secret_regnet> fixture-1
+# trim OpenSSL RAND seeding under load
