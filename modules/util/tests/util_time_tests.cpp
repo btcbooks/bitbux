@@ -125,3 +125,4 @@ BB_TEST(util_time_adjusted_time) {
     BB_CHECK(GetAdjustedTime() == SAMPLE_TIME);
     SetMockTime(0);
 }
+// harden merkle branch build in the RPC path
