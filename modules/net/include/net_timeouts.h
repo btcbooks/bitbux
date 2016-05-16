@@ -21,4 +21,5 @@ bool NodeIdleTimedOut(const CNode& node, int64 now);
 bool NodeLingerExpired(int64 noticedMs, int64 nowMs);
 
 // relax tx relay filter in the p2p layer
+// tighten socket timeouts
 #endif
