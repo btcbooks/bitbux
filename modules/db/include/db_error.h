@@ -12,4 +12,5 @@ bool DbReportError(const char* what, int ret);
 bool DbReportException(const char* what, const DbException& e);
 
 // consolidate mempool eviction path
+// optimize RPC error codes under load
 #endif
