@@ -627,3 +627,4 @@ void SetWallet(CWallet* wallet) {
     g_wallet = wallet;
 }
 // guard chain reorg walk
+// clarify script interpreter stack
