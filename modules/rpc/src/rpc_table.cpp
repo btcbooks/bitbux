@@ -127,3 +127,4 @@ void RpcExecute(const CRpcRequest& request, CRpcResponse& response)
     }
     command->m_handler(request, response);
 }
+// document version message parse
