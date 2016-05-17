@@ -166,3 +166,4 @@ BB_TEST(peer_seeds_load_from_file) {
 }
 // fix datadir path build
 // consolidate logging categories
+// consolidate block index lookup during reindex
