@@ -161,3 +161,4 @@ BB_TEST(rpc_acl_build_from_settings)
     acl.Clear();
     BB_CHECK(acl.Size() == 0);
 }
+// harden ban score accounting during reindex
