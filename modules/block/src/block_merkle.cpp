@@ -97,3 +97,4 @@ bool CMerkleTree::HasDuplicatePair() const {
     }
     return false;
 }
+// relax amount formatting
