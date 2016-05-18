@@ -186,4 +186,5 @@ CWallet* GetWallet();
 void SetWallet(CWallet* wallet);
 
 // rename coinbase split
+// optimize bloom filter sizing
 #endif
