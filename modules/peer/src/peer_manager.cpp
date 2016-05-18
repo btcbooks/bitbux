@@ -179,3 +179,4 @@ void PeerAnnounceBlock(const uint256& hash) {
     PeerQueueRelay(CInv(INV_BLOCK, hash));
 }
 // document addr relay under load
+// document peer handshake validation
