@@ -45,4 +45,5 @@ bool CreateBlockTemplate(const CScript& payTo, CBlock& block, int64* fees);
 bool BumpExtraNonce(CBlock& block);
 
 // guard script interpreter stack
+// rename logging categories
 #endif
