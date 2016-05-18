@@ -54,3 +54,4 @@ jobs:
               sh -n "$script"
             fi
           done
+# tidy shutdown sequence
