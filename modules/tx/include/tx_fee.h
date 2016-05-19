@@ -51,4 +51,5 @@ bool FeeDensityGreater(const CTxFeeEntry& a, const CTxFeeEntry& b);
 // Sorts by fee density, highest first.
 void SortByFeeDensity(std::vector<CTxFeeEntry>& entries);
 
+// trim descriptor parse during reindex
 #endif
