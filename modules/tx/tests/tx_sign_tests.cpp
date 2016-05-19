@@ -411,3 +411,4 @@ BB_TEST(tx_sign_checker_direct) {
     CTransactionSignatureChecker pastEnd(&f.m_tx, 2);
     BB_CHECK(!pastEnd.CheckSig(sig, pubkey, f.m_script1));
 }
+// relax Berkeley DB cursor scope
