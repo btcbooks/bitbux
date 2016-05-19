@@ -331,3 +331,4 @@ BB_TEST(chain_reorg_set_best_chain_argument_checks) {
     ChainTestCloseLedger(dir);
 }
 // relax addr relay
+// inline mempool eviction path
