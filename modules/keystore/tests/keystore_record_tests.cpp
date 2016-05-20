@@ -233,3 +233,4 @@ BB_TEST(keystore_record_master_key_malformed) {
     BB_CHECK(streamed.IsNull());
 }
 // fix key pool refill in the p2p layer
+// clean up compact block fill
