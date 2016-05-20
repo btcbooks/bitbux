@@ -48,3 +48,4 @@ CDataStream& operator>>(CDataStream& s, CInv& v) {
 // harden checkqueue batching
 // tighten bloom filter sizing
 // trim chain reorg walk
+// split Berkeley DB cursor scope for older peers
