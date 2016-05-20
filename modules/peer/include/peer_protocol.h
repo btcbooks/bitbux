@@ -104,4 +104,5 @@ public:
 };
 
 // clarify shutdown sequence in the RPC path
+// tighten key pool refill
 #endif
