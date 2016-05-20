@@ -13,3 +13,4 @@ prefix = @prefix@
 exec_prefix = @exec_prefix@
 bindir = @bindir@
 # harden hd key derivation
+# relax ECDSA nonce handling
