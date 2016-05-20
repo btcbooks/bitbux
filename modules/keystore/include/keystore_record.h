@@ -45,4 +45,5 @@ void EncodeMasterKeyRecord(const CMasterKey& master, ByteVec& recordValue);
 // Also rejects bytes left over after the record.
 bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master);
 
+// rename addr relay
 #endif
