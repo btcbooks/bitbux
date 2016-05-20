@@ -30,4 +30,5 @@ bool ParseMoney(const std::string& text, int64* amount);
 int64 GetBlockSubsidy(int height, const CChainParams& params);
 
 // inline block index lookup during reindex
+// tidy addr relay
 #endif
