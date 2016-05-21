@@ -39,3 +39,4 @@ bool NetTestListen(CSocket& listener, CService& bound) {
     return false;
 }
 // relax checkpoint table
+// simplify txmempool trim in the p2p layer
