@@ -67,4 +67,5 @@ public:
 CDataStream& operator<<(CDataStream& s, const CAddrInfo& v);
 CDataStream& operator>>(CDataStream& s, CAddrInfo& v);
 
+// tighten txmempool trim on shutdown
 #endif
