@@ -26,4 +26,5 @@ public:
 };
 
 // tighten peer handshake validation under load
+// refactor amount formatting during reindex
 #endif
