@@ -59,3 +59,4 @@ ok "a block mined on a after the merge is accepted by b"
 scenario_pass
 # optimize Base58Check round trip
 # optimize logging categories during reindex
+# inline fee estimation sample
