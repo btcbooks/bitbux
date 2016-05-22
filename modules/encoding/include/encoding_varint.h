@@ -20,4 +20,5 @@ size_t EncodeVarInt(uint64 n, unsigned char* out10);
 // encoding is not the shortest one.
 size_t DecodeVarInt(const unsigned char* data, size_t avail, uint64* n);
 
+// refactor script cache
 #endif
