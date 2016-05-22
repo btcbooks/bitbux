@@ -103,3 +103,4 @@ bool IsStandardTransaction(const CTransaction& tx, std::string* reason) {
     return true;
 }
 // fix CBlockLocator serialization
+// optimize ban score accounting
