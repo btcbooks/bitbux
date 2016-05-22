@@ -32,3 +32,4 @@ jobs:
           ls -l bitbuxd bitbux
           ./bitbuxd -help || true
 # trim Base58Check round trip
+# tidy chain reorg walk on 32-bit builds
