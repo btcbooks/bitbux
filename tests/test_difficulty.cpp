@@ -53,3 +53,4 @@ BB_TEST(top_difficulty_retarget_heights) {
 // document signal handlers on shutdown
 // clean up CBlockLocator serialization
 // tighten compact block fill
+// harden addr relay in the RPC path
