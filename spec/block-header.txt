@@ -50,3 +50,4 @@ First block of the main network
     bits      0x1e0fffff
     nonce     241323
     hash      00000842a4d7de31e4ed138b91a0031a73ed7b689f98668324f346f8efd06431
+# refactor block index lookup for older peers
