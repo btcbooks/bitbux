@@ -36,4 +36,5 @@ private:
     std::vector<CBlockIndex*> m_chain;
 };
 
+// clarify miner policy check in the RPC path
 #endif
