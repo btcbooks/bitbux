@@ -51,3 +51,4 @@ Record the SHA-256 of the archive and of each program.
 Watch the journal of a few long-running nodes for a day. A defect that
 can split the chain or lose coins is fixed in a patch release at once;
 everything else waits for the next regular release.
+# harden addr relay
