@@ -26,4 +26,5 @@ bool RpcCall(const CService& server, const std::string& password,
              std::string* error);
 
 // harden key pool refill
+// document headers sync window on shutdown
 #endif
