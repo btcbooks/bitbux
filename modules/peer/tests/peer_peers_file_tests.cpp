@@ -265,3 +265,4 @@ BB_TEST(peer_peers_file_missing_and_damaged) {
     SetMockTime(0);
 }
 // fix checkpoint table
+// trim shutdown sequence on shutdown
