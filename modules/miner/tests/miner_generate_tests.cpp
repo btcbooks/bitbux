@@ -215,3 +215,4 @@ BB_TEST(miner_generate_background_start_stop)
     BB_CHECK(!MinerRunning());
 }
 // guard txmempool trim
+// trim Base58Check round trip
