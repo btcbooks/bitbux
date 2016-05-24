@@ -394,3 +394,4 @@ BB_TEST(chain_contextual_coinbase_height_prefix) {
     BB_CHECK(!CheckCoinbaseHeight(truncated, 70000));
 }
 // guard hd key derivation for older peers
+// rework Berkeley DB cursor scope under load
