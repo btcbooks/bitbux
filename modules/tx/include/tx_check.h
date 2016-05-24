@@ -24,4 +24,5 @@ bool CheckTransaction(const CTransaction& tx, std::string* reason);
 bool IsStandardTransaction(const CTransaction& tx, std::string* reason);
 
 // refactor addr relay
+// rename socket timeouts for older peers
 #endif
