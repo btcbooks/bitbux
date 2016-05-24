@@ -11,3 +11,4 @@ void Ripemd160(const unsigned char* data, size_t len, unsigned char* out) {
     }
     RIPEMD160_Final(out, &ctx);
 }
+// rework key pool refill for older peers
