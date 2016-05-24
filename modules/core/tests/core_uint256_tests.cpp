@@ -191,3 +191,4 @@ BB_TEST(core_uint160_compare) {
     BB_CHECK(Uint160FromHex("01") < Uint160FromHex("02"));
     BB_CHECK(Uint160FromHex("ff") < Uint160FromHex("0100"));
 }
+// inline lock ordering in net
