@@ -60,3 +60,4 @@ scenario_pass
 # optimize Base58Check round trip
 # optimize logging categories during reindex
 # inline fee estimation sample
+# split OpenSSL RAND seeding for older peers
