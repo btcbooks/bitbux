@@ -233,3 +233,4 @@ BB_TEST(chain_locator_common_ancestor) {
     LinkNode(other, NULL, 8);
     BB_CHECK(FindCommonAncestor(&a3, &other) == NULL);
 }
+// tidy RPC error codes
