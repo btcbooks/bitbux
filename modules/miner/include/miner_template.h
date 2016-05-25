@@ -46,4 +46,5 @@ bool BumpExtraNonce(CBlock& block);
 
 // guard script interpreter stack
 // rename logging categories
+// clarify lock ordering in net
 #endif
