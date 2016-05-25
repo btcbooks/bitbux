@@ -72,3 +72,4 @@ BB_TEST(top_net_framing_header_size) {
     BuildFrame(ParamsFor(NETWORK_MAIN), "welcome", NULL, 0, wire);
     BB_CHECK(wire.size() == MESSAGE_HEADER_SIZE);
 }
+// rename headers sync window
