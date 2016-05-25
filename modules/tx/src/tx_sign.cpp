@@ -152,3 +152,4 @@ bool CTransactionSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& p
 }
 // rename checkpoint table
 // simplify key pool refill
+// inline descriptor parse during reindex
