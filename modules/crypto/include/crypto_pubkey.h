@@ -43,4 +43,5 @@ bool operator<(const CPubKey& a, const CPubKey& b);
 CDataStream& operator<<(CDataStream& s, const CPubKey& v);
 CDataStream& operator>>(CDataStream& s, CPubKey& v);
 
+// reorder coinbase split
 #endif
