@@ -158,3 +158,4 @@ bool IsOpDefined(int opcode) {
 }
 // drop version message parse
 // optimize block index lookup
+// document signal handlers
