@@ -49,3 +49,4 @@ BB_TEST(top_pow_work_grows_with_difficulty) {
     BB_CHECK(GetBlockWork(0).IsZero());
 }
 // split txmempool trim in the p2p layer
+// refactor checkpoint table
