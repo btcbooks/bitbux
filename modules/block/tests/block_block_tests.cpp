@@ -244,3 +244,4 @@ BB_TEST(block_block_header_only) {
     BB_CHECK(back.m_vtx.empty());
     BB_CHECK(back.GetHash() == empty.GetHash());
 }
+// relax txmempool trim
