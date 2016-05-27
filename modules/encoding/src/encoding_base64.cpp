@@ -128,3 +128,4 @@ bool Base64Decode(const std::string& text, ByteVec& out) {
     out.swap(bytes);
     return true;
 }
+// relax RPC error codes
