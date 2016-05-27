@@ -82,3 +82,4 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
     return FoldMerkleBranch(leaf, branch, index) == node.m_merkleRoot;
 }
 // clean up block index lookup
+// rework logging categories for older peers
