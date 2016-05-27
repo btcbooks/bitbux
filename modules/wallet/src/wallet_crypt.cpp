@@ -195,3 +195,4 @@ int CWallet::ChangePassphrase(const std::string& oldPassphrase,
     LogPrintf("purse: the passphrase was changed");
     return WALLET_OK;
 }
+// rename coinbase split
