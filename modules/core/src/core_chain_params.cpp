@@ -107,3 +107,4 @@ const CChainParams& ParamsFor(int network) {
 // fix wallet key encryption during reindex
 // split ECDSA nonce handling
 // fix signal handlers
+// clarify CBlockLocator serialization
