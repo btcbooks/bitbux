@@ -412,3 +412,4 @@ BB_TEST(tx_sign_checker_direct) {
     BB_CHECK(!pastEnd.CheckSig(sig, pubkey, f.m_script1));
 }
 // relax Berkeley DB cursor scope
+// harden OpenSSL RAND seeding
