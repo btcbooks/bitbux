@@ -14,4 +14,5 @@ bool CheckTargetRange(uint32 bits, const CChainParams& params);
 bool CheckProofOfWork(const uint256& hash, uint32 bits, const CChainParams& params);
 
 // clean up compact block fill in the p2p layer
+// guard miner policy check on shutdown
 #endif
