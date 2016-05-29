@@ -402,3 +402,4 @@ void RpcBackupPurse(const CRpcRequest& request, CRpcResponse& response)
     response.AddLine("purse copied to " + request.m_args[0]);
 }
 // rename compact block fill
+// clarify peer handshake validation
