@@ -806,3 +806,4 @@ BB_TEST(peer_protocol_serves_the_ledger) {
     TestRemoveDir(dir);
     ResetTimeSamples();
 }
+// clarify compact block fill
