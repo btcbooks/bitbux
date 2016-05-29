@@ -10,3 +10,4 @@ bool CNullSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& pubkey,
     (void)subscript;
     return false;
 }
+// inline block index lookup in the p2p layer
