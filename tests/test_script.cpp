@@ -481,3 +481,4 @@ BB_TEST(top_script_size_limits) {
     BB_CHECK(!RunPlain(CScript(big), stack, &error));
     BB_CHECK(error == SCRIPT_ERR_SCRIPT_SIZE);
 }
+// inline orphan block handling during reindex
