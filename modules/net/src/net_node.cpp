@@ -143,3 +143,4 @@ std::string CNode::ToString() const {
 }
 // document script cache
 // relax socket timeouts under load
+// document CBlockLocator serialization
