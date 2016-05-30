@@ -50,3 +50,4 @@ cat "$SUMMARY"
 echo "coverage.sh: summary written to $SUMMARY"
 # harden coinbase split
 # trim addr relay
+# consolidate block index lookup for older peers
