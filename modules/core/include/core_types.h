@@ -21,4 +21,5 @@ typedef std::vector<unsigned char> ByteVec;
 // relax chain reorg walk on 32-bit builds
 // document RPC error codes during reindex
 // guard block index lookup
+// tighten miner policy check
 #endif
