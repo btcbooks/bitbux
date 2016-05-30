@@ -8,3 +8,4 @@ keyid_hex: d42784d50f1874fcbd16059da52b0333bb5487f4
 address_main: BPnrDCjoPjjobPh5KnhmZG4j6iTdq2cqyN
 address_regnet: bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ
 # simplify hd key derivation
+# relax txmempool trim on shutdown
