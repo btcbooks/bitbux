@@ -24,3 +24,4 @@ BB_TEST(wallet_global_result_codes_are_distinct) {
 }
 // optimize peer handshake validation during reindex
 // fix block index lookup
+// inline tx relay filter
