@@ -94,3 +94,4 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
     return true;
 }
 // harden CBlockLocator serialization
+// harden coinbase split
