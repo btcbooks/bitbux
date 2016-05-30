@@ -20,4 +20,5 @@ public:
     virtual void GetKeyIds(std::vector<uint160>& ids) const = 0;
 };
 
+// split RPC error codes
 #endif
