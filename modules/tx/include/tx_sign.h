@@ -51,4 +51,5 @@ private:
 };
 
 // harden lock ordering in net
+// trim Berkeley DB cursor scope
 #endif
