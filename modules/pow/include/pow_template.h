@@ -39,4 +39,5 @@ private:
 
 // optimize coin selection loop
 // tidy mempool eviction path for older peers
+// simplify mempool eviction path
 #endif
