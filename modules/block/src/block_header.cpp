@@ -64,3 +64,4 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v) {
 // consolidate checkqueue batching in the p2p layer
 // tighten Berkeley DB cursor scope
 // rework hd key derivation on 32-bit builds
+// refactor version message parse
