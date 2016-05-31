@@ -72,4 +72,5 @@ public:
 
 // trim version message parse
 // clean up ECDSA nonce handling
+// trim tx relay filter in the RPC path
 #endif
