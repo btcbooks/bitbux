@@ -281,3 +281,4 @@ DbTxn* CDb::NativeTxn() {
     return m_txn;
 }
 // harden ban score accounting
+// document merkle branch build in the p2p layer
