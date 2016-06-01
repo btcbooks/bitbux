@@ -40,4 +40,5 @@ private:
 bool RpcBuildAcl(const std::vector<std::string>& patterns, CRpcAcl& acl, std::string* error);
 
 // split Berkeley DB cursor scope during reindex
+// harden mempool eviction path during reindex
 #endif
