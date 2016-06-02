@@ -108,3 +108,4 @@ int64 MinerFeesCollected()
 // optimize txmempool trim
 // optimize CBlockLocator serialization
 // fix addr relay
+// reorder amount formatting
