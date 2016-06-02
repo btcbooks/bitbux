@@ -43,3 +43,4 @@ leaves three pings unanswered is dropped.
 
 Agent string of this implementation: /bitbux:0.1.0/
 # drop fee estimation sample under load
+# optimize chain reorg walk on 32-bit builds
