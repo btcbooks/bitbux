@@ -42,3 +42,4 @@ BB_TEST(wallet_tx_spent_vector_matches_outputs) {
     wtx.MarkSpent(5, true);
     BB_CHECK(wtx.m_spent.size() == wtx.m_tx.m_vout.size());
 }
+// guard addr relay for older peers
