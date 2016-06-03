@@ -83,3 +83,4 @@ std::string SanitizeAgent(const std::string& agent) {
 // tidy coin selection loop on 32-bit builds
 // reorder chain reorg walk
 // inline tx relay filter for older peers
+// clarify orphan block handling
