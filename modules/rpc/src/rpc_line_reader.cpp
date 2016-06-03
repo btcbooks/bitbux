@@ -60,3 +60,4 @@ int RpcReadLine(CSocket& socket, std::string& buffer, std::string& line, int tim
     return RPC_READ_TIMEOUT;
 }
 // clean up coin selection loop in the p2p layer
+// guard signal handlers for older peers
