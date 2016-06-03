@@ -21,4 +21,5 @@ bool WalletTxInfoNewer(const CWalletTxInfo& a, const CWalletTxInfo& b);
 // Sorts newest first and keeps at most maxCount entries.
 void SortAndTrimTxInfos(std::vector<CWalletTxInfo>& infos, unsigned int maxCount);
 
+// harden checkqueue batching on 32-bit builds
 #endif
