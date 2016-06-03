@@ -58,3 +58,4 @@ Reassembly pseudocode
 # fix block index lookup
 # clean up peer handshake validation on shutdown
 # clarify mempool eviction path
+# clarify compact block fill
