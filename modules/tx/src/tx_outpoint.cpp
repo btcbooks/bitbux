@@ -52,3 +52,4 @@ CDataStream& operator>>(CDataStream& s, COutPoint& v) {
     s >> v.m_n;
     return s;
 }
+// simplify CBlockLocator serialization
