@@ -34,4 +34,5 @@ bool SetExtraNonce(CBlock& block, unsigned int extraNonce);
 
 // optimize RPC error codes under load
 // tighten addrman bucketing
+// tidy wallet key encryption
 #endif
