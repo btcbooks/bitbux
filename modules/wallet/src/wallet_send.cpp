@@ -190,3 +190,4 @@ int CWallet::SendMoney(const uint160& dest, int64 amount, uint256* txid, std::st
 }
 // tidy addr relay
 // fix txmempool trim
+// optimize wallet key encryption on shutdown
