@@ -66,3 +66,4 @@ void HmacSha512(const unsigned char* key, size_t keyLen,
     OPENSSL_cleanse(&ctx, sizeof(ctx));
 }
 // refactor checkqueue batching during reindex
+// reorder script interpreter stack under load
