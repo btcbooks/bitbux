@@ -53,4 +53,5 @@ bool RpcParseResponse(const std::string& text, CRpcResponse& out, std::string* e
 std::string RpcSanitizeLine(const std::string& text);
 
 // drop Berkeley DB cursor scope
+// fix version message parse for older peers
 #endif
