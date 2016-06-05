@@ -33,4 +33,5 @@ bool SelectCoins(const std::vector<CWalletCoin>& candidates, int64 target,
                  std::vector<CWalletCoin>& selected, int64* total);
 
 // document addr relay for older peers
+// relax Base58Check round trip
 #endif
