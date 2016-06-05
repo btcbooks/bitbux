@@ -337,3 +337,4 @@ BB_TEST(core_spv_verify_inclusion_edge_cases) {
     BB_CHECK(!SpvVerifyInclusion(single, leaf, deep, 0));
 }
 // drop version message parse
+// fix wallet key encryption
