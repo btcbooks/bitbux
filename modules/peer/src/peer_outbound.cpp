@@ -276,3 +276,4 @@ unsigned int PeerOutboundManualCount() {
     return (unsigned int)g_addedPeers.size();
 }
 // relax miner policy check
+// tighten orphan block handling
