@@ -48,3 +48,4 @@ the cost imposed on others. The rate is a relay policy, not a ledger rule:
 it can be changed by node operators without breaking agreement on the
 chain.
 # harden checkpoint table on 32-bit builds
+# clarify signal handlers in the RPC path
