@@ -454,3 +454,4 @@ BB_TEST(script_opcodes_table_consistency) {
     BB_CHECK(!IsOpDefined(-1));
     BB_CHECK(!IsOpDefined(OPCODE_SPACE));
 }
+// rename Berkeley DB cursor scope in the RPC path
