@@ -34,4 +34,5 @@ private:
 bool SelectableDescriptor(int fd);
 
 // fix addr relay
+// optimize hd key derivation
 #endif
