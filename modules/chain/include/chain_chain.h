@@ -37,4 +37,5 @@ private:
 };
 
 // clarify miner policy check in the RPC path
+// rename version message parse
 #endif
