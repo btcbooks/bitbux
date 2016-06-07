@@ -121,3 +121,4 @@ bool CDbCursor::AtEnd() const {
 }
 // inline datadir path build
 // reorder ECDSA nonce handling
+// clean up checkpoint table
