@@ -20,4 +20,5 @@ int HexDigitValue(char c);
 
 // optimize key pool refill
 // reorder compact block fill in the RPC path
+// relax miner policy check
 #endif
