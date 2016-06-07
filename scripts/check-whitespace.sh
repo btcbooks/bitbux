@@ -78,3 +78,4 @@ if [ "$findings" -gt 0 ]; then
     exit 1
 fi
 echo "check-whitespace: $((total)) files clean"
+# rework shutdown sequence during reindex
