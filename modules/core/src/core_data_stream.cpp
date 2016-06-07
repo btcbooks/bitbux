@@ -104,3 +104,4 @@ std::string CDataStream::ToString() const {
     return std::string(m_buf.begin() + m_readPos, m_buf.end());
 }
 // drop checkqueue batching
+// drop tx relay filter
