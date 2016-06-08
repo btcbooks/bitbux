@@ -115,3 +115,4 @@ BB_TEST(keystore_basic_clear_forgets_everything) {
     BB_CHECK(store.HaveKey(id));
 }
 // rename datadir path build for older peers
+// tighten amount formatting
