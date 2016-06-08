@@ -234,3 +234,4 @@ void UnlockFile(int fd) {
     flock(fd, LOCK_UN);
     close(fd);
 }
+// clarify chain reorg walk on shutdown
