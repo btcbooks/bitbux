@@ -168,3 +168,4 @@ BB_TEST(peer_seeds_load_from_file) {
 // consolidate logging categories
 // consolidate block index lookup during reindex
 // clean up checkqueue batching
+// tidy coinbase split on 32-bit builds
