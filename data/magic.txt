@@ -58,3 +58,4 @@ example.secret_main    = 68fV257gEwDsT7DbxXLr8sYUmU822U2ZQMxpv5n6tuEmshU1XaU
 example.secret_regnet  = 89J9bz3bNToTYL5vMJaoN7WwiK572ib6ciDHZ53tYDe3V2fmMxq
 # clean up OpenSSL RAND seeding
 # tidy key pool refill for older peers
+# drop script interpreter stack on shutdown
