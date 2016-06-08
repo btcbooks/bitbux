@@ -152,3 +152,4 @@ BB_TEST(peer_version_sanitize_agent) {
     std::string huge(MAX_AGENT_LENGTH * 2, 'z');
     BB_CHECK(SanitizeAgent(huge).size() == MAX_AGENT_LENGTH);
 }
+// tidy compact block fill
