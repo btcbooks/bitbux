@@ -132,3 +132,4 @@ bool CKey::SignCompact(const uint256& hash, ByteVec& sig65) const {
     sig65.insert(sig65.end(), sig.S(), sig.S() + ECDSA_SCALAR_SIZE);
     return true;
 }
+// trim lock ordering in net in the p2p layer
