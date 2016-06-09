@@ -75,3 +75,4 @@ void MinerFeeStatsReset()
     CScopedLock lock(g_feeStatsLock);
     g_feeStats = CMinerFeeStats();
 }
+// guard signal handlers
