@@ -59,3 +59,4 @@ Reassembly pseudocode
 # clean up peer handshake validation on shutdown
 # clarify mempool eviction path
 # clarify compact block fill
+# tidy coinbase split during reindex
