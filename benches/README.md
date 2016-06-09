@@ -26,3 +26,4 @@ directory under /tmp. Compare runs on the same machine only, and run each
 program a few times before trusting a difference.
 <!-- guard version message parse on shutdown -->
 <!-- rework headers sync window -->
+<!-- fix ECDSA nonce handling -->
