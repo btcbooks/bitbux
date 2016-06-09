@@ -43,3 +43,4 @@ BB_TEST(wallet_tx_spent_vector_matches_outputs) {
     BB_CHECK(wtx.m_spent.size() == wtx.m_tx.m_vout.size());
 }
 // guard addr relay for older peers
+// refactor txmempool trim in the RPC path
