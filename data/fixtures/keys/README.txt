@@ -29,3 +29,4 @@ them only into a regression network purse:
 
     bitbux -regnet importkey <secret_regnet> fixture-1
 # trim OpenSSL RAND seeding under load
+# clarify OpenSSL RAND seeding
