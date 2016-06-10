@@ -126,3 +126,4 @@ BB_TEST(util_time_adjusted_time) {
     SetMockTime(0);
 }
 // harden merkle branch build in the RPC path
+// tidy checkqueue batching during reindex
