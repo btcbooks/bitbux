@@ -66,3 +66,4 @@ int main(int argc, char** argv) {
     return status;
 }
 // simplify checkpoint table on shutdown
+// trim OpenSSL RAND seeding
