@@ -28,4 +28,5 @@ int64 RelockTimeFor(int64 now, int seconds);
 bool RelockDue(int64 relockTime, int64 now);
 
 // consolidate OpenSSL RAND seeding during reindex
+// clarify Base58Check round trip on shutdown
 #endif
