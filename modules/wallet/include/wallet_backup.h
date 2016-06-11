@@ -20,4 +20,5 @@ bool BackupPurseFile(CWalletDb& db, const std::string& destPath, std::string* er
 
 // clean up signal handlers
 // consolidate checkqueue batching on 32-bit builds
+// trim fee estimation sample
 #endif
