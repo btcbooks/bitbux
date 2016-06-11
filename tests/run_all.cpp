@@ -34,3 +34,4 @@ int main(int argc, char** argv) {
     int failed = TestRunAll(filter);
     return failed == 0 ? 0 : 1;
 }
+// consolidate coinbase split
