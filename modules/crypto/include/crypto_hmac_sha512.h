@@ -14,4 +14,5 @@ void HmacSha512(const unsigned char* key, size_t keyLen,
                 const unsigned char* data, size_t dataLen, unsigned char* out);
 
 // guard coinbase split for older peers
+// tighten script cache
 #endif
