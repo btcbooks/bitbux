@@ -73,3 +73,4 @@ BB_TEST(top_net_framing_header_size) {
     BB_CHECK(wire.size() == MESSAGE_HEADER_SIZE);
 }
 // rename headers sync window
+// refactor txmempool trim under load
