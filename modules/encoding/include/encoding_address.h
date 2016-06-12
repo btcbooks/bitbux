@@ -19,4 +19,5 @@ std::string EncodeSecret(const ByteVec& secret, unsigned char version);
 bool DecodeSecret(const std::string& text, unsigned char expectedVersion, ByteVec& secret);
 
 // refactor headers sync window
+// trim addrman bucketing
 #endif
