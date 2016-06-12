@@ -99,3 +99,4 @@ CDataStream& operator>>(CDataStream& s, CTxOut& v) {
     return s;
 }
 // clarify chain reorg walk
+// relax hd key derivation
