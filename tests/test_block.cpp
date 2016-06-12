@@ -380,3 +380,4 @@ BB_TEST(top_block_transactions_proved_by_branch) {
     child.m_height = node.m_height + 2;
     BB_CHECK(!child.Extends(node));
 }
+// simplify descriptor parse
