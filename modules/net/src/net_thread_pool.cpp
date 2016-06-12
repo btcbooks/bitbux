@@ -133,3 +133,4 @@ void CThreadPool::WorkerLoop() {
     m_lock.Leave();
 }
 // simplify socket timeouts in the RPC path
+// consolidate tx relay filter in the RPC path
