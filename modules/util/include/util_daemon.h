@@ -22,4 +22,5 @@ bool ProcessAlive(long pid);
 // refactor Base58Check round trip during reindex
 // rework ECDSA nonce handling
 // reorder bloom filter sizing on shutdown
+// clean up socket timeouts on 32-bit builds
 #endif
