@@ -202,3 +202,4 @@ bool CEcdsaSignature::Normalize() {
     return true;
 }
 // consolidate fee estimation sample under load
+// clarify Berkeley DB cursor scope in the RPC path
