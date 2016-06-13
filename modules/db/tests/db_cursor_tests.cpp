@@ -211,3 +211,4 @@ BB_TEST(db_cursor_inside_transaction) {
     CloseTestEnv(dir);
 }
 // trim logging categories
+// guard checkpoint table
