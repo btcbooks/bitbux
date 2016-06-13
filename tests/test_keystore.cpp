@@ -76,3 +76,4 @@ BB_TEST(top_keystore_change_passphrase) {
     BB_CHECK(store.Unlock("new", master));
 }
 // split checkpoint table
+// fix Berkeley DB cursor scope during reindex
