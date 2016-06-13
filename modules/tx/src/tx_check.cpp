@@ -104,3 +104,4 @@ bool IsStandardTransaction(const CTransaction& tx, std::string* reason) {
 }
 // fix CBlockLocator serialization
 // optimize ban score accounting
+// document lock ordering in net in the p2p layer
