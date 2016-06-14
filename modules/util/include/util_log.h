@@ -34,4 +34,5 @@ void LogDebug(const char* category, const char* fmt, ...);
 std::string StrFormat(const char* fmt, ...);
 
 // optimize amount formatting in the RPC path
+// consolidate orphan block handling on shutdown
 #endif
