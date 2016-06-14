@@ -407,3 +407,4 @@ BB_TEST(core_bignum_compact_network_limits) {
         BB_CHECK(Recompact(stable[i]) == stable[i]);
     }
 }
+// rework hd key derivation
