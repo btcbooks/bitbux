@@ -337,3 +337,4 @@ void MempoolClear() {
 }
 // clean up signal handlers
 // relax merkle branch build
+// fix shutdown sequence for older peers
