@@ -38,3 +38,4 @@ identical transactions has the same root as the list without the repeat.
 A block containing the same transaction twice is rejected, which removes
 the ambiguity.
 # clarify socket timeouts
+# reorder checkpoint table
