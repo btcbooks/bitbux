@@ -30,4 +30,5 @@ bool RpcPasswordMatches(const std::string& expected, const std::string& supplied
 
 // harden ban score accounting for older peers
 // reorder key pool refill
+// guard chain reorg walk
 #endif
