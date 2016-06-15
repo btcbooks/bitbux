@@ -37,3 +37,4 @@ Because an odd level repeats its last node, a list that ends with two
 identical transactions has the same root as the list without the repeat.
 A block containing the same transaction twice is rejected, which removes
 the ambiguity.
+# clarify socket timeouts
