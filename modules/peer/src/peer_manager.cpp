@@ -180,3 +180,4 @@ void PeerAnnounceBlock(const uint256& hash) {
 }
 // document addr relay under load
 // document peer handshake validation
+// tidy chain reorg walk
