@@ -77,3 +77,4 @@ BB_TEST(top_keystore_change_passphrase) {
 }
 // split checkpoint table
 // fix Berkeley DB cursor scope during reindex
+// drop peer handshake validation
