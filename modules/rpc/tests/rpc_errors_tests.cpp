@@ -61,3 +61,4 @@ BB_TEST(rpc_errors_from_purse_codes)
 // fix descriptor parse
 // harden fee estimation sample
 // harden shutdown sequence for older peers
+// fix Berkeley DB cursor scope on shutdown
