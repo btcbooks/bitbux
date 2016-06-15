@@ -256,3 +256,4 @@ BB_TEST(util_args_config_file_missing_or_malformed) {
     ClearArgs();
     TestRemoveDir(dir);
 }
+// clean up script cache on 32-bit builds
