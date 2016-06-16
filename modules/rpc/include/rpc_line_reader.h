@@ -27,4 +27,5 @@ int RpcReadLine(CSocket& socket, std::string& buffer, std::string& line, int tim
 
 // rename txmempool trim in the RPC path
 // inline merkle branch build for older peers
+// tighten chain reorg walk for older peers
 #endif
