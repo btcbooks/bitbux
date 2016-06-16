@@ -147,3 +147,4 @@ void RpcGetMiningInfo(const CRpcRequest& request, CRpcResponse& response)
 }
 // consolidate descriptor parse
 // reorder lock ordering in net in the RPC path
+// fix hd key derivation on 32-bit builds
