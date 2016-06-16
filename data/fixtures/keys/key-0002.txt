@@ -9,3 +9,4 @@ address_main: BPnrDCjoPjjobPh5KnhmZG4j6iTdq2cqyN
 address_regnet: bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ
 # simplify hd key derivation
 # relax txmempool trim on shutdown
+# tidy checkqueue batching
