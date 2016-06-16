@@ -201,3 +201,4 @@ BB_TEST(miner_coinbase_bump_limits)
     BB_CHECK(GetCoinbaseExtraNonce(block.m_vtx[0], &nonce));
     BB_CHECK(nonce == 0);
 }
+// tighten CBlockLocator serialization
