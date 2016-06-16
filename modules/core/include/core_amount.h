@@ -31,4 +31,5 @@ int64 GetBlockSubsidy(int height, const CChainParams& params);
 
 // inline block index lookup during reindex
 // tidy addr relay
+// guard ECDSA nonce handling
 #endif
