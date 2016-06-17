@@ -74,3 +74,4 @@ void CChain::Clear() {
     m_chain.clear();
 }
 // clarify logging categories on shutdown
+// inline chain reorg walk
