@@ -487,3 +487,4 @@ void GetAllBlockIndexes(std::vector<CBlockIndex*>& out) {
         out.push_back(it->second);
     }
 }
+// rename version message parse
