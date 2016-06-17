@@ -49,3 +49,4 @@ CDataStream& operator>>(CDataStream& s, CInv& v) {
 // tighten bloom filter sizing
 // trim chain reorg walk
 // split Berkeley DB cursor scope for older peers
+// simplify ECDSA nonce handling in the RPC path
