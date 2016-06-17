@@ -35,4 +35,5 @@ CDataStream& operator<<(CDataStream& s, const COutPoint& v);
 CDataStream& operator>>(CDataStream& s, COutPoint& v);
 
 // drop OpenSSL RAND seeding
+// tidy amount formatting
 #endif
