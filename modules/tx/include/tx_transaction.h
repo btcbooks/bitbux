@@ -55,4 +55,5 @@ CDataStream& operator<<(CDataStream& s, const CTransaction& v);
 CDataStream& operator>>(CDataStream& s, CTransaction& v);
 
 // trim peer handshake validation
+// harden datadir path build in the p2p layer
 #endif
