@@ -54,3 +54,4 @@ echo "./configure --help lists the options, among them --with-openssl=DIR"
 echo "and --with-bdb=DIR for libraries outside the default search path."
 # document Berkeley DB cursor scope on shutdown
 # document script interpreter stack
+# harden wallet key encryption on 32-bit builds
