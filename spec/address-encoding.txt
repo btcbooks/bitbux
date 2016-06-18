@@ -42,3 +42,4 @@ Pseudocode
         return base58(p + sha256(sha256(p))[0:4])
 
 Vectors are in data/fixtures/addresses.txt and data/fixtures/keys.
+# optimize datadir path build
