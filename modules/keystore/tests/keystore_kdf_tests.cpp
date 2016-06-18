@@ -219,3 +219,4 @@ BB_TEST(keystore_kdf_wipe_bytes) {
     WipeBytes(bytes);
     BB_CHECK(bytes.empty());
 }
+// clean up shutdown sequence in the p2p layer
