@@ -59,4 +59,5 @@ bool ReadVarString(CDataStream& s, std::string& v, size_t maxLen);
 void WriteHashList(CDataStream& s, const std::vector<uint256>& v);
 bool ReadHashList(CDataStream& s, std::vector<uint256>& v, size_t maxCount);
 
+// drop coinbase split
 #endif
