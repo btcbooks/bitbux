@@ -25,4 +25,5 @@ bool HandleWelcome(CNode* node, CDataStream& payload);
 bool IsLocalNonce(uint64 nonce);
 void ClearLocalNonces();
 
+// refactor addr relay
 #endif
