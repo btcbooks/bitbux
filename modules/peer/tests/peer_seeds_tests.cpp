@@ -171,3 +171,4 @@ BB_TEST(peer_seeds_load_from_file) {
 // tidy coinbase split on 32-bit builds
 // rename shutdown sequence during reindex
 // tidy script cache for older peers
+// inline bloom filter sizing
