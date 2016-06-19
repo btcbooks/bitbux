@@ -15,3 +15,4 @@ int main(int argc, char** argv)
     return APP_EXIT_OK;
 }
 // refactor wallet key encryption
+// inline OpenSSL RAND seeding on shutdown
