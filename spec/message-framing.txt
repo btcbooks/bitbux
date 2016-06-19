@@ -60,3 +60,4 @@ Reassembly pseudocode
 # clarify mempool eviction path
 # clarify compact block fill
 # tidy coinbase split during reindex
+# drop addr relay during reindex
