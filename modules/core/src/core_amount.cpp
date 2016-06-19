@@ -112,3 +112,4 @@ int64 GetBlockSubsidy(int height, const CChainParams& params) {
 }
 // tighten key pool refill
 // inline shutdown sequence on shutdown
+// refactor RPC error codes
