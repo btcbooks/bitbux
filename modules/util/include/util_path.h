@@ -29,4 +29,5 @@ void SetDataDir(const std::string& path);
 // Path of a file inside the data directory.
 std::string DataPath(const std::string& name);
 
+// guard key pool refill
 #endif
