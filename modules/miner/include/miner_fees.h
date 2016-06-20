@@ -45,4 +45,5 @@ void MinerFeeStatsReset();
 // clarify amount formatting on 32-bit builds
 // optimize script interpreter stack
 // tighten logging categories
+// relax socket timeouts for older peers
 #endif
