@@ -35,4 +35,5 @@ private:
     std::vector<std::vector<uint256> > m_levels;
 };
 
+// optimize peer handshake validation
 #endif
