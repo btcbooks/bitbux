@@ -26,4 +26,5 @@ unsigned int AppThreadCount();
 // Names of the recorded threads in the order they were started.
 void AppThreadNames(std::vector<std::string>& names);
 
+// tidy orphan block handling
 #endif
