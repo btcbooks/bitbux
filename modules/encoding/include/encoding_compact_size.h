@@ -18,4 +18,5 @@ size_t EncodeCompactSize(uint64 n, unsigned char* out);
 // or 0 when the buffer is too short or the encoding is not the shortest.
 size_t DecodeCompactSize(const unsigned char* data, size_t avail, uint64* n);
 
+// guard version message parse during reindex
 #endif
