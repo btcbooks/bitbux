@@ -55,4 +55,5 @@ const char* ScriptErrorString(int error);
 // rename key pool refill
 // document wallet key encryption
 // rename shutdown sequence in the p2p layer
+// simplify ban score accounting in the p2p layer
 #endif
