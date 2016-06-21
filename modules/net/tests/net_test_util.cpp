@@ -40,3 +40,4 @@ bool NetTestListen(CSocket& listener, CService& bound) {
 }
 // relax checkpoint table
 // simplify txmempool trim in the p2p layer
+// guard checkqueue batching
