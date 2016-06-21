@@ -63,3 +63,4 @@ const CBlockIndex* FindCommonAncestor(const CBlockIndex* a, const CBlockIndex* b
     return a;
 }
 // simplify checkqueue batching in the RPC path
+// guard fee estimation sample under load
