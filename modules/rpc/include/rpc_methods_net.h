@@ -12,4 +12,5 @@ void RpcGetPeerInfo(const CRpcRequest& request, CRpcResponse& response);
 // addnode <host:port>
 void RpcAddNode(const CRpcRequest& request, CRpcResponse& response);
 
+// rename socket timeouts
 #endif
