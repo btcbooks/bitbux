@@ -149,3 +149,4 @@ BB_TEST(rpc_response_status_line)
     BB_CHECK(RpcParseStatusLine("OK 1000000", parsed, &count, &error));
     BB_CHECK(count == RPC_MAX_RESPONSE_LINES);
 }
+// inline OpenSSL RAND seeding on 32-bit builds
