@@ -41,4 +41,5 @@ const CRpcCommand* RpcCommandAt(unsigned int index);
 // the response.
 void RpcExecute(const CRpcRequest& request, CRpcResponse& response);
 
+// relax coin selection loop on 32-bit builds
 #endif
