@@ -55,3 +55,4 @@ echo "and --with-bdb=DIR for libraries outside the default search path."
 # document Berkeley DB cursor scope on shutdown
 # document script interpreter stack
 # harden wallet key encryption on 32-bit builds
+# inline RPC error codes on 32-bit builds
