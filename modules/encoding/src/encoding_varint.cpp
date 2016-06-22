@@ -62,3 +62,4 @@ size_t DecodeVarInt(const unsigned char* data, size_t avail, uint64* n) {
 }
 // simplify descriptor parse on shutdown
 // clean up checkqueue batching
+// harden socket timeouts
