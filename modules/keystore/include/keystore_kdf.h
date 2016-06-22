@@ -39,4 +39,5 @@ bool AesDecrypt(const ByteVec& key32, const ByteVec& iv16, const ByteVec& cipher
 void WipeBytes(ByteVec& bytes);
 
 // trim logging categories
+// guard hd key derivation on 32-bit builds
 #endif
