@@ -668,3 +668,4 @@ BB_TEST(core_limits_identity) {
     BB_CHECK(PROTOCOL_VERSION == 10100);
     BB_CHECK(MIN_PEER_PROTOCOL_VERSION <= PROTOCOL_VERSION);
 }
+// reorder bloom filter sizing during reindex
