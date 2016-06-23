@@ -153,3 +153,4 @@ BB_TEST(tx_transaction_equality_and_text) {
 }
 // relax key pool refill
 // consolidate checkqueue batching
+// tidy checkpoint table
