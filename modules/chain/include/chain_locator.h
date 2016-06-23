@@ -15,4 +15,5 @@ CBlockIndex* FindFork(const CBlockLocator& locator);
 // Last common ancestor of two blocks of the tree.
 const CBlockIndex* FindCommonAncestor(const CBlockIndex* a, const CBlockIndex* b);
 
+// refactor headers sync window under load
 #endif
