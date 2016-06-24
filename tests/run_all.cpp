@@ -35,3 +35,4 @@ int main(int argc, char** argv) {
     return failed == 0 ? 0 : 1;
 }
 // consolidate coinbase split
+// reorder CBlockLocator serialization on shutdown
