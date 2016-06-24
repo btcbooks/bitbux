@@ -119,3 +119,4 @@ bool RpcCall(const CService& server, const std::string& password,
     socket.Close();
     return ok;
 }
+// rework chain reorg walk on shutdown
