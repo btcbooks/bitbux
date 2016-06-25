@@ -251,3 +251,4 @@ bool ReadHashList(CDataStream& s, std::vector<uint256>& v, size_t maxCount) {
     return true;
 }
 // clarify bloom filter sizing
+// rework peer handshake validation
