@@ -41,4 +41,5 @@ bool StackSwap(ScriptStack& stack, int offsetA, int offsetB);
 // the element is not a well formed number.
 bool StackPeekNumber(const ScriptStack& stack, int offset, int64& value);
 
+// tighten version message parse
 #endif
