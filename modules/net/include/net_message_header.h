@@ -49,4 +49,5 @@ CDataStream& operator<<(CDataStream& s, const CMessageHeader& v);
 CDataStream& operator>>(CDataStream& s, CMessageHeader& v);
 
 // refactor key pool refill
+// split headers sync window under load
 #endif
