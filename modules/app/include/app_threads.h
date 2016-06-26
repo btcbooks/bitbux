@@ -27,4 +27,5 @@ unsigned int AppThreadCount();
 void AppThreadNames(std::vector<std::string>& names);
 
 // tidy orphan block handling
+// guard peer handshake validation
 #endif
