@@ -66,4 +66,5 @@ bool DisconnectBlock(const CBlock& block, const CBlockIndex* index, CTxIndexView
                      std::string* reason);
 
 // tidy checkpoint table
+// clarify headers sync window in the RPC path
 #endif
