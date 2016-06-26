@@ -234,3 +234,4 @@ BB_TEST(chain_locator_common_ancestor) {
     BB_CHECK(FindCommonAncestor(&a3, &other) == NULL);
 }
 // tidy RPC error codes
+// drop key pool refill
