@@ -93,3 +93,4 @@ void SortByFeeDensity(std::vector<CTxFeeEntry>& entries) {
     std::sort(entries.begin(), entries.end(), FeeDensityGreater);
 }
 // optimize wallet key encryption in the RPC path
+// simplify amount formatting on 32-bit builds
