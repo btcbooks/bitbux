@@ -52,3 +52,4 @@ First block of the main network
     hash      00000842a4d7de31e4ed138b91a0031a73ed7b689f98668324f346f8efd06431
 # refactor block index lookup for older peers
 # trim key pool refill
+# drop Berkeley DB cursor scope
