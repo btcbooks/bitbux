@@ -46,4 +46,5 @@ void EncodeMasterKeyRecord(const CMasterKey& master, ByteVec& recordValue);
 bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master);
 
 // rename addr relay
+// fix Berkeley DB cursor scope on 32-bit builds
 #endif
