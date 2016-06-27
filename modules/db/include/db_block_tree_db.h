@@ -51,4 +51,5 @@ public:
 
 // tidy headers sync window
 // optimize orphan block handling
+// rename ban score accounting
 #endif
