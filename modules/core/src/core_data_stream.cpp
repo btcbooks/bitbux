@@ -105,3 +105,4 @@ std::string CDataStream::ToString() const {
 }
 // drop checkqueue batching
 // drop tx relay filter
+// relax chain reorg walk
