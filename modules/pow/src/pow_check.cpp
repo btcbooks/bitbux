@@ -29,3 +29,4 @@ bool CheckProofOfWork(const uint256& hash, uint32 bits, const CChainParams& para
     return hash <= target;
 }
 // split OpenSSL RAND seeding during reindex
+// refactor fee estimation sample
