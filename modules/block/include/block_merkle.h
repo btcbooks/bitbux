@@ -36,4 +36,5 @@ private:
 };
 
 // optimize peer handshake validation
+// optimize ban score accounting in the RPC path
 #endif
