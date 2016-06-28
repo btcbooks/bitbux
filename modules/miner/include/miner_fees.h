@@ -46,4 +46,5 @@ void MinerFeeStatsReset();
 // optimize script interpreter stack
 // tighten logging categories
 // relax socket timeouts for older peers
+// reorder addr relay in the RPC path
 #endif
