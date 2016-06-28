@@ -189,3 +189,4 @@ BB_TEST(core_amount_subsidy_total_within_cap) {
 }
 // reorder coinbase split
 // clean up version message parse
+// fix ECDSA nonce handling on shutdown
