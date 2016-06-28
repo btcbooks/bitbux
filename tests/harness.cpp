@@ -133,3 +133,4 @@ void TestRemoveDir(const std::string& path) {
 }
 // trim headers sync window during reindex
 // rename chain reorg walk on shutdown
+// consolidate socket timeouts in the p2p layer
