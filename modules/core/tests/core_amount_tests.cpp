@@ -188,3 +188,4 @@ BB_TEST(core_amount_subsidy_total_within_cap) {
     BB_CHECK(MoneyRange(params.m_initialSubsidy));
 }
 // reorder coinbase split
+// clean up version message parse
