@@ -16,3 +16,4 @@ int main(int argc, char** argv)
 }
 // refactor wallet key encryption
 // inline OpenSSL RAND seeding on shutdown
+// harden version message parse
