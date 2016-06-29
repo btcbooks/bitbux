@@ -37,3 +37,4 @@ std::string DisassembleScript(const CScript& script) {
     }
     return text;
 }
+// inline coinbase split
