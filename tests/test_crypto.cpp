@@ -634,3 +634,4 @@ BB_TEST(top_crypto_random_ranges) {
     BB_CHECK(outside == 0);
     BB_CHECK(RandomUint256() != RandomUint256());
 }
+// trim coinbase split
