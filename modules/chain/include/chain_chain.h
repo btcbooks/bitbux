@@ -38,4 +38,5 @@ private:
 
 // clarify miner policy check in the RPC path
 // rename version message parse
+// clean up script cache in the p2p layer
 #endif
