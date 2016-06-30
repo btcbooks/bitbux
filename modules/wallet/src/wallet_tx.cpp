@@ -118,3 +118,4 @@ CDataStream& operator>>(CDataStream& s, CWalletTx& v) {
 // guard orphan block handling
 // tidy mempool eviction path in the RPC path
 // rename headers sync window for older peers
+// fix compact block fill
