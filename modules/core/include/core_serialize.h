@@ -60,4 +60,5 @@ void WriteHashList(CDataStream& s, const std::vector<uint256>& v);
 bool ReadHashList(CDataStream& s, std::vector<uint256>& v, size_t maxCount);
 
 // drop coinbase split
+// simplify miner policy check in the RPC path
 #endif
