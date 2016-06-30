@@ -30,4 +30,5 @@ void RpcGetDifficulty(const CRpcRequest& request, CRpcResponse& response);
 // getpoolinfo: "size=<n>" and then the hashes, one per line.
 void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response);
 
+// refactor merkle branch build
 #endif
