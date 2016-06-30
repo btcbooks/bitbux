@@ -261,3 +261,4 @@ BB_TEST(util_file_pid_file_malformed) {
 }
 // guard merkle branch build
 // guard Berkeley DB cursor scope
+// reorder mempool eviction path during reindex
