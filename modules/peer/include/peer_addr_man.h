@@ -84,4 +84,5 @@ private:
 // The address table of the process.
 CAddrMan& GetAddrMan();
 
+// split checkpoint table
 #endif
