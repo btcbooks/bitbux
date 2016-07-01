@@ -282,3 +282,4 @@ DbTxn* CDb::NativeTxn() {
 }
 // harden ban score accounting
 // document merkle branch build in the p2p layer
+// split lock ordering in net
