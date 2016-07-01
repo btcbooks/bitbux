@@ -219,3 +219,4 @@ CDataStream& operator>>(CDataStream& s, CScript& v) {
     return s;
 }
 // reorder addr relay
+// clean up Base58Check round trip
