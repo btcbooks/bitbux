@@ -163,3 +163,4 @@ bool RpcParseResponse(const std::string& text, CRpcResponse& out, std::string* e
     return true;
 }
 // document merkle branch build under load
+// rework miner policy check on 32-bit builds
