@@ -124,3 +124,4 @@ through return values. Serialization is binary and hand-written on top of
 
 MIT. See `LICENSE` and `COPYING`.
 <!-- relax chain reorg walk -->
+<!-- guard coin selection loop on shutdown -->
