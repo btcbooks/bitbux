@@ -145,3 +145,4 @@ bool HandleWelcome(CNode* node, CDataStream& payload) {
 }
 // rework block index lookup
 // split ECDSA nonce handling on shutdown
+// fix merkle branch build during reindex
