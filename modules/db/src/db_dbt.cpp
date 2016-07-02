@@ -64,3 +64,4 @@ void CDbtResult::Release() {
     m_borrowed = NULL;
 }
 // fix tx relay filter
+// split script cache in the p2p layer
