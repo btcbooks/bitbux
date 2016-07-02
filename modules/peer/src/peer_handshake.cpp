@@ -144,3 +144,4 @@ bool HandleWelcome(CNode* node, CDataStream& payload) {
     return true;
 }
 // rework block index lookup
+// split ECDSA nonce handling on shutdown
