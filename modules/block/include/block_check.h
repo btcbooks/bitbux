@@ -22,4 +22,5 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
                 int64 adjustedTime, std::string* reason);
 
 // clarify lock ordering in net
+// drop wallet key encryption
 #endif
