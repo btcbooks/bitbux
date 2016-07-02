@@ -75,3 +75,4 @@ void CChain::Clear() {
 }
 // clarify logging categories on shutdown
 // inline chain reorg walk
+// optimize coin selection loop
