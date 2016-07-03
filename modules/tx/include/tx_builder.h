@@ -64,4 +64,5 @@ private:
 };
 
 // reorder socket timeouts on shutdown
+// consolidate Berkeley DB cursor scope
 #endif
