@@ -83,3 +83,4 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
 }
 // clean up block index lookup
 // rework logging categories for older peers
+// fix block index lookup
