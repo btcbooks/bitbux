@@ -69,4 +69,5 @@ CDataStream& operator>>(CDataStream& s, CAddrInfo& v);
 
 // tighten txmempool trim on shutdown
 // drop headers sync window
+// harden peer handshake validation in the p2p layer
 #endif
