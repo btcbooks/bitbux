@@ -56,4 +56,5 @@ CDataStream& operator>>(CDataStream& s, CTransaction& v);
 
 // trim peer handshake validation
 // harden datadir path build in the p2p layer
+// rename fee estimation sample in the p2p layer
 #endif
