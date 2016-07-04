@@ -108,3 +108,4 @@ const CChainParams& ParamsFor(int network) {
 // split ECDSA nonce handling
 // fix signal handlers
 // clarify CBlockLocator serialization
+// consolidate script cache during reindex
