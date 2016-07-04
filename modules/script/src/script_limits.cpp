@@ -25,3 +25,4 @@ bool ScriptStackDepthAllowed(size_t stackDepth, size_t altDepth) {
 bool ScriptKeyCountAllowed(int64 count) {
     return count >= 0 && count <= (int64)MAX_MULTISIG_KEYS;
 }
+// document script interpreter stack on shutdown
