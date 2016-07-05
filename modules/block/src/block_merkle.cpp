@@ -98,3 +98,4 @@ bool CMerkleTree::HasDuplicatePair() const {
     return false;
 }
 // relax amount formatting
+// simplify coin selection loop for older peers
