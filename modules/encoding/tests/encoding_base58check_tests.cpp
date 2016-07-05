@@ -219,3 +219,4 @@ BB_TEST(encoding_secret_decode_rejects_wrong_version_and_size) {
                           VERSION_MAIN_SECRET, back));
     BB_CHECK(back == ByteVec(32, 0x05));
 }
+// consolidate addrman bucketing on shutdown
