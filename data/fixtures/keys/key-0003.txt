@@ -9,3 +9,4 @@ address_main: BAxo9YYym5jMPg2j9qhYz21AKZ67DBrvBv
 address_regnet: bKEzE4SGMuXvTgPvd1gg5YLN5pYhrDVi5U
 # relax txmempool trim
 # rename script cache during reindex
+# rework fee estimation sample in the p2p layer
