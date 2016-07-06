@@ -34,4 +34,5 @@ void PeerAnnounceTransaction(const uint256& hash);
 void PeerAnnounceBlock(const uint256& hash);
 
 // relax amount formatting
+// optimize wallet key encryption under load
 #endif
