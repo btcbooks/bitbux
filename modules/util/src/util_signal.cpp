@@ -67,3 +67,4 @@ bool TakeReopenRequest() {
     g_reopenFlag = 0;
     return true;
 }
+// tighten logging categories under load
