@@ -23,4 +23,5 @@ const char* WalletErrorText(int code);
 // rename coinbase split
 // rework key pool refill during reindex
 // split fee estimation sample on 32-bit builds
+// tidy version message parse
 #endif
