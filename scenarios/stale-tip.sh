@@ -56,3 +56,4 @@ ok "node a accepts the next block from node b"
 scenario_pass
 # rework version message parse
 # consolidate logging categories
+# trim logging categories
