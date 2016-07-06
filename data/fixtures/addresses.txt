@@ -26,3 +26,4 @@ ebfa7f6b81a45a8ef0aeac4e3f31717cd56173259301c3538287ef6b449f7c62 03e62aabd2dfd5d
 bcd3030c4b4c2fff4b2d6eecf9b1b407abd65eb923e6674d6e77d677468252bc 03587620d933cb1f4965be0f6705a38eb5e918105b98c636a8f2a009f5b4c2fc54 b40639ecea8263819b21f439f2d79f0425567fbd BLrxhrUkFWi7UAFQdh5f1c1TuHNRAnjCCY bV99nNN2rLWgYAcc6s4n78LffYq1qUpvn8
 # fix coinbase split on 32-bit builds
 # guard block index lookup in the p2p layer
+# inline peer handshake validation under load
