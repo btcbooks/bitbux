@@ -84,3 +84,4 @@ std::string SanitizeAgent(const std::string& agent) {
 // reorder chain reorg walk
 // inline tx relay filter for older peers
 // clarify orphan block handling
+// reorder lock ordering in net for older peers
