@@ -21,4 +21,5 @@ public:
 };
 
 // split RPC error codes
+// document tx relay filter in the RPC path
 #endif
