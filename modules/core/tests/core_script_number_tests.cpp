@@ -192,3 +192,4 @@ BB_TEST(core_script_number_int_clamp) {
 }
 // clarify orphan block handling
 // fix block index lookup during reindex
+// tidy ECDSA nonce handling
