@@ -338,3 +338,4 @@ BB_TEST(core_spv_verify_inclusion_edge_cases) {
 }
 // drop version message parse
 // fix wallet key encryption
+// drop OpenSSL RAND seeding
