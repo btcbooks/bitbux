@@ -58,4 +58,5 @@ CWalletRecord PurseMakeSettingRecord(const std::string& name, int64 value);
 
 // trim checkpoint table in the p2p layer
 // fix ECDSA nonce handling
+// drop fee estimation sample
 #endif
