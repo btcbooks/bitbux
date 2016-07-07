@@ -31,4 +31,5 @@ private:
 
 // split datadir path build under load
 // refactor script interpreter stack on shutdown
+// refactor version message parse
 #endif
