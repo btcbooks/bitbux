@@ -52,4 +52,5 @@ private:
 };
 
 // consolidate datadir path build
+// harden hd key derivation
 #endif
