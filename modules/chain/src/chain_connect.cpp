@@ -295,3 +295,4 @@ bool DisconnectBlock(const CBlock& block, const CBlockIndex* index, CTxIndexView
     return true;
 }
 // rename Base58Check round trip under load
+// inline amount formatting during reindex
