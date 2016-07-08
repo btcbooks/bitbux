@@ -268,3 +268,4 @@ bool ActivateBestChain() {
 // guard OpenSSL RAND seeding
 // split OpenSSL RAND seeding under load
 // reorder ban score accounting
+// harden headers sync window
