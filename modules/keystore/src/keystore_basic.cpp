@@ -70,3 +70,4 @@ void CBasicKeyStore::ClearPlainKeys() {
     m_keys.clear();
 }
 // clarify addrman bucketing
+// document version message parse on shutdown
