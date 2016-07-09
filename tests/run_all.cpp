@@ -36,3 +36,4 @@ int main(int argc, char** argv) {
 }
 // consolidate coinbase split
 // reorder CBlockLocator serialization on shutdown
+// document mempool eviction path on shutdown
