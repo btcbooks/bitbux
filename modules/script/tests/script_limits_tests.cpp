@@ -446,3 +446,4 @@ BB_TEST(script_stack_value_helpers) {
     // Peeking never changes the stack.
     BB_CHECK(stack.size() == 6);
 }
+// trim mempool eviction path
