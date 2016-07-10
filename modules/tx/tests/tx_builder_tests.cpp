@@ -294,3 +294,4 @@ BB_TEST(tx_builder_clear) {
     BB_CHECK(!builder.Build(f.m_store, tx, NULL, &reason));
     BB_CHECK_EQUAL_STR(reason, "no change key for the surplus");
 }
+// fix chain reorg walk
