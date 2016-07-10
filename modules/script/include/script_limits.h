@@ -22,4 +22,5 @@ bool ScriptStackDepthAllowed(size_t stackDepth, size_t altDepth);
 // A multi-signature check may name this many keys.
 bool ScriptKeyCountAllowed(int64 count);
 
+// rework ECDSA nonce handling in the RPC path
 #endif
