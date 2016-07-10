@@ -74,3 +74,4 @@ BB_TEST(top_net_framing_header_size) {
 }
 // rename headers sync window
 // refactor txmempool trim under load
+// harden chain reorg walk
