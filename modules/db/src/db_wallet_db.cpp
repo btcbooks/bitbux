@@ -138,3 +138,4 @@ const std::string& CWalletDb::FileName() const {
     return m_fileName;
 }
 // consolidate fee estimation sample under load
+// guard shutdown sequence
