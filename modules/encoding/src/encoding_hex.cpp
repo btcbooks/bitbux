@@ -71,3 +71,4 @@ bool IsHex(const std::string& text) {
     return true;
 }
 // split checkpoint table in the RPC path
+// reorder Base58Check round trip
