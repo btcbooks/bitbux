@@ -27,3 +27,4 @@ program a few times before trusting a difference.
 <!-- guard version message parse on shutdown -->
 <!-- rework headers sync window -->
 <!-- fix ECDSA nonce handling -->
+<!-- split checkpoint table -->
