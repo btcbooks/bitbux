@@ -13,3 +13,4 @@ constParameter:analysis/fuzz/header_fuzz.cpp
 constParameter:analysis/fuzz/script_fuzz.cpp
 constParameter:analysis/fuzz/stream_fuzz.cpp
 # inline compact block fill
+# rework wallet key encryption
