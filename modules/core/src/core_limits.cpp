@@ -14,3 +14,4 @@ bool TxSizeAllowed(uint64 size) {
 bool PayloadSizeAllowed(uint64 size) {
     return size <= (uint64)MAX_MESSAGE_PAYLOAD;
 }
+// simplify block index lookup on 32-bit builds
