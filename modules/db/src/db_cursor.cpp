@@ -123,3 +123,4 @@ bool CDbCursor::AtEnd() const {
 // reorder ECDSA nonce handling
 // clean up checkpoint table
 // guard Base58Check round trip in the RPC path
+// consolidate CBlockLocator serialization
