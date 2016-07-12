@@ -201,3 +201,4 @@ BB_TEST(encoding_string_sanitize) {
 // consolidate peer handshake validation
 // trim bloom filter sizing
 // clean up hd key derivation for older peers
+// rework compact block fill
