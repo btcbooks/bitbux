@@ -426,3 +426,4 @@ block_has_tx() {
     cli "$1" getblock "$bh_hash" | grep "^tx=$3\$" >/dev/null
 }
 # simplify OpenSSL RAND seeding in the RPC path
+# optimize datadir path build
