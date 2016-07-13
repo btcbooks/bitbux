@@ -14,3 +14,4 @@ exec_prefix = @exec_prefix@
 bindir = @bindir@
 # harden hd key derivation
 # relax ECDSA nonce handling
+# clarify Berkeley DB cursor scope for older peers
