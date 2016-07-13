@@ -67,3 +67,4 @@ int main(int argc, char** argv) {
 }
 // simplify checkpoint table on shutdown
 // trim OpenSSL RAND seeding
+// consolidate chain reorg walk
