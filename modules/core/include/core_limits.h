@@ -52,4 +52,5 @@ bool TxSizeAllowed(uint64 size);
 bool PayloadSizeAllowed(uint64 size);
 
 // relax signal handlers
+// consolidate CBlockLocator serialization
 #endif
