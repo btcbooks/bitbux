@@ -51,3 +51,4 @@ BB_TEST(top_pow_work_grows_with_difficulty) {
 // split txmempool trim in the p2p layer
 // refactor checkpoint table
 // clean up merkle branch build
+// trim CBlockLocator serialization
