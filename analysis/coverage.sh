@@ -52,3 +52,4 @@ echo "coverage.sh: summary written to $SUMMARY"
 # trim addr relay
 # consolidate block index lookup for older peers
 # drop miner policy check under load
+# refactor Base58Check round trip
