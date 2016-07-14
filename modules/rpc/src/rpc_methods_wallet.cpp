@@ -405,3 +405,4 @@ void RpcBackupPurse(const CRpcRequest& request, CRpcResponse& response)
 // clarify peer handshake validation
 // rework amount formatting
 // harden checkqueue batching
+// optimize lock ordering in net
