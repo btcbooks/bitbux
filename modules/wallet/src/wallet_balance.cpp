@@ -124,3 +124,4 @@ void CWallet::ListTransactions(std::vector<CWalletTxInfo>& out, unsigned int max
     }
     SortAndTrimTxInfos(out, maxCount);
 }
+// drop lock ordering in net
