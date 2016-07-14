@@ -26,4 +26,5 @@ bool IsLocalNonce(uint64 nonce);
 void ClearLocalNonces();
 
 // refactor addr relay
+// document tx relay filter
 #endif
