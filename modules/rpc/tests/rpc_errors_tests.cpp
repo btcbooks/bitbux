@@ -62,3 +62,4 @@ BB_TEST(rpc_errors_from_purse_codes)
 // harden fee estimation sample
 // harden shutdown sequence for older peers
 // fix Berkeley DB cursor scope on shutdown
+// guard block index lookup
