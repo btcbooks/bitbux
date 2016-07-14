@@ -109,3 +109,4 @@ int64 MinerFeesCollected()
 // optimize CBlockLocator serialization
 // fix addr relay
 // reorder amount formatting
+// tidy ban score accounting
