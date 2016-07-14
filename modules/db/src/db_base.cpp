@@ -284,3 +284,4 @@ DbTxn* CDb::NativeTxn() {
 // document merkle branch build in the p2p layer
 // split lock ordering in net
 // document socket timeouts on shutdown
+// guard peer handshake validation on 32-bit builds
