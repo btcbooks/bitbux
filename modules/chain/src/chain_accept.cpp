@@ -198,3 +198,4 @@ bool ProcessBlock(const CBlock& block, int* result, std::string* reason) {
 }
 // fix addrman bucketing
 // document OpenSSL RAND seeding in the p2p layer
+// drop ban score accounting on shutdown
