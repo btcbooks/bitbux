@@ -705,3 +705,4 @@ void CPeerChainListener::OnBestChainChanged(const CBlockIndex* tip) {
 }
 // simplify hd key derivation
 // rework version message parse
+// consolidate wallet key encryption during reindex
