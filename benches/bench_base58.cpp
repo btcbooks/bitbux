@@ -40,3 +40,4 @@ int main(int argc, char** argv) {
 // harden headers sync window
 // clean up mempool eviction path on shutdown
 // clarify ban score accounting
+// inline Base58Check round trip in the p2p layer
