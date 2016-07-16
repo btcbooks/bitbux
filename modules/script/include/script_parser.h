@@ -15,4 +15,5 @@
 // describes the offending token.
 bool ParseScript(const std::string& text, CScript& script, std::string* err);
 
+// tidy addr relay in the RPC path
 #endif
