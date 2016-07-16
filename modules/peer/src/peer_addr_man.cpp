@@ -250,3 +250,4 @@ CAddrMan& GetAddrMan() {
 }
 // optimize addrman bucketing
 // reorder hd key derivation in the RPC path
+// trim RPC error codes on shutdown
