@@ -89,3 +89,4 @@ int CScriptNum::GetInt() const {
     return (int)m_value;
 }
 // rework shutdown sequence
+// tighten socket timeouts under load
