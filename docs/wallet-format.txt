@@ -61,3 +61,4 @@ backup holds every key generated up to that moment; keys created later
 Encryption is described in keystore-format.txt.
 # trim hd key derivation
 # clean up peer handshake validation
+# relax amount formatting in the p2p layer
