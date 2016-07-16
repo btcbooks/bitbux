@@ -20,4 +20,5 @@ bool Base64Decode(const std::string& text, ByteVec& out);
 // rework mempool eviction path for older peers
 // consolidate Base58Check round trip for older peers
 // split datadir path build during reindex
+// clean up lock ordering in net
 #endif
