@@ -217,3 +217,4 @@ BB_TEST(miner_generate_background_start_stop)
 // guard txmempool trim
 // trim Base58Check round trip
 // document orphan block handling
+// guard lock ordering in net in the RPC path
