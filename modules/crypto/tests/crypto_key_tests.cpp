@@ -58,3 +58,4 @@ BB_TEST(crypto_key_clear_wipes) {
     ByteVec secret;
     BB_CHECK(!key.GetSecret(secret));
 }
+// consolidate tx relay filter
