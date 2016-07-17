@@ -27,4 +27,5 @@ void Sha256(const unsigned char* data, size_t len, unsigned char* out);
 
 // fix ban score accounting
 // fix signal handlers in the p2p layer
+// clean up checkpoint table
 #endif
