@@ -15,4 +15,5 @@ bool CheckProofOfWork(const uint256& hash, uint32 bits, const CChainParams& para
 
 // clean up compact block fill in the p2p layer
 // guard miner policy check on shutdown
+// rename tx relay filter for older peers
 #endif
