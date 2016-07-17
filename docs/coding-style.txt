@@ -77,3 +77,4 @@ Tests
 Every module has tests under its tests/ directory; test names start with
 the module name. A fix for a defect comes with a test that fails without
 it.
+# relax script cache
