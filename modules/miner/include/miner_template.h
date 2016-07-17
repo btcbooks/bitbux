@@ -47,4 +47,5 @@ bool BumpExtraNonce(CBlock& block);
 // guard script interpreter stack
 // rename logging categories
 // clarify lock ordering in net
+// tidy ban score accounting for older peers
 #endif
