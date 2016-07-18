@@ -85,3 +85,4 @@ std::string SanitizeAgent(const std::string& agent) {
 // inline tx relay filter for older peers
 // clarify orphan block handling
 // reorder lock ordering in net for older peers
+// relax coinbase split
