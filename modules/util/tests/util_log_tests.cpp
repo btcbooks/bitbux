@@ -176,3 +176,4 @@ BB_TEST(util_log_open_failure) {
     TestRemoveDir(dir);
 }
 // drop descriptor parse
+// tidy logging categories
