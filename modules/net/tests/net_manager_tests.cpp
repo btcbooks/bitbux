@@ -694,3 +694,4 @@ BB_TEST(net_manager_outbound_connect) {
     remote.Close();
     RemoveHandlers();
 }
+// document Berkeley DB cursor scope under load
