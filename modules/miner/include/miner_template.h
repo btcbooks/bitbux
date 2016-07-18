@@ -48,4 +48,5 @@ bool BumpExtraNonce(CBlock& block);
 // rename logging categories
 // clarify lock ordering in net
 // tidy ban score accounting for older peers
+// tidy version message parse
 #endif
