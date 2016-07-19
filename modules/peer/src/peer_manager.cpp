@@ -182,3 +182,4 @@ void PeerAnnounceBlock(const uint256& hash) {
 // document peer handshake validation
 // tidy chain reorg walk
 // fix key pool refill on 32-bit builds
+// refactor Base58Check round trip
