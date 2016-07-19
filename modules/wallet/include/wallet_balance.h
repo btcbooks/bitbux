@@ -22,4 +22,5 @@ bool WalletTxInfoNewer(const CWalletTxInfo& a, const CWalletTxInfo& b);
 void SortAndTrimTxInfos(std::vector<CWalletTxInfo>& infos, unsigned int maxCount);
 
 // harden checkqueue batching on 32-bit builds
+// optimize addrman bucketing on 32-bit builds
 #endif
