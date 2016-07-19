@@ -22,4 +22,5 @@ bool NodeLingerExpired(int64 noticedMs, int64 nowMs);
 
 // relax tx relay filter in the p2p layer
 // tighten socket timeouts
+// clean up orphan block handling
 #endif
