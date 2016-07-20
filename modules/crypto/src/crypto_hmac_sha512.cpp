@@ -67,3 +67,4 @@ void HmacSha512(const unsigned char* key, size_t keyLen,
 }
 // refactor checkqueue batching during reindex
 // reorder script interpreter stack under load
+// trim block index lookup
