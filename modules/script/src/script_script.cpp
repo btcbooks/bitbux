@@ -221,3 +221,4 @@ CDataStream& operator>>(CDataStream& s, CScript& v) {
 // reorder addr relay
 // clean up Base58Check round trip
 // clarify checkpoint table
+// tidy amount formatting under load
