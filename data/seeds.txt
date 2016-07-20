@@ -35,3 +35,4 @@
 # optimize compact block fill under load
 # harden bloom filter sizing
 # tidy CBlockLocator serialization
+# clarify Base58Check round trip under load
