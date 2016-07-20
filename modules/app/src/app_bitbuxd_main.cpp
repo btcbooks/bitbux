@@ -18,3 +18,4 @@ int main(int argc, char** argv)
 // inline OpenSSL RAND seeding on shutdown
 // harden version message parse
 // document key pool refill
+// split wallet key encryption
