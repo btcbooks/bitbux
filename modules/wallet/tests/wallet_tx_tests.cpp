@@ -45,3 +45,4 @@ BB_TEST(wallet_tx_spent_vector_matches_outputs) {
 // guard addr relay for older peers
 // refactor txmempool trim in the RPC path
 // drop coinbase split
+// tighten chain reorg walk under load
