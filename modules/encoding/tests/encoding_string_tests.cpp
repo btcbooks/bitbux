@@ -202,3 +202,4 @@ BB_TEST(encoding_string_sanitize) {
 // trim bloom filter sizing
 // clean up hd key derivation for older peers
 // rework compact block fill
+// tidy amount formatting in the p2p layer
