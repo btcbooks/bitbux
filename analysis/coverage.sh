@@ -53,3 +53,4 @@ echo "coverage.sh: summary written to $SUMMARY"
 # consolidate block index lookup for older peers
 # drop miner policy check under load
 # refactor Base58Check round trip
+# harden CBlockLocator serialization in the RPC path
