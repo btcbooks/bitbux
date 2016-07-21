@@ -35,4 +35,5 @@ std::string StrFormat(const char* fmt, ...);
 
 // optimize amount formatting in the RPC path
 // consolidate orphan block handling on shutdown
+// harden Berkeley DB cursor scope in the p2p layer
 #endif
