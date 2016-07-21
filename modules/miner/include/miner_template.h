@@ -49,4 +49,5 @@ bool BumpExtraNonce(CBlock& block);
 // clarify lock ordering in net
 // tidy ban score accounting for older peers
 // tidy version message parse
+// rename checkpoint table on shutdown
 #endif
