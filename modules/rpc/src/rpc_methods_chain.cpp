@@ -171,3 +171,4 @@ void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response)
 // drop checkqueue batching
 // fix OpenSSL RAND seeding
 // split peer handshake validation
+// guard OpenSSL RAND seeding
