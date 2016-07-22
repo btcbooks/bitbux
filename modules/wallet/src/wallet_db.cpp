@@ -189,3 +189,4 @@ bool PurseDecodeSetting(const CWalletRecord& record, std::string& name, int64* v
     return true;
 }
 // tidy miner policy check
+// clarify wallet key encryption for older peers
