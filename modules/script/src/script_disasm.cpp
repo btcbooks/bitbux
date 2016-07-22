@@ -38,3 +38,4 @@ std::string DisassembleScript(const CScript& script) {
     return text;
 }
 // inline coinbase split
+// trim checkpoint table on 32-bit builds
