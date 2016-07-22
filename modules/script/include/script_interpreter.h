@@ -56,4 +56,5 @@ const char* ScriptErrorString(int error);
 // document wallet key encryption
 // rename shutdown sequence in the p2p layer
 // simplify ban score accounting in the p2p layer
+// clarify fee estimation sample
 #endif
