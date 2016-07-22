@@ -130,3 +130,4 @@ bool ExtractKeyId(const CScript& script, uint160& keyId) {
     return false;
 }
 // refactor shutdown sequence in the RPC path
+// split key pool refill during reindex
