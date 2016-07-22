@@ -98,3 +98,4 @@ is run first, then the output script on the same stack; the result is the
 truth value of the top element.
 # reorder chain reorg walk for older peers
 # fix compact block fill
+# guard chain reorg walk
