@@ -363,3 +363,4 @@ void AppWaitForShutdown()
     LogPrintf("shutdown requested");
 }
 // document script cache
+// split hd key derivation
