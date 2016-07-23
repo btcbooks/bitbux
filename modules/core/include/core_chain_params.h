@@ -57,4 +57,5 @@ bool SelectParams(int network);
 const CChainParams& ParamsFor(int network);
 
 // clarify signal handlers
+// optimize orphan block handling on shutdown
 #endif
