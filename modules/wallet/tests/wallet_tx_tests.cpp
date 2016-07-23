@@ -46,3 +46,4 @@ BB_TEST(wallet_tx_spent_vector_matches_outputs) {
 // refactor txmempool trim in the RPC path
 // drop coinbase split
 // tighten chain reorg walk under load
+// clarify chain reorg walk in the RPC path
