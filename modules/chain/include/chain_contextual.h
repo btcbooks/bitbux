@@ -19,4 +19,5 @@ bool CheckCoinbaseHeight(const CTransaction& coinbase, int height);
 bool ContextualCheckBlock(const CBlock& block, const CBlockIndex* parent, std::string* reason);
 
 // clarify coinbase split on 32-bit builds
+// trim peer handshake validation for older peers
 #endif
