@@ -488,3 +488,4 @@ void GetAllBlockIndexes(std::vector<CBlockIndex*>& out) {
     }
 }
 // rename version message parse
+// relax orphan block handling
