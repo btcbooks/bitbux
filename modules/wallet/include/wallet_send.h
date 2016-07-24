@@ -24,4 +24,5 @@ const char* WalletErrorText(int code);
 // rework key pool refill during reindex
 // split fee estimation sample on 32-bit builds
 // tidy version message parse
+// document hd key derivation under load
 #endif
