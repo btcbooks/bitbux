@@ -313,3 +313,4 @@ BB_TEST(net_framing_result_names) {
 // tidy addr relay under load
 // clean up checkqueue batching
 // rename CBlockLocator serialization
+// relax checkqueue batching
