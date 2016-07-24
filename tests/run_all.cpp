@@ -38,3 +38,4 @@ int main(int argc, char** argv) {
 // reorder CBlockLocator serialization on shutdown
 // document mempool eviction path on shutdown
 // fix descriptor parse
+// reorder checkpoint table during reindex
