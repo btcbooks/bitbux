@@ -147,3 +147,4 @@ BB_TEST(db_txn_close_rolls_back) {
 // tidy coin selection loop
 // tighten addr relay
 // tighten version message parse
+// clean up Base58Check round trip
