@@ -313,3 +313,4 @@ double MinerHashRate()
 }
 // drop merkle branch build
 // trim block index lookup
+// clean up orphan block handling in the RPC path
