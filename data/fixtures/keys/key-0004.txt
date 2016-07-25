@@ -8,3 +8,4 @@ keyid_hex: 086a7665abca91bab8bb69fca27e0d6d69c4d3db
 address_main: B5DaZPnAg273mb5e4AWkwcLfwtrxGqGGXx
 address_regnet: bDVmdufTGqucqbSqXLVt38fsiAKYvxxgzW
 # tidy Base58Check round trip in the p2p layer
+# harden ECDSA nonce handling
