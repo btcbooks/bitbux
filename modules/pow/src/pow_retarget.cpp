@@ -58,3 +58,4 @@ uint32 CalculateNextWork(uint32 lastBits, int64 actualTimespan, const CChainPara
     return next.GetCompact();
 }
 // drop wallet key encryption
+// inline wallet key encryption during reindex
