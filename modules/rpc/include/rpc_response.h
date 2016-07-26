@@ -54,4 +54,5 @@ std::string RpcSanitizeLine(const std::string& text);
 
 // drop Berkeley DB cursor scope
 // fix version message parse for older peers
+// harden logging categories
 #endif
