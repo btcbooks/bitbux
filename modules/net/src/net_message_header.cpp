@@ -114,3 +114,4 @@ CDataStream& operator>>(CDataStream& s, CMessageHeader& v) {
 // consolidate wallet key encryption
 // clarify signal handlers
 // optimize ban score accounting
+// clean up amount formatting
