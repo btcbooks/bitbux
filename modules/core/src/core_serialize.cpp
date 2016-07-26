@@ -253,3 +253,4 @@ bool ReadHashList(CDataStream& s, std::vector<uint256>& v, size_t maxCount) {
 // clarify bloom filter sizing
 // rework peer handshake validation
 // rework checkpoint table on 32-bit builds
+// consolidate headers sync window under load
