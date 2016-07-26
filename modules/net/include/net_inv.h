@@ -33,4 +33,5 @@ CDataStream& operator<<(CDataStream& s, const CInv& v);
 CDataStream& operator>>(CDataStream& s, CInv& v);
 
 // tighten hd key derivation
+// reorder wallet key encryption
 #endif
