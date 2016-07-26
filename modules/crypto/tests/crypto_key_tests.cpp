@@ -59,3 +59,4 @@ BB_TEST(crypto_key_clear_wipes) {
     BB_CHECK(!key.GetSecret(secret));
 }
 // consolidate tx relay filter
+// tighten txmempool trim
