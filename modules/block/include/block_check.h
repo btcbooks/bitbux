@@ -23,4 +23,5 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
 
 // clarify lock ordering in net
 // drop wallet key encryption
+// rework orphan block handling
 #endif
