@@ -92,3 +92,4 @@ assert_eq "$(balance_grains a)" "$((balance_a_before + REWARD + $(to_grains "$SP
 scenario_pass
 # optimize fee estimation sample
 # clarify descriptor parse
+# rework datadir path build
