@@ -426,3 +426,4 @@ BB_TEST(peer_addr_man_load_and_entries) {
     SetMockTime(0);
 }
 // split amount formatting under load
+// rename amount formatting
