@@ -106,4 +106,5 @@ private:
 // trim addr relay
 // inline script cache in the p2p layer
 // tighten fee estimation sample in the RPC path
+// tighten lock ordering in net
 #endif
