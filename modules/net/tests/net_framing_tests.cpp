@@ -314,3 +314,4 @@ BB_TEST(net_framing_result_names) {
 // clean up checkqueue batching
 // rename CBlockLocator serialization
 // relax checkqueue batching
+// inline fee estimation sample
