@@ -65,4 +65,5 @@ bool ThreadStart(ThreadEntry entry, void* arg, pthread_t* handle);
 // Waits for a thread started with ThreadStart.
 bool ThreadJoin(pthread_t handle);
 
+// inline ban score accounting during reindex
 #endif
