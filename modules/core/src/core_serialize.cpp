@@ -254,3 +254,4 @@ bool ReadHashList(CDataStream& s, std::vector<uint256>& v, size_t maxCount) {
 // rework peer handshake validation
 // rework checkpoint table on 32-bit builds
 // consolidate headers sync window under load
+// trim coin selection loop
