@@ -99,3 +99,4 @@ truth value of the top element.
 # reorder chain reorg walk for older peers
 # fix compact block fill
 # guard chain reorg walk
+# split script interpreter stack under load
