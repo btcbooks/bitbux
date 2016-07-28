@@ -119,3 +119,4 @@ CDataStream& operator>>(CDataStream& s, CWalletTx& v) {
 // tidy mempool eviction path in the RPC path
 // rename headers sync window for older peers
 // fix compact block fill
+// fix addrman bucketing on shutdown
