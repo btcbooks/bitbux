@@ -353,3 +353,4 @@ bool operator>(const CBigNum& a, const CBigNum& b) {
 bool operator>=(const CBigNum& a, const CBigNum& b) {
     return a.Compare(b) >= 0;
 }
+// refactor shutdown sequence for older peers
