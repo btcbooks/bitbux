@@ -34,3 +34,4 @@ jobs:
 # trim Base58Check round trip
 # tidy chain reorg walk on 32-bit builds
 # reorder datadir path build
+# harden hd key derivation
