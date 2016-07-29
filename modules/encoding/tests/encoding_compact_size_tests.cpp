@@ -232,3 +232,4 @@ BB_TEST(encoding_varint_roundtrip_powers_of_two) {
     }
 }
 // clarify chain reorg walk
+// relax chain reorg walk during reindex
