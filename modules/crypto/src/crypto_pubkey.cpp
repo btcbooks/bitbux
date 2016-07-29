@@ -127,3 +127,4 @@ CDataStream& operator>>(CDataStream& s, CPubKey& v) {
     v = CPubKey(raw);
     return s;
 }
+// split OpenSSL RAND seeding
