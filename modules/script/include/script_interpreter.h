@@ -57,4 +57,5 @@ const char* ScriptErrorString(int error);
 // rename shutdown sequence in the p2p layer
 // simplify ban score accounting in the p2p layer
 // clarify fee estimation sample
+// simplify tx relay filter
 #endif
