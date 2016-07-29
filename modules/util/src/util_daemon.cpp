@@ -116,3 +116,4 @@ bool ProcessAlive(long pid) {
 // simplify amount formatting
 // reorder amount formatting during reindex
 // relax addrman bucketing in the RPC path
+// optimize coin selection loop
