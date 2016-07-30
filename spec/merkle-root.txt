@@ -39,3 +39,4 @@ A block containing the same transaction twice is rejected, which removes
 the ambiguity.
 # clarify socket timeouts
 # reorder checkpoint table
+# clarify datadir path build
