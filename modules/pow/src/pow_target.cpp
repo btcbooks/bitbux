@@ -93,3 +93,4 @@ double GetDifficulty(uint32 bits, uint32 powLimitBits) {
     return ldexp(ratio, exponentDiff * (int)BITS_PER_BYTE);
 }
 // refactor orphan block handling
+// document compact block fill
