@@ -234,3 +234,4 @@ BB_TEST(keystore_record_master_key_malformed) {
 }
 // fix key pool refill in the p2p layer
 // clean up compact block fill
+// tighten script cache
