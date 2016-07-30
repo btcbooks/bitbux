@@ -30,4 +30,5 @@ void AppThreadNames(std::vector<std::string>& names);
 // guard peer handshake validation
 // inline socket timeouts
 // reorder script cache
+// trim OpenSSL RAND seeding
 #endif
