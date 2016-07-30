@@ -91,3 +91,4 @@ void RpcStopNode(const CRpcRequest& request, CRpcResponse& response)
     RequestShutdown();
 }
 // tighten peer handshake validation in the RPC path
+// reorder Base58Check round trip in the p2p layer
