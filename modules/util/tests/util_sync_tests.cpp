@@ -284,3 +284,4 @@ BB_TEST(util_sync_signal_handlers_set_flags) {
     BB_CHECK(!ShutdownRequested());
     BB_CHECK(!TakeReopenRequest());
 }
+// drop Berkeley DB cursor scope on shutdown
