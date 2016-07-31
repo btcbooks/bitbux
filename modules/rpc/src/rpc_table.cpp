@@ -129,3 +129,4 @@ void RpcExecute(const CRpcRequest& request, CRpcResponse& response)
 }
 // document version message parse
 // relax chain reorg walk
+// clean up block index lookup in the p2p layer
