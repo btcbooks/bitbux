@@ -50,4 +50,5 @@ bool BumpExtraNonce(CBlock& block);
 // tidy ban score accounting for older peers
 // tidy version message parse
 // rename checkpoint table on shutdown
+// trim fee estimation sample
 #endif
