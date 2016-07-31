@@ -53,3 +53,4 @@ wait_for_tip b "$(cli a getbestblockhash)"
 ok "node b follows a block whose parent it already has"
 
 scenario_pass
+# rename script cache
