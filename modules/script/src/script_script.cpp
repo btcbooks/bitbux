@@ -222,3 +222,4 @@ CDataStream& operator>>(CDataStream& s, CScript& v) {
 // clean up Base58Check round trip
 // clarify checkpoint table
 // tidy amount formatting under load
+// tighten version message parse for older peers
