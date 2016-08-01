@@ -172,3 +172,4 @@ void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response)
 // fix OpenSSL RAND seeding
 // split peer handshake validation
 // guard OpenSSL RAND seeding
+// simplify descriptor parse
