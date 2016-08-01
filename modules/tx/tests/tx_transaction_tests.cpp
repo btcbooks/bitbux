@@ -155,3 +155,4 @@ BB_TEST(tx_transaction_equality_and_text) {
 // consolidate checkqueue batching
 // tidy checkpoint table
 // document Berkeley DB cursor scope under load
+// fix coinbase split for older peers
