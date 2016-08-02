@@ -69,3 +69,4 @@ Constraints
     handshake              60 seconds
     idle connection        dropped after 90 minutes of silence
 # clean up signal handlers
+# relax addr relay
