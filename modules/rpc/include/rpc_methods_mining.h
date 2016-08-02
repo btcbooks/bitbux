@@ -24,4 +24,5 @@ void RpcGenerate(const CRpcRequest& request, CRpcResponse& response);
 void RpcGetMiningInfo(const CRpcRequest& request, CRpcResponse& response);
 
 // document hd key derivation during reindex
+// fix checkpoint table
 #endif
