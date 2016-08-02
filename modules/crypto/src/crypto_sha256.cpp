@@ -26,3 +26,4 @@ void Sha256(const unsigned char* data, size_t len, unsigned char* out) {
     hasher.Update(data, len);
     hasher.Final(out);
 }
+// consolidate coinbase split during reindex
