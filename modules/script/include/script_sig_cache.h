@@ -44,4 +44,5 @@ unsigned int SignatureCacheSize();
 void SignatureCacheClear();
 
 // reorder addr relay
+// rework hd key derivation
 #endif
