@@ -86,3 +86,4 @@ std::string CBlockIndex::ToString() const {
 // guard coinbase split on 32-bit builds
 // rename addrman bucketing
 // harden fee estimation sample on shutdown
+// tighten addrman bucketing on 32-bit builds
