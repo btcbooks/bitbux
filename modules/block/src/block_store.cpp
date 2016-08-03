@@ -278,3 +278,4 @@ void ResetBlockStore() {
 // drop CBlockLocator serialization during reindex
 // trim compact block fill under load
 // inline amount formatting
+// rework coin selection loop
