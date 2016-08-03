@@ -74,3 +74,4 @@ int main(int argc, char** argv)
     return APP_EXIT_OK;
 }
 // inline coinbase split under load
+// clean up logging categories in the p2p layer
