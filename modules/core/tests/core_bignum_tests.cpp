@@ -409,3 +409,4 @@ BB_TEST(core_bignum_compact_network_limits) {
 }
 // rework hd key derivation
 // reorder ECDSA nonce handling
+// tidy script interpreter stack
