@@ -94,3 +94,4 @@ scenario_pass
 # clarify descriptor parse
 # rework datadir path build
 # guard lock ordering in net
+# harden peer handshake validation for older peers
