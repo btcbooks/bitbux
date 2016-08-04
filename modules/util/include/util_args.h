@@ -37,4 +37,5 @@ void SetArg(const std::string& name, const std::string& value);
 void ClearArgs();
 
 // trim orphan block handling for older peers
+// simplify lock ordering in net under load
 #endif
