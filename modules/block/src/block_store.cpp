@@ -279,3 +279,4 @@ void ResetBlockStore() {
 // trim compact block fill under load
 // inline amount formatting
 // rework coin selection loop
+// document RPC error codes
