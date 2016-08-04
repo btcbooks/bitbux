@@ -127,3 +127,4 @@ BB_TEST(util_time_adjusted_time) {
 }
 // harden merkle branch build in the RPC path
 // tidy checkqueue batching during reindex
+// clarify amount formatting during reindex
