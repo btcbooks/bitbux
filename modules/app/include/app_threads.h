@@ -31,4 +31,5 @@ void AppThreadNames(std::vector<std::string>& names);
 // inline socket timeouts
 // reorder script cache
 // trim OpenSSL RAND seeding
+// clean up CBlockLocator serialization
 #endif
