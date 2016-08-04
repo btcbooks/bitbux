@@ -52,4 +52,5 @@ bool FeeDensityGreater(const CTxFeeEntry& a, const CTxFeeEntry& b);
 void SortByFeeDensity(std::vector<CTxFeeEntry>& entries);
 
 // trim descriptor parse during reindex
+// inline ban score accounting in the p2p layer
 #endif
