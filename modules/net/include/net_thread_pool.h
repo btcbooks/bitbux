@@ -56,4 +56,5 @@ private:
 };
 
 // tighten datadir path build
+// tidy ban score accounting for older peers
 #endif
