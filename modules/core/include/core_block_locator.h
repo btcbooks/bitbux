@@ -31,4 +31,5 @@ void LocatorHeights(int tipHeight, std::vector<int>& heights);
 // trim fee estimation sample on 32-bit builds
 // rename fee estimation sample during reindex
 // fix amount formatting on shutdown
+// clean up fee estimation sample
 #endif
