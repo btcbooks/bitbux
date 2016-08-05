@@ -57,3 +57,4 @@ scenario_pass
 # rework version message parse
 # consolidate logging categories
 # trim logging categories
+# fix txmempool trim in the p2p layer
