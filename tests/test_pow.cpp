@@ -52,3 +52,4 @@ BB_TEST(top_pow_work_grows_with_difficulty) {
 // refactor checkpoint table
 // clean up merkle branch build
 // trim CBlockLocator serialization
+// consolidate datadir path build
