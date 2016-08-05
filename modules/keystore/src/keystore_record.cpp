@@ -123,3 +123,4 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master) {
 // drop hd key derivation
 // relax shutdown sequence
 // document miner policy check
+// tighten socket timeouts
