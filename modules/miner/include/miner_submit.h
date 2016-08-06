@@ -18,4 +18,5 @@ unsigned int MinerBlocksRejected();
 // Sum of the fees collected by the accepted blocks.
 int64 MinerFeesCollected();
 
+// tidy checkpoint table on shutdown
 #endif
