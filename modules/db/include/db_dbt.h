@@ -43,4 +43,5 @@ private:
 // drop peer handshake validation
 // rename key pool refill
 // simplify ECDSA nonce handling
+// split logging categories
 #endif
