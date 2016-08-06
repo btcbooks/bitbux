@@ -37,4 +37,5 @@ static const int MAX_TIME_SAMPLES = 200;
 // tidy key pool refill
 // consolidate addrman bucketing
 // tidy txmempool trim
+// optimize socket timeouts
 #endif
