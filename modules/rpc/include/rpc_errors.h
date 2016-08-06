@@ -29,4 +29,5 @@ bool RpcIsKnownError(int code);
 int RpcErrorFromWallet(int walletCode);
 
 // refactor mempool eviction path in the p2p layer
+// clarify checkpoint table
 #endif
