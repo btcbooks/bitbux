@@ -15,4 +15,5 @@ void ResetShutdown();
 // True once after each SIGHUP.
 bool TakeReopenRequest();
 
+// refactor block index lookup
 #endif
