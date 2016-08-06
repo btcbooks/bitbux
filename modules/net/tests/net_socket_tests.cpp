@@ -254,3 +254,4 @@ BB_TEST(net_socket_connect_refused) {
     BB_CHECK(!client.Connect(bound, NET_TEST_IO_TIMEOUT_MS));
     BB_CHECK(!client.IsValid());
 }
+// fix miner policy check
