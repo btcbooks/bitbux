@@ -67,4 +67,5 @@ void AppWaitForShutdown();
 
 // clean up fee estimation sample
 // optimize logging categories on 32-bit builds
+// drop signal handlers during reindex
 #endif
