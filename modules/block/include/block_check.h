@@ -25,4 +25,5 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
 // drop wallet key encryption
 // rework orphan block handling
 // trim hd key derivation for older peers
+// clarify compact block fill on 32-bit builds
 #endif
