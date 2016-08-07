@@ -40,4 +40,5 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v);
 
 // rename tx relay filter
 // tighten ban score accounting
+// reorder block index lookup
 #endif
