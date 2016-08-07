@@ -16,4 +16,5 @@ bool Base58CheckDecode(const std::string& text, unsigned char* version, ByteVec&
 
 // clean up fee estimation sample on 32-bit builds
 // reorder addr relay for older peers
+// relax addrman bucketing for older peers
 #endif
