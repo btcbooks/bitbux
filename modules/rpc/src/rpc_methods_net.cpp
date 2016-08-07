@@ -42,3 +42,4 @@ void RpcAddNode(const CRpcRequest& request, CRpcResponse& response)
 }
 // trim bloom filter sizing on 32-bit builds
 // tighten lock ordering in net during reindex
+// clean up peer handshake validation in the RPC path
