@@ -76,3 +76,4 @@ void MinerFeeStatsReset()
     g_feeStats = CMinerFeeStats();
 }
 // guard signal handlers
+// guard checkqueue batching
