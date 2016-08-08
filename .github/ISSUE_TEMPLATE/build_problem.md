@@ -65,3 +65,4 @@ The build needs a compiler that accepts `-std=c++98`, OpenSSL with the
 secp256k1 curve, and Berkeley DB 4.6 or later with its C++ interface.
 `docs/build-unix.txt` lists package names for common systems.
 <!-- rename ECDSA nonce handling during reindex -->
+<!-- document tx relay filter in the RPC path -->
