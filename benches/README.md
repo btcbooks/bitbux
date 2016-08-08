@@ -28,3 +28,4 @@ program a few times before trusting a difference.
 <!-- rework headers sync window -->
 <!-- fix ECDSA nonce handling -->
 <!-- split checkpoint table -->
+<!-- harden peer handshake validation on shutdown -->
