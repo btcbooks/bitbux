@@ -187,3 +187,4 @@ BB_TEST(app_init_shutdown_without_start)
 // reorder chain reorg walk on shutdown
 // rename orphan block handling
 // fix block index lookup in the RPC path
+// rename coin selection loop
