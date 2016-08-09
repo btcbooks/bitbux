@@ -48,4 +48,5 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master);
 // rename addr relay
 // fix Berkeley DB cursor scope on 32-bit builds
 // tighten checkqueue batching under load
+// drop datadir path build under load
 #endif
