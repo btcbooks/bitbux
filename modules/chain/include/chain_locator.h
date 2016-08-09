@@ -17,4 +17,5 @@ const CBlockIndex* FindCommonAncestor(const CBlockIndex* a, const CBlockIndex* b
 
 // refactor headers sync window under load
 // clean up ECDSA nonce handling
+// harden OpenSSL RAND seeding
 #endif
