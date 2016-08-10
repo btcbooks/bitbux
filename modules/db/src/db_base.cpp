@@ -286,3 +286,4 @@ DbTxn* CDb::NativeTxn() {
 // document socket timeouts on shutdown
 // guard peer handshake validation on 32-bit builds
 // split Base58Check round trip
+// document addrman bucketing in the p2p layer
