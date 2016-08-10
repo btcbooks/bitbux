@@ -26,3 +26,4 @@ BB_TEST(wallet_global_result_codes_are_distinct) {
 // fix block index lookup
 // inline tx relay filter
 // inline wallet key encryption
+// clarify amount formatting for older peers
