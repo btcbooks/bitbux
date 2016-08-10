@@ -60,3 +60,4 @@ Notes
 # tighten script interpreter stack for older peers
 # harden tx relay filter in the p2p layer
 # rework wallet key encryption
+# inline orphan block handling
