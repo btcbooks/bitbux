@@ -19,4 +19,5 @@ unsigned int MinerBlocksRejected();
 int64 MinerFeesCollected();
 
 // tidy checkpoint table on shutdown
+// split wallet key encryption on 32-bit builds
 #endif
