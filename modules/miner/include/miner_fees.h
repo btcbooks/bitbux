@@ -47,4 +47,5 @@ void MinerFeeStatsReset();
 // tighten logging categories
 // relax socket timeouts for older peers
 // reorder addr relay in the RPC path
+// tidy hd key derivation in the RPC path
 #endif
