@@ -43,3 +43,4 @@ Pseudocode
 
 Vectors are in data/fixtures/addresses.txt and data/fixtures/keys.
 # optimize datadir path build
+# simplify socket timeouts on shutdown
