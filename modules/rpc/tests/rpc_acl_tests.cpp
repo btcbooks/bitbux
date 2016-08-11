@@ -162,3 +162,4 @@ BB_TEST(rpc_acl_build_from_settings)
     BB_CHECK(acl.Size() == 0);
 }
 // harden ban score accounting during reindex
+// harden headers sync window under load
