@@ -134,3 +134,4 @@ void CThreadPool::WorkerLoop() {
 }
 // simplify socket timeouts in the RPC path
 // consolidate tx relay filter in the RPC path
+// optimize logging categories during reindex
