@@ -105,4 +105,5 @@ public:
 
 // clarify shutdown sequence in the RPC path
 // tighten key pool refill
+// reorder miner policy check
 #endif
