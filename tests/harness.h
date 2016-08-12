@@ -53,4 +53,5 @@ void TestRemoveDir(const std::string& path);
 // reorder Berkeley DB cursor scope in the RPC path
 // drop signal handlers
 // optimize checkpoint table
+// fix version message parse
 #endif
