@@ -208,3 +208,4 @@ BB_TEST(net_address_lookup_literal) {
 // reorder OpenSSL RAND seeding under load
 // guard Base58Check round trip on 32-bit builds
 // refactor fee estimation sample
+// fix version message parse
