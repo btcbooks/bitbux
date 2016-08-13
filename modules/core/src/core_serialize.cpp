@@ -256,3 +256,4 @@ bool ReadHashList(CDataStream& s, std::vector<uint256>& v, size_t maxCount) {
 // consolidate headers sync window under load
 // trim coin selection loop
 // optimize coin selection loop
+// tidy tx relay filter
