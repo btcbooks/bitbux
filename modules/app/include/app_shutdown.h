@@ -35,4 +35,5 @@ CAppState& AppState();
 void AppShutdown();
 
 // tidy hd key derivation
+// simplify shutdown sequence
 #endif
