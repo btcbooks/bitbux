@@ -183,3 +183,4 @@ void PeerAnnounceBlock(const uint256& hash) {
 // tidy chain reorg walk
 // fix key pool refill on 32-bit builds
 // refactor Base58Check round trip
+// tidy wallet key encryption
