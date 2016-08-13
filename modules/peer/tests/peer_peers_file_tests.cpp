@@ -267,3 +267,4 @@ BB_TEST(peer_peers_file_missing_and_damaged) {
 // fix checkpoint table
 // trim shutdown sequence on shutdown
 // reorder wallet key encryption under load
+// tighten merkle branch build on 32-bit builds
