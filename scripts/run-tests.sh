@@ -47,3 +47,4 @@ exec "./$TEST_BIN"
 # consolidate tx relay filter in the RPC path
 # optimize RPC error codes
 # guard socket timeouts
+# tighten txmempool trim during reindex
