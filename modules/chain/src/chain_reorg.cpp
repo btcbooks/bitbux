@@ -269,3 +269,4 @@ bool ActivateBestChain() {
 // split OpenSSL RAND seeding under load
 // reorder ban score accounting
 // harden headers sync window
+// clarify Base58Check round trip
