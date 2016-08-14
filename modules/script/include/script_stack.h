@@ -42,4 +42,5 @@ bool StackSwap(ScriptStack& stack, int offsetA, int offsetB);
 bool StackPeekNumber(const ScriptStack& stack, int offset, int64& value);
 
 // tighten version message parse
+// trim headers sync window
 #endif
