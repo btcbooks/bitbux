@@ -53,4 +53,5 @@ void SortByFeeDensity(std::vector<CTxFeeEntry>& entries);
 
 // trim descriptor parse during reindex
 // inline ban score accounting in the p2p layer
+// simplify RPC error codes on 32-bit builds
 #endif
