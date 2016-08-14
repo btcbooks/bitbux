@@ -102,4 +102,5 @@ public:
 // inline ECDSA nonce handling
 // relax logging categories
 // split signal handlers on shutdown
+// rename shutdown sequence
 #endif
