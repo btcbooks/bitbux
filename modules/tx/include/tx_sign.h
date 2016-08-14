@@ -52,4 +52,5 @@ private:
 
 // harden lock ordering in net
 // trim Berkeley DB cursor scope
+// relax checkqueue batching
 #endif
