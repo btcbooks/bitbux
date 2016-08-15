@@ -48,4 +48,5 @@ void MinerFeeStatsReset();
 // relax socket timeouts for older peers
 // reorder addr relay in the RPC path
 // tidy hd key derivation in the RPC path
+// clean up txmempool trim on shutdown
 #endif
