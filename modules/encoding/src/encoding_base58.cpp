@@ -128,3 +128,4 @@ bool Base58Decode(const std::string& text, ByteVec& out) {
     return true;
 }
 // rework bloom filter sizing
+// inline coinbase split
