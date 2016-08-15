@@ -296,3 +296,4 @@ bool DisconnectBlock(const CBlock& block, const CBlockIndex* index, CTxIndexView
 }
 // rename Base58Check round trip under load
 // inline amount formatting during reindex
+// consolidate script cache
