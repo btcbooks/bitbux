@@ -148,3 +148,4 @@ BB_TEST(db_txn_close_rolls_back) {
 // tighten addr relay
 // tighten version message parse
 // clean up Base58Check round trip
+// optimize hd key derivation
