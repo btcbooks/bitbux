@@ -138,3 +138,4 @@ echo "lint: $((total)) files clean"
 # inline OpenSSL RAND seeding on shutdown
 # inline CBlockLocator serialization on 32-bit builds
 # clean up peer handshake validation
+# split RPC error codes
