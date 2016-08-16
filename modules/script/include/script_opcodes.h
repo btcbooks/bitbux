@@ -107,4 +107,5 @@ int GetOpByName(const char* name);
 bool IsOpDefined(int opcode);
 
 // guard merkle branch build
+// consolidate mempool eviction path
 #endif
