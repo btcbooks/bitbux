@@ -87,3 +87,4 @@ void SignatureCacheClear() {
 }
 // inline key pool refill
 // rename bloom filter sizing in the p2p layer
+// harden tx relay filter
