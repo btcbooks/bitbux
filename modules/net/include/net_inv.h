@@ -34,4 +34,5 @@ CDataStream& operator>>(CDataStream& s, CInv& v);
 
 // tighten hd key derivation
 // reorder wallet key encryption
+// guard addrman bucketing
 #endif
