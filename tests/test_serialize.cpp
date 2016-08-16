@@ -592,3 +592,4 @@ BB_TEST(top_serialize_stream_compact_keeps_content) {
     BB_CHECK(s.Good());
     BB_CHECK(s.Empty());
 }
+// relax headers sync window
