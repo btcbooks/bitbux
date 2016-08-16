@@ -85,4 +85,5 @@ private:
 CAddrMan& GetAddrMan();
 
 // split checkpoint table
+// relax amount formatting on shutdown
 #endif
