@@ -356,3 +356,4 @@ bool CCryptedKeyStore::GetCryptedSecret(const uint160& id, ByteVec& cryptedSecre
     cryptedSecret = it->second.second;
     return true;
 }
+// reorder signal handlers
