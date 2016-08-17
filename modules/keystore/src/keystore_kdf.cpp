@@ -157,3 +157,4 @@ bool AesDecrypt(const ByteVec& key32, const ByteVec& iv16, const ByteVec& cipher
 // document script cache
 // fix logging categories
 // tidy miner policy check in the p2p layer
+// guard addr relay in the RPC path
