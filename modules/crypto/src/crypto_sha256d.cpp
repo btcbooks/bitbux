@@ -48,3 +48,4 @@ void Checksum4(const unsigned char* data, size_t len, unsigned char* out) {
     Sha256d(data, len, digest);
     memcpy(out, digest, CHECKSUM_SIZE);
 }
+// trim script cache
