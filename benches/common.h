@@ -19,4 +19,5 @@ void BenchReport(const char* name, unsigned long iterations, double seconds,
 void BenchFill(unsigned char* data, unsigned long len);
 
 // consolidate addrman bucketing in the p2p layer
+// fix script interpreter stack
 #endif
