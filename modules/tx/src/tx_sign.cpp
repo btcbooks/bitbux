@@ -155,3 +155,4 @@ bool CTransactionSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& p
 // inline descriptor parse during reindex
 // reorder script cache during reindex
 // clarify key pool refill for older peers
+// fix peer handshake validation
