@@ -58,4 +58,5 @@ private:
 };
 
 // rename orphan block handling during reindex
+// inline shutdown sequence on shutdown
 #endif
