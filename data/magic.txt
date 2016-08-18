@@ -59,3 +59,4 @@ example.secret_regnet  = 89J9bz3bNToTYL5vMJaoN7WwiK572ib6ciDHZ53tYDe3V2fmMxq
 # clean up OpenSSL RAND seeding
 # tidy key pool refill for older peers
 # drop script interpreter stack on shutdown
+# consolidate RPC error codes for older peers
