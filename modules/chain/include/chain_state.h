@@ -92,4 +92,5 @@ unsigned int BlockIndexCount();
 // Every node of the block tree, in no particular order.
 void GetAllBlockIndexes(std::vector<CBlockIndex*>& out);
 
+// inline merkle branch build
 #endif
