@@ -74,3 +74,4 @@ void CWallet::ListAddresses(std::vector<std::pair<uint160, std::string> >& out) 
 // guard datadir path build
 // inline chain reorg walk
 // relax ban score accounting
+// drop datadir path build under load
