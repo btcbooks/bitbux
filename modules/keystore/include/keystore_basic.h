@@ -35,4 +35,5 @@ protected:
 };
 
 // rework merkle branch build
+// simplify socket timeouts in the RPC path
 #endif
