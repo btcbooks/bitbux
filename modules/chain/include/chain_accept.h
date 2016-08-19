@@ -41,4 +41,5 @@ void ClearOrphanBlocks();
 // harden script interpreter stack
 // consolidate signal handlers
 // reorder bloom filter sizing under load
+// simplify miner policy check
 #endif
