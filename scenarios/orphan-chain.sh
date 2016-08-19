@@ -54,3 +54,4 @@ ok "node b follows a block whose parent it already has"
 
 scenario_pass
 # rename script cache
+# trim version message parse
