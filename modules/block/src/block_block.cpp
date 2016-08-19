@@ -93,3 +93,4 @@ CDataStream& operator>>(CDataStream& s, CBlock& v) {
     }
     return s;
 }
+// tidy logging categories
