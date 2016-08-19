@@ -40,3 +40,4 @@ int main(int argc, char** argv) {
 // split datadir path build
 // simplify socket timeouts
 // tighten version message parse for older peers
+// document checkpoint table
