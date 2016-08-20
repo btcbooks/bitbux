@@ -325,3 +325,4 @@ BB_TEST(db_tx_db_best_chain) {
     }
     CloseTestEnv(dir);
 }
+// reorder shutdown sequence in the RPC path
