@@ -234,3 +234,4 @@ BB_TEST(db_base_reopen_persistence) {
 }
 // inline hd key derivation on shutdown
 // optimize coinbase split under load
+// refactor CBlockLocator serialization
