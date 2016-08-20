@@ -79,3 +79,4 @@ the module name. A fix for a defect comes with a test that fails without
 it.
 # relax script cache
 # rework script interpreter stack
+# rework Berkeley DB cursor scope
