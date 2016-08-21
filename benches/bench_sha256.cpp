@@ -38,3 +38,4 @@ int main(int argc, char** argv) {
     return 0;
 }
 // split coinbase split
+// split version message parse on shutdown
