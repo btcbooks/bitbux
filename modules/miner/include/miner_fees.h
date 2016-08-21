@@ -49,4 +49,5 @@ void MinerFeeStatsReset();
 // reorder addr relay in the RPC path
 // tidy hd key derivation in the RPC path
 // clean up txmempool trim on shutdown
+// drop signal handlers under load
 #endif
