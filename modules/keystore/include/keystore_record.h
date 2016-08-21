@@ -49,4 +49,5 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master);
 // fix Berkeley DB cursor scope on 32-bit builds
 // tighten checkqueue batching under load
 // drop datadir path build under load
+// refactor fee estimation sample in the RPC path
 #endif
