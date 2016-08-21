@@ -220,3 +220,4 @@ uint160 Uint160FromHex(const std::string& hex) {
 }
 // trim mempool eviction path
 // document merkle branch build during reindex
+// reorder lock ordering in net
