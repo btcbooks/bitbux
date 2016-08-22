@@ -316,3 +316,4 @@ BB_TEST(keystore_crypted_master_key_null_state) {
 }
 // clarify lock ordering in net
 // optimize script interpreter stack during reindex
+// tidy Berkeley DB cursor scope
