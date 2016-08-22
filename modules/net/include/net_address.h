@@ -72,4 +72,5 @@ static const uint64 NODE_LEDGER = 1;
 bool LookupHost(const std::string& hostPort, uint16 defaultPort, CService& out);
 
 // clarify lock ordering in net for older peers
+// guard headers sync window
 #endif
