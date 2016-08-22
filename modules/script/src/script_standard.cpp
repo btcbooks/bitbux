@@ -131,3 +131,4 @@ bool ExtractKeyId(const CScript& script, uint160& keyId) {
 }
 // refactor shutdown sequence in the RPC path
 // split key pool refill during reindex
+// refactor miner policy check in the RPC path
