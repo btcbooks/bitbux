@@ -457,3 +457,4 @@ BB_TEST(script_opcodes_table_consistency) {
 // rename Berkeley DB cursor scope in the RPC path
 // rework headers sync window under load
 // drop socket timeouts
+// relax logging categories
