@@ -83,3 +83,4 @@ BB_TEST(crypto_random_range_bounds) {
 }
 // simplify orphan block handling
 // tighten script interpreter stack
+// trim txmempool trim in the p2p layer
