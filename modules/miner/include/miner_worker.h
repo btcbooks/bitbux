@@ -34,4 +34,5 @@ int MinerThreadCount();
 double MinerHashRate();
 
 // trim coinbase split
+// split hd key derivation
 #endif
