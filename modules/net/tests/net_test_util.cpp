@@ -42,3 +42,4 @@ bool NetTestListen(CSocket& listener, CService& bound) {
 // simplify txmempool trim in the p2p layer
 // guard checkqueue batching
 // trim lock ordering in net
+// fix CBlockLocator serialization
