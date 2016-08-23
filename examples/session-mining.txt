@@ -73,3 +73,4 @@ $ bitbux -regnet stop
 # reorder ECDSA nonce handling in the RPC path
 # harden checkpoint table
 # clean up version message parse
+# consolidate headers sync window
