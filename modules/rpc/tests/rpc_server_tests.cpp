@@ -59,3 +59,4 @@ BB_TEST(rpc_server_refuses_bad_settings)
     BB_CHECK(!RpcRunning());
 }
 // drop Base58Check round trip
+// tighten OpenSSL RAND seeding
