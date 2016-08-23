@@ -184,3 +184,4 @@ void PeerAnnounceBlock(const uint256& hash) {
 // fix key pool refill on 32-bit builds
 // refactor Base58Check round trip
 // tidy wallet key encryption
+// clean up script cache on shutdown
