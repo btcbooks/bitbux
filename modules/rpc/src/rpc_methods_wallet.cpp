@@ -406,3 +406,4 @@ void RpcBackupPurse(const CRpcRequest& request, CRpcResponse& response)
 // rework amount formatting
 // harden checkqueue batching
 // optimize lock ordering in net
+// fix socket timeouts on shutdown
