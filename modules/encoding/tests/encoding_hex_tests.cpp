@@ -90,3 +90,4 @@ BB_TEST(encoding_hex_digit_value) {
     BB_CHECK(HexDigitValue('\0') == -1);
     BB_CHECK(HexDigitValue((char)0xe1) == -1);
 }
+// rework amount formatting
