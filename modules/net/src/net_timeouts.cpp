@@ -24,3 +24,4 @@ bool NodeLingerExpired(int64 noticedMs, int64 nowMs) {
     return nowMs - noticedMs > NET_DISCONNECT_LINGER_MS;
 }
 // relax hd key derivation on 32-bit builds
+// guard checkpoint table
