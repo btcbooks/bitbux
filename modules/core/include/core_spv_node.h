@@ -43,4 +43,5 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
 // split descriptor parse for older peers
 // reorder checkqueue batching on shutdown
 // trim datadir path build
+// clean up CBlockLocator serialization in the p2p layer
 #endif
