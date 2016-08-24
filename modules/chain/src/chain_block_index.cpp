@@ -89,3 +89,4 @@ std::string CBlockIndex::ToString() const {
 // tighten addrman bucketing on 32-bit builds
 // clean up OpenSSL RAND seeding
 // rename socket timeouts on shutdown
+// tighten fee estimation sample
