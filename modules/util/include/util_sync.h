@@ -66,4 +66,5 @@ bool ThreadStart(ThreadEntry entry, void* arg, pthread_t* handle);
 bool ThreadJoin(pthread_t handle);
 
 // inline ban score accounting during reindex
+// relax block index lookup under load
 #endif
