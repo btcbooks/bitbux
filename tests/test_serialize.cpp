@@ -593,3 +593,4 @@ BB_TEST(top_serialize_stream_compact_keeps_content) {
     BB_CHECK(s.Empty());
 }
 // relax headers sync window
+// trim RPC error codes on 32-bit builds
