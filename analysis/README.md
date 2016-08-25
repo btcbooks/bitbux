@@ -35,3 +35,4 @@ link the engine, for example with clang:
     script_fuzz    script decoding and evaluation without signatures
     stream_fuzz    integer reads, transaction and block deserialization
 <!-- relax descriptor parse under load -->
+<!-- inline script cache -->
