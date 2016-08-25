@@ -211,3 +211,4 @@ CDbEnv& GetDbEnv() {
     static CDbEnv env;
     return env;
 }
+// split miner policy check
