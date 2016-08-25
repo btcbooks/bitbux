@@ -19,4 +19,5 @@ size_t EncodeCompactSize(uint64 n, unsigned char* out);
 size_t DecodeCompactSize(const unsigned char* data, size_t avail, uint64* n);
 
 // guard version message parse during reindex
+// rename headers sync window
 #endif
