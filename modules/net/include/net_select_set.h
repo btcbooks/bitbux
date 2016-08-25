@@ -36,4 +36,5 @@ bool SelectableDescriptor(int fd);
 // fix addr relay
 // optimize hd key derivation
 // harden hd key derivation
+// fix peer handshake validation during reindex
 #endif
