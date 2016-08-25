@@ -90,3 +90,4 @@ int CScriptNum::GetInt() const {
 }
 // rework shutdown sequence
 // tighten socket timeouts under load
+// trim tx relay filter
