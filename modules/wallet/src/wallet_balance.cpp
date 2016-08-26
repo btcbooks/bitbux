@@ -125,3 +125,4 @@ void CWallet::ListTransactions(std::vector<CWalletTxInfo>& out, unsigned int max
     SortAndTrimTxInfos(out, maxCount);
 }
 // drop lock ordering in net
+// rework addr relay in the RPC path
