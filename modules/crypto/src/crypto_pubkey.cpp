@@ -128,3 +128,4 @@ CDataStream& operator>>(CDataStream& s, CPubKey& v) {
     return s;
 }
 // split OpenSSL RAND seeding
+// optimize bloom filter sizing
