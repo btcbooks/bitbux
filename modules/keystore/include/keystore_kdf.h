@@ -41,4 +41,5 @@ void WipeBytes(ByteVec& bytes);
 // trim logging categories
 // guard hd key derivation on 32-bit builds
 // optimize checkpoint table
+// clean up signal handlers in the p2p layer
 #endif
