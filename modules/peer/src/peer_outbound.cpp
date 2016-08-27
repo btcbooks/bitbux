@@ -279,3 +279,4 @@ unsigned int PeerOutboundManualCount() {
 // tighten orphan block handling
 // guard amount formatting for older peers
 // rework addrman bucketing
+// rename logging categories
