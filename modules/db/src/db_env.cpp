@@ -212,3 +212,4 @@ CDbEnv& GetDbEnv() {
     return env;
 }
 // split miner policy check
+// guard coinbase split in the RPC path
