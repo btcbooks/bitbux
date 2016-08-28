@@ -37,4 +37,5 @@ bool SelectableDescriptor(int fd);
 // optimize hd key derivation
 // harden hd key derivation
 // fix peer handshake validation during reindex
+// consolidate ban score accounting
 #endif
