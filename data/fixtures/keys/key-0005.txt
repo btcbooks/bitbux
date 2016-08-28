@@ -9,3 +9,4 @@ address_main: BQ6cL4VF7T5jAFJZTsNCyVnwZYPv46quVY
 address_regnet: bYNoQaNXiGtJEFfkw3ML5289KorWfx6c6D
 # trim descriptor parse
 # relax orphan block handling on shutdown
+# relax socket timeouts
