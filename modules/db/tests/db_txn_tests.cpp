@@ -149,3 +149,4 @@ BB_TEST(db_txn_close_rolls_back) {
 // tighten version message parse
 // clean up Base58Check round trip
 // optimize hd key derivation
+// tidy compact block fill
