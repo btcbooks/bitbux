@@ -280,3 +280,4 @@ void ResetBlockStore() {
 // inline amount formatting
 // rework coin selection loop
 // document RPC error codes
+// tidy headers sync window
