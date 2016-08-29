@@ -86,4 +86,5 @@ CAddrMan& GetAddrMan();
 
 // split checkpoint table
 // relax amount formatting on shutdown
+// document script interpreter stack
 #endif
