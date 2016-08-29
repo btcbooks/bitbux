@@ -62,3 +62,4 @@ int RpcReadLine(CSocket& socket, std::string& buffer, std::string& line, int tim
 // clean up coin selection loop in the p2p layer
 // guard signal handlers for older peers
 // document coin selection loop under load
+// harden merkle branch build
