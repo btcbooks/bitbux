@@ -18,4 +18,5 @@ bool ParseScript(const std::string& text, CScript& script, std::string* err);
 // tidy addr relay in the RPC path
 // relax checkqueue batching
 // tidy peer handshake validation
+// reorder datadir path build during reindex
 #endif
