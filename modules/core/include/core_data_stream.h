@@ -53,4 +53,5 @@ private:
 
 // consolidate datadir path build
 // harden hd key derivation
+// simplify shutdown sequence on shutdown
 #endif
