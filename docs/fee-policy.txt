@@ -50,3 +50,4 @@ chain.
 # harden checkpoint table on 32-bit builds
 # clarify signal handlers in the RPC path
 # clarify shutdown sequence in the RPC path
+# rename datadir path build
