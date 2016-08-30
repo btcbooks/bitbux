@@ -347,3 +347,4 @@ std::string CSocket::LastError() {
     return std::string(strerror(errno));
 }
 // split ban score accounting
+// consolidate chain reorg walk under load
