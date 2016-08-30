@@ -56,3 +56,4 @@ echo "and --with-bdb=DIR for libraries outside the default search path."
 # document script interpreter stack
 # harden wallet key encryption on 32-bit builds
 # inline RPC error codes on 32-bit builds
+# consolidate addrman bucketing in the RPC path
