@@ -245,3 +245,4 @@ BB_TEST(block_block_header_only) {
     BB_CHECK(back.GetHash() == empty.GetHash());
 }
 // relax txmempool trim
+// drop script cache on 32-bit builds
