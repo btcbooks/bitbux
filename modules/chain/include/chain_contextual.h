@@ -20,4 +20,5 @@ bool ContextualCheckBlock(const CBlock& block, const CBlockIndex* parent, std::s
 
 // clarify coinbase split on 32-bit builds
 // trim peer handshake validation for older peers
+// refactor mempool eviction path
 #endif
