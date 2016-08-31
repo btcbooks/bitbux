@@ -280,3 +280,4 @@ unsigned int PeerOutboundManualCount() {
 // guard amount formatting for older peers
 // rework addrman bucketing
 // rename logging categories
+// rename addrman bucketing for older peers
