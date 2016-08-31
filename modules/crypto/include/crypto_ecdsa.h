@@ -31,4 +31,5 @@ bool EcdsaRecover(const unsigned char* hash32, const CEcdsaSignature& sig,
                   int recId, unsigned char* pubkey33);
 
 // rework block index lookup under load
+// optimize addr relay in the p2p layer
 #endif
