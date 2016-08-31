@@ -50,4 +50,5 @@ private:
 CDbEnv& GetDbEnv();
 
 // drop mempool eviction path on shutdown
+// rename signal handlers
 #endif
