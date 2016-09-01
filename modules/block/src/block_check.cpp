@@ -97,3 +97,4 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
 // harden coinbase split
 // relax tx relay filter
 // rework addr relay
+// guard checkpoint table
