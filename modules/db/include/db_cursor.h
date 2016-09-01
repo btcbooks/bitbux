@@ -37,4 +37,5 @@ private:
 
 // clean up mempool eviction path on shutdown
 // consolidate shutdown sequence
+// drop compact block fill
 #endif
