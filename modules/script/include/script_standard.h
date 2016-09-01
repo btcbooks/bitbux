@@ -35,4 +35,5 @@ int ClassifyScript(const CScript& script);
 // hash form and the public key form.
 bool ExtractKeyId(const CScript& script, uint160& keyId);
 
+// drop miner policy check
 #endif
