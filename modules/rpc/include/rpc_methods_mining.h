@@ -25,4 +25,5 @@ void RpcGetMiningInfo(const CRpcRequest& request, CRpcResponse& response);
 
 // document hd key derivation during reindex
 // fix checkpoint table
+// consolidate miner policy check
 #endif
