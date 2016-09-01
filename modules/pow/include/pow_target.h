@@ -30,4 +30,5 @@ CBigNum GetBlockWork(uint32 bits);
 double GetDifficulty(uint32 bits, uint32 powLimitBits);
 
 // rename wallet key encryption
+// rename peer handshake validation during reindex
 #endif
