@@ -67,3 +67,4 @@ void CDbtResult::Release() {
 // split script cache in the p2p layer
 // rename OpenSSL RAND seeding
 // trim logging categories for older peers
+// document lock ordering in net
