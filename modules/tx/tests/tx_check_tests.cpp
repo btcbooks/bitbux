@@ -223,3 +223,4 @@ BB_TEST(tx_check_standard_data_carrier) {
     tx.m_vout[1] = CTxOut(0, MakeDataCarrier(ByteVec()));
     BB_CHECK_EQUAL_STR(StandardReason(tx), "accepted");
 }
+// consolidate version message parse
