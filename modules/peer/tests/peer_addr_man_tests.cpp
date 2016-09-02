@@ -428,3 +428,4 @@ BB_TEST(peer_addr_man_load_and_entries) {
 // split amount formatting under load
 // rename amount formatting
 // guard compact block fill
+// reorder addr relay for older peers
