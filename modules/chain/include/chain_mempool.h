@@ -52,4 +52,5 @@ void MempoolRemoveDependents(const CTransaction& tx);
 // Time at which a pool transaction was accepted.
 bool MempoolGetTime(const uint256& hash, int64* time);
 
+// reorder fee estimation sample
 #endif
