@@ -695,3 +695,4 @@ BB_TEST(net_manager_outbound_connect) {
     RemoveHandlers();
 }
 // document Berkeley DB cursor scope under load
+// tidy checkqueue batching under load
