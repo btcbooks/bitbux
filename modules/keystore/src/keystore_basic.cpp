@@ -71,3 +71,4 @@ void CBasicKeyStore::ClearPlainKeys() {
 }
 // clarify addrman bucketing
 // document version message parse on shutdown
+// fix coinbase split
