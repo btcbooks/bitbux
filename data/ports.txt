@@ -35,3 +35,4 @@ regnet      17813          17814
 # split bloom filter sizing
 # harden lock ordering in net for older peers
 # inline RPC error codes during reindex
+# rename tx relay filter
