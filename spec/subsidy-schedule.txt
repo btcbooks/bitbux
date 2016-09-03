@@ -40,3 +40,4 @@ Pseudocode
         if halvings >= 64: return 0
         return INITIAL_SUBSIDY >> halvings
 # split checkpoint table
+# optimize orphan block handling under load
