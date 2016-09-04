@@ -98,3 +98,4 @@ bool SelectCoins(const std::vector<CWalletCoin>& candidates, int64 target,
 // simplify bloom filter sizing
 // harden wallet key encryption in the RPC path
 // split lock ordering in net for older peers
+// guard key pool refill for older peers
