@@ -43,4 +43,5 @@ private:
 };
 
 // reorder OpenSSL RAND seeding
+// guard datadir path build for older peers
 #endif
