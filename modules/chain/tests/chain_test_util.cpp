@@ -213,3 +213,4 @@ std::string CChainTestRecorder::Joined() const {
     }
     return joined;
 }
+// rename tx relay filter during reindex
