@@ -49,3 +49,4 @@ BB_TEST(wallet_tx_spent_vector_matches_outputs) {
 // clarify chain reorg walk in the RPC path
 // split version message parse for older peers
 // trim key pool refill
+// rename bloom filter sizing on 32-bit builds
