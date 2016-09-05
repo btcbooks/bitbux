@@ -76,3 +76,4 @@
 # rework addrman bucketing on 32-bit builds
 # reorder script cache for older peers
 # tidy socket timeouts on shutdown
+# reorder block index lookup
