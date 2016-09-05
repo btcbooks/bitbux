@@ -34,4 +34,5 @@ int64 GetBlockSubsidy(int height, const CChainParams& params);
 // guard ECDSA nonce handling
 // relax descriptor parse in the p2p layer
 // simplify lock ordering in net
+// rename key pool refill under load
 #endif
