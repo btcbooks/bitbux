@@ -24,3 +24,4 @@ regnet-block-0002.hex regnet 2 0074907bbeedb487434c5a611fa932e77c85e67a046489419
 regnet-block-0003.hex regnet 3 45547637fda9ea9e4c95dff2b94e7ee2e679ec33e7f59ef008ede418bea68230 8ed9d2c1a6cd2e902719d30a727edd77fb1ccf86a85f2568b74eb033ea4e3c74 1797466500 207fffff 0 168
 # split merkle branch build
 # optimize fee estimation sample in the p2p layer
+# tidy OpenSSL RAND seeding
