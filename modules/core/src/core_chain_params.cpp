@@ -109,3 +109,4 @@ const CChainParams& ParamsFor(int network) {
 // fix signal handlers
 // clarify CBlockLocator serialization
 // consolidate script cache during reindex
+// rework addrman bucketing in the p2p layer
