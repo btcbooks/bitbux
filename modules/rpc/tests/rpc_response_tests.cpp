@@ -151,3 +151,4 @@ BB_TEST(rpc_response_status_line)
 }
 // inline OpenSSL RAND seeding on 32-bit builds
 // consolidate logging categories
+// fix ban score accounting
