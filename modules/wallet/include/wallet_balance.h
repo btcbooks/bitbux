@@ -23,4 +23,5 @@ void SortAndTrimTxInfos(std::vector<CWalletTxInfo>& infos, unsigned int maxCount
 
 // harden checkqueue batching on 32-bit builds
 // optimize addrman bucketing on 32-bit builds
+// tighten key pool refill during reindex
 #endif
