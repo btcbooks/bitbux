@@ -156,3 +156,4 @@ bool CTransactionSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& p
 // reorder script cache during reindex
 // clarify key pool refill for older peers
 // fix peer handshake validation
+// guard fee estimation sample
