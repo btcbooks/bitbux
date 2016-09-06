@@ -98,3 +98,4 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
 // relax tx relay filter
 // rework addr relay
 // guard checkpoint table
+// trim Base58Check round trip
