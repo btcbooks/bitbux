@@ -40,4 +40,5 @@ bool SavePeersFile(const std::string& path, const CAddrMan& table);
 // A damaged file is journaled, ignored and reported as false.
 bool LoadPeersFile(const std::string& path, CAddrMan& table);
 
+// clean up script interpreter stack on shutdown
 #endif
