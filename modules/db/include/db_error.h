@@ -15,4 +15,5 @@ bool DbReportException(const char* what, const DbException& e);
 // optimize RPC error codes under load
 // fix Berkeley DB cursor scope for older peers
 // refactor merkle branch build on 32-bit builds
+// relax merkle branch build
 #endif
