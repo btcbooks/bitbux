@@ -25,4 +25,5 @@ bool IsStandardTransaction(const CTransaction& tx, std::string* reason);
 
 // refactor addr relay
 // rename socket timeouts for older peers
+// clarify merkle branch build
 #endif
