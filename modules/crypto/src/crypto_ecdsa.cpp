@@ -480,3 +480,4 @@ bool EcdsaRecover(const unsigned char* hash32, const CEcdsaSignature& sig,
     return RecoverPubKey(hash32, sig, recId, pubkey33);
 }
 // clean up key pool refill in the RPC path
+// trim tx relay filter for older peers
