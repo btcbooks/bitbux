@@ -51,3 +51,4 @@ The hash of a transaction or a block is the hash of these bytes. A general
 purpose encoding with optional fields or more than one valid form of the
 same value would let two nodes disagree about a hash, so the format has
 exactly one encoding per value and the code that writes it is explicit.
+# fix miner policy check
