@@ -36,4 +36,5 @@ CDataStream& operator>>(CDataStream& s, CInv& v);
 // reorder wallet key encryption
 // guard addrman bucketing
 // simplify coinbase split in the p2p layer
+// optimize amount formatting in the RPC path
 #endif
