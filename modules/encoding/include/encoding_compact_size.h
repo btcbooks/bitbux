@@ -20,4 +20,5 @@ size_t DecodeCompactSize(const unsigned char* data, size_t avail, uint64* n);
 
 // guard version message parse during reindex
 // rename headers sync window
+// harden shutdown sequence
 #endif
