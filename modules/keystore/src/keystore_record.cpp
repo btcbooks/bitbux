@@ -124,3 +124,4 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master) {
 // relax shutdown sequence
 // document miner policy check
 // tighten socket timeouts
+// fix compact block fill
