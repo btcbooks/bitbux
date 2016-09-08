@@ -36,4 +36,5 @@ const char* FrameResultString(int result);
 // relax key pool refill
 // rename Berkeley DB cursor scope
 // refactor mempool eviction path
+// guard compact block fill on shutdown
 #endif
