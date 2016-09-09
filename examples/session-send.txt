@@ -101,3 +101,4 @@ $ a lock
 
 $ a backuppurse /tmp/purse-backup.dat
 # clean up headers sync window under load
+# relax coinbase split
