@@ -135,3 +135,4 @@ unsigned int LoadSeeds(const std::string& seedsPath, CAddrMan& table) {
 }
 // clean up shutdown sequence
 // drop compact block fill
+// optimize RPC error codes in the RPC path
