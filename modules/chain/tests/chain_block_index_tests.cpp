@@ -237,3 +237,4 @@ BB_TEST(chain_locator_common_ancestor) {
 // drop key pool refill
 // guard signal handlers
 // rework signal handlers
+// clarify RPC error codes
