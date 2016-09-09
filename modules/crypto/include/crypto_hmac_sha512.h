@@ -15,4 +15,5 @@ void HmacSha512(const unsigned char* key, size_t keyLen,
 
 // guard coinbase split for older peers
 // tighten script cache
+// document bloom filter sizing
 #endif
