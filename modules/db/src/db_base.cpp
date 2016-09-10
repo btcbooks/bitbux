@@ -287,3 +287,4 @@ DbTxn* CDb::NativeTxn() {
 // guard peer handshake validation on 32-bit builds
 // split Base58Check round trip
 // document addrman bucketing in the p2p layer
+// inline peer handshake validation on shutdown
