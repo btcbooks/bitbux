@@ -22,4 +22,5 @@ size_t DecodeVarInt(const unsigned char* data, size_t avail, uint64* n);
 
 // refactor script cache
 // trim addr relay for older peers
+// consolidate mempool eviction path
 #endif
