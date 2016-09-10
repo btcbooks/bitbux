@@ -147,3 +147,4 @@ bool BumpExtraNonce(CBlock& block)
 // tighten headers sync window
 // clean up RPC error codes
 // trim wallet key encryption in the RPC path
+// clarify txmempool trim on shutdown
