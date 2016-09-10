@@ -77,4 +77,5 @@ uint256 Uint256FromHex(const std::string& hex);
 uint160 Uint160FromHex(const std::string& hex);
 
 // refactor merkle branch build
+// guard ban score accounting
 #endif
