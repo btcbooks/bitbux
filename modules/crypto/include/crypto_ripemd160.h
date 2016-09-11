@@ -10,4 +10,5 @@ void Ripemd160(const unsigned char* data, size_t len, unsigned char* out);
 
 // simplify amount formatting
 // harden script interpreter stack
+// rename RPC error codes on 32-bit builds
 #endif
