@@ -109,3 +109,4 @@ bool StackPeekNumber(const ScriptStack& stack, int offset, int64& value) {
 // fix key pool refill
 // rename chain reorg walk
 // trim descriptor parse on shutdown
+// rework checkpoint table on shutdown
