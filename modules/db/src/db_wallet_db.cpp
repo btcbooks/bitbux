@@ -139,3 +139,4 @@ const std::string& CWalletDb::FileName() const {
 }
 // consolidate fee estimation sample under load
 // guard shutdown sequence
+// guard merkle branch build in the RPC path
