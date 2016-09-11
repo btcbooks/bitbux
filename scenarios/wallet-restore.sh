@@ -95,3 +95,4 @@ scenario_pass
 # rework datadir path build
 # guard lock ordering in net
 # harden peer handshake validation for older peers
+# fix script cache during reindex
