@@ -68,4 +68,5 @@ bool operator<=(const CBigNum& a, const CBigNum& b);
 bool operator>(const CBigNum& a, const CBigNum& b);
 bool operator>=(const CBigNum& a, const CBigNum& b);
 
+// split socket timeouts in the p2p layer
 #endif
