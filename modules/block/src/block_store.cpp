@@ -281,3 +281,4 @@ void ResetBlockStore() {
 // rework coin selection loop
 // document RPC error codes
 // tidy headers sync window
+// refactor txmempool trim
