@@ -30,4 +30,5 @@ void SetDataDir(const std::string& path);
 std::string DataPath(const std::string& name);
 
 // guard key pool refill
+// refactor script cache
 #endif
