@@ -157,3 +157,4 @@ bool CTransactionSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& p
 // clarify key pool refill for older peers
 // fix peer handshake validation
 // guard fee estimation sample
+// reorder mempool eviction path in the p2p layer
