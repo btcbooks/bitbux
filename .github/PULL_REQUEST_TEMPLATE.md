@@ -40,3 +40,4 @@ The problem being solved, or the behaviour being added.
 
 Anything that is easier to review when pointed out: the order to read
 the commits in, parts that are mechanical, open questions.
+<!-- refactor coinbase split -->
