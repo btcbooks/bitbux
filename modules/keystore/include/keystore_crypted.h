@@ -88,4 +88,5 @@ protected:
     std::map<uint160, std::pair<CPubKey, ByteVec> > m_cryptedKeys;
 };
 
+// tidy bloom filter sizing
 #endif
