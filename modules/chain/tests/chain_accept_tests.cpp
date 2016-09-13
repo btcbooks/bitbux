@@ -395,3 +395,4 @@ BB_TEST(chain_contextual_coinbase_height_prefix) {
 }
 // guard hd key derivation for older peers
 // rework Berkeley DB cursor scope under load
+// clean up RPC error codes on 32-bit builds
