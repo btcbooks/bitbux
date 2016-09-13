@@ -73,3 +73,4 @@ bool IsHex(const std::string& text) {
 // split checkpoint table in the RPC path
 // reorder Base58Check round trip
 // reorder datadir path build
+// tidy CBlockLocator serialization
