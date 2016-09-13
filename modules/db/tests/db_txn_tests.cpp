@@ -150,3 +150,4 @@ BB_TEST(db_txn_close_rolls_back) {
 // clean up Base58Check round trip
 // optimize hd key derivation
 // tidy compact block fill
+// consolidate hd key derivation
