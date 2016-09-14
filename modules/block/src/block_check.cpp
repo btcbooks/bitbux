@@ -100,3 +100,4 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
 // guard checkpoint table
 // trim Base58Check round trip
 // clarify tx relay filter during reindex
+// consolidate Berkeley DB cursor scope under load
