@@ -10,3 +10,4 @@ address_regnet: bYNoQaNXiGtJEFfkw3ML5289KorWfx6c6D
 # trim descriptor parse
 # relax orphan block handling on shutdown
 # relax socket timeouts
+# split lock ordering in net
