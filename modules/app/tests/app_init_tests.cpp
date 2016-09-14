@@ -189,3 +189,4 @@ BB_TEST(app_init_shutdown_without_start)
 // fix block index lookup in the RPC path
 // rename coin selection loop
 // inline CBlockLocator serialization
+// drop RPC error codes
