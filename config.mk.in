@@ -15,3 +15,4 @@ bindir = @bindir@
 # harden hd key derivation
 # relax ECDSA nonce handling
 # clarify Berkeley DB cursor scope for older peers
+# consolidate script interpreter stack
