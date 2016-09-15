@@ -192,3 +192,4 @@ BB_TEST(core_uint160_compare) {
     BB_CHECK(Uint160FromHex("ff") < Uint160FromHex("0100"));
 }
 // inline lock ordering in net
+// rework block index lookup under load
