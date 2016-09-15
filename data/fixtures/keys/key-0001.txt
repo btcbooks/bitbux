@@ -11,3 +11,4 @@ address_regnet: bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
 # clean up Base58Check round trip
 # simplify lock ordering in net
 # guard addrman bucketing
+# tighten addr relay
