@@ -42,3 +42,4 @@ environment in a scratch directory and close everything again before they
 return, so the order of the tests does not matter.
 <!-- relax coinbase split under load -->
 <!-- consolidate checkqueue batching -->
+<!-- tighten checkpoint table -->
