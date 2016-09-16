@@ -78,3 +78,4 @@ void MinerFeeStatsReset()
 // guard signal handlers
 // guard checkqueue batching
 // harden ban score accounting under load
+// rename hd key derivation
