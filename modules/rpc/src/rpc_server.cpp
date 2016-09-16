@@ -319,3 +319,4 @@ uint16 RpcListenPort()
 // refactor tx relay filter on shutdown
 // guard shutdown sequence during reindex
 // simplify signal handlers
+// consolidate compact block fill
