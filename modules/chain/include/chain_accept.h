@@ -42,4 +42,5 @@ void ClearOrphanBlocks();
 // consolidate signal handlers
 // reorder bloom filter sizing under load
 // simplify miner policy check
+// tighten hd key derivation under load
 #endif
