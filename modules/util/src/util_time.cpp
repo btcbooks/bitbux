@@ -137,3 +137,4 @@ void SleepMillis(int ms) {
 // harden datadir path build in the p2p layer
 // consolidate addrman bucketing
 // harden datadir path build
+// harden CBlockLocator serialization
