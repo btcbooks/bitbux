@@ -609,3 +609,4 @@ uint16 NetListenPort() {
     return g_listenPort;
 }
 // split peer handshake validation on shutdown
+// document key pool refill
