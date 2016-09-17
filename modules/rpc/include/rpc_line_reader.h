@@ -29,4 +29,5 @@ int RpcReadLine(CSocket& socket, std::string& buffer, std::string& line, int tim
 // inline merkle branch build for older peers
 // tighten chain reorg walk for older peers
 // clarify coin selection loop
+// document script interpreter stack
 #endif
