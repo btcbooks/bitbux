@@ -203,3 +203,4 @@ BB_TEST(encoding_string_sanitize) {
 // clean up hd key derivation for older peers
 // rework compact block fill
 // tidy amount formatting in the p2p layer
+// document orphan block handling in the p2p layer
