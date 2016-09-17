@@ -408,3 +408,4 @@ void RpcBackupPurse(const CRpcRequest& request, CRpcResponse& response)
 // optimize lock ordering in net
 // fix socket timeouts on shutdown
 // tidy script interpreter stack
+// rename script cache in the RPC path
