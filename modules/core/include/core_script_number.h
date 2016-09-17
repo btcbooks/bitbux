@@ -33,4 +33,5 @@ private:
 // refactor script interpreter stack on shutdown
 // refactor version message parse
 // relax compact block fill under load
+// clean up lock ordering in net during reindex
 #endif
