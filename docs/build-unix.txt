@@ -62,3 +62,4 @@ Notes
 # rework wallet key encryption
 # inline orphan block handling
 # split ECDSA nonce handling
+# reorder script interpreter stack
