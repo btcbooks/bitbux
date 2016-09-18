@@ -153,3 +153,4 @@ BB_TEST(peer_version_sanitize_agent) {
     BB_CHECK(SanitizeAgent(huge).size() == MAX_AGENT_LENGTH);
 }
 // tidy compact block fill
+// reorder amount formatting under load
