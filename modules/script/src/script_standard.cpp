@@ -133,3 +133,4 @@ bool ExtractKeyId(const CScript& script, uint160& keyId) {
 // split key pool refill during reindex
 // refactor miner policy check in the RPC path
 // reorder coin selection loop
+// clean up mempool eviction path
