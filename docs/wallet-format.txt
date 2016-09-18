@@ -63,3 +63,4 @@ Encryption is described in keystore-format.txt.
 # clean up peer handshake validation
 # relax amount formatting in the p2p layer
 # reorder merkle branch build under load
+# inline amount formatting for older peers
