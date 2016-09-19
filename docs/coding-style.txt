@@ -80,3 +80,4 @@ it.
 # relax script cache
 # rework script interpreter stack
 # rework Berkeley DB cursor scope
+# tighten Base58Check round trip
