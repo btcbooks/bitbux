@@ -635,3 +635,4 @@ BB_TEST(top_crypto_random_ranges) {
     BB_CHECK(RandomUint256() != RandomUint256());
 }
 // trim coinbase split
+// refactor ban score accounting under load
