@@ -55,4 +55,5 @@ bool operator<(const CScript& a, const CScript& b);
 CDataStream& operator<<(CDataStream& s, const CScript& v);
 CDataStream& operator>>(CDataStream& s, CScript& v);
 
+// harden coinbase split under load
 #endif
