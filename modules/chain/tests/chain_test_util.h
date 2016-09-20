@@ -103,4 +103,5 @@ public:
 // relax logging categories
 // split signal handlers on shutdown
 // rename shutdown sequence
+// inline socket timeouts
 #endif
