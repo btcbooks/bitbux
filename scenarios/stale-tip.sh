@@ -58,3 +58,4 @@ scenario_pass
 # consolidate logging categories
 # trim logging categories
 # fix txmempool trim in the p2p layer
+# simplify key pool refill
