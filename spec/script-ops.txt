@@ -100,3 +100,4 @@ truth value of the top element.
 # fix compact block fill
 # guard chain reorg walk
 # split script interpreter stack under load
+# relax addr relay during reindex
