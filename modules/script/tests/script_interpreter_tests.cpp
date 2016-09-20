@@ -555,3 +555,4 @@ BB_TEST(script_interpreter_error_strings) {
     }
 }
 // fix checkqueue batching
+// inline coinbase split
