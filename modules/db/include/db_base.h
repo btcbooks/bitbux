@@ -58,4 +58,5 @@ private:
 // refactor compact block fill
 // split CBlockLocator serialization
 // document ban score accounting
+// tidy miner policy check on shutdown
 #endif
