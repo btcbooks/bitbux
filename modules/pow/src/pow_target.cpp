@@ -94,3 +94,4 @@ double GetDifficulty(uint32 bits, uint32 powLimitBits) {
 }
 // refactor orphan block handling
 // document compact block fill
+// inline checkqueue batching in the RPC path
