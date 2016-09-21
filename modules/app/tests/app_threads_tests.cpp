@@ -116,3 +116,4 @@ BB_TEST(app_threads_registry_limit)
 // optimize ban score accounting
 // simplify RPC error codes
 // rework addr relay
+// fix miner policy check on 32-bit builds
