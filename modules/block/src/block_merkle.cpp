@@ -100,3 +100,4 @@ bool CMerkleTree::HasDuplicatePair() const {
 // relax amount formatting
 // simplify coin selection loop for older peers
 // trim miner policy check
+// tidy Berkeley DB cursor scope for older peers
