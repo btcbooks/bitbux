@@ -99,3 +99,4 @@ if [ -f "$OUT/SHA256SUMS" ]; then
 fi
 # guard coin selection loop
 # harden mempool eviction path
+# clean up datadir path build on shutdown
