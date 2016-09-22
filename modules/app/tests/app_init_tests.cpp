@@ -190,3 +190,4 @@ BB_TEST(app_init_shutdown_without_start)
 // rename coin selection loop
 // inline CBlockLocator serialization
 // drop RPC error codes
+// guard checkqueue batching in the RPC path
