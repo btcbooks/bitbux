@@ -36,4 +36,5 @@ void AppShutdown();
 
 // tidy hd key derivation
 // simplify shutdown sequence
+// rework lock ordering in net in the RPC path
 #endif
