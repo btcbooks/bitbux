@@ -145,3 +145,4 @@ std::string CNode::ToString() const {
 // relax socket timeouts under load
 // document CBlockLocator serialization
 // harden signal handlers
+// split signal handlers on shutdown
