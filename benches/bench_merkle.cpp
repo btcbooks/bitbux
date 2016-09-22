@@ -33,3 +33,4 @@ int main(int argc, char** argv) {
 }
 // refactor addr relay for older peers
 // trim coinbase split
+// clarify txmempool trim on 32-bit builds
