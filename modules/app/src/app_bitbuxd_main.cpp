@@ -19,3 +19,4 @@ int main(int argc, char** argv)
 // harden version message parse
 // document key pool refill
 // split wallet key encryption
+// optimize Berkeley DB cursor scope for older peers
