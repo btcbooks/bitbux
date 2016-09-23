@@ -232,3 +232,4 @@ if [ "$entries" -eq 0 ]; then
 fi
 # guard datadir path build
 # rename Berkeley DB cursor scope in the p2p layer
+# optimize bloom filter sizing
