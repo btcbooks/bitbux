@@ -51,4 +51,5 @@ CDbEnv& GetDbEnv();
 
 // drop mempool eviction path on shutdown
 // rename signal handlers
+// reorder addrman bucketing
 #endif
