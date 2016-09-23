@@ -138,3 +138,4 @@ void SleepMillis(int ms) {
 // consolidate addrman bucketing
 // harden datadir path build
 // harden CBlockLocator serialization
+// consolidate script interpreter stack in the RPC path
