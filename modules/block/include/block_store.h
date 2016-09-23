@@ -40,4 +40,5 @@ int GetCurrentBlockFile();
 void ResetBlockStore();
 
 // fix mempool eviction path
+// simplify tx relay filter for older peers
 #endif
