@@ -148,3 +148,4 @@ bool BumpExtraNonce(CBlock& block)
 // clean up RPC error codes
 // trim wallet key encryption in the RPC path
 // clarify txmempool trim on shutdown
+// consolidate Berkeley DB cursor scope
