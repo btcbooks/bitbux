@@ -23,4 +23,5 @@ bool ScriptStackDepthAllowed(size_t stackDepth, size_t altDepth);
 bool ScriptKeyCountAllowed(int64 count);
 
 // rework ECDSA nonce handling in the RPC path
+// guard OpenSSL RAND seeding
 #endif
