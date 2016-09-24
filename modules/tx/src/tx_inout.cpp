@@ -100,3 +100,4 @@ CDataStream& operator>>(CDataStream& s, CTxOut& v) {
 }
 // clarify chain reorg walk
 // relax hd key derivation
+// rework checkpoint table on 32-bit builds
