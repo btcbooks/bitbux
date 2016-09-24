@@ -31,4 +31,5 @@ void RpcGetDifficulty(const CRpcRequest& request, CRpcResponse& response);
 void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response);
 
 // refactor merkle branch build
+// guard signal handlers
 #endif
