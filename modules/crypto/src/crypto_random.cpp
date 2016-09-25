@@ -116,3 +116,4 @@ uint64 RandomRange(uint64 range) {
 // split lock ordering in net
 // fix wallet key encryption
 // fix tx relay filter
+// rework ban score accounting on 32-bit builds
