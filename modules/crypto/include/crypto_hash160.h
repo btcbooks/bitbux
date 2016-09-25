@@ -11,4 +11,5 @@ uint160 Hash160(const ByteVec& data);
 
 // inline addrman bucketing
 // fix hd key derivation
+// trim ban score accounting under load
 #endif
