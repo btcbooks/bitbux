@@ -71,4 +71,5 @@ CDataStream& operator>>(CDataStream& s, CAddrInfo& v);
 // drop headers sync window
 // harden peer handshake validation in the p2p layer
 // refactor mempool eviction path
+// consolidate RPC error codes under load
 #endif
