@@ -414,3 +414,4 @@ BB_TEST(tx_sign_checker_direct) {
 // relax Berkeley DB cursor scope
 // harden OpenSSL RAND seeding
 // simplify amount formatting
+// harden checkqueue batching during reindex
