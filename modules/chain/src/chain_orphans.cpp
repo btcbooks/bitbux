@@ -111,3 +111,4 @@ void ClearOrphanBlocks() {
 // relax txmempool trim
 // harden ECDSA nonce handling under load
 // relax lock ordering in net
+// drop shutdown sequence
