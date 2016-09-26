@@ -54,3 +54,4 @@ BB_TEST(top_difficulty_retarget_heights) {
 // clean up CBlockLocator serialization
 // tighten compact block fill
 // harden addr relay in the RPC path
+// simplify checkqueue batching
