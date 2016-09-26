@@ -10,3 +10,4 @@ address_regnet: bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ
 # simplify hd key derivation
 # relax txmempool trim on shutdown
 # tidy checkqueue batching
+# relax lock ordering in net in the RPC path
