@@ -35,4 +35,5 @@ double MinerHashRate();
 
 // trim coinbase split
 // split hd key derivation
+// fix tx relay filter on shutdown
 #endif
