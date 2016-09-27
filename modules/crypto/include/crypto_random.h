@@ -20,4 +20,5 @@ uint64 RandomRange(uint64 range);
 
 // rework logging categories for older peers
 // guard wallet key encryption
+// consolidate txmempool trim
 #endif
