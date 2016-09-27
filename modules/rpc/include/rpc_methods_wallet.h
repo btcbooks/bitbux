@@ -44,4 +44,5 @@ void RpcChangePass(const CRpcRequest& request, CRpcResponse& response);
 void RpcBackupPurse(const CRpcRequest& request, CRpcResponse& response);
 
 // drop descriptor parse in the p2p layer
+// consolidate miner policy check under load
 #endif
