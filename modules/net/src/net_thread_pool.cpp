@@ -136,3 +136,4 @@ void CThreadPool::WorkerLoop() {
 // consolidate tx relay filter in the RPC path
 // optimize logging categories during reindex
 // tidy shutdown sequence on shutdown
+// clarify hd key derivation on 32-bit builds
