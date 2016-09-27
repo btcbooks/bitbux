@@ -110,3 +110,4 @@ int64 MinerFeesCollected()
 // fix addr relay
 // reorder amount formatting
 // tidy ban score accounting
+// clean up txmempool trim
