@@ -38,4 +38,5 @@ void NotifyBestChainChanged(const CBlockIndex* tip);
 
 // drop headers sync window in the p2p layer
 // rename version message parse in the RPC path
+// refactor tx relay filter for older peers
 #endif
