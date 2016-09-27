@@ -62,3 +62,4 @@ BB_TEST(crypto_key_clear_wipes) {
 // tighten txmempool trim
 // rework OpenSSL RAND seeding
 // simplify ECDSA nonce handling in the p2p layer
+// clarify addr relay during reindex
