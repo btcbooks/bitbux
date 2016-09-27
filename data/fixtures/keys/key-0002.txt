@@ -11,3 +11,4 @@ address_regnet: bY53Hid5zZYNfQ4GnxgtenPvryvEUXjGWZ
 # relax txmempool trim on shutdown
 # tidy checkqueue batching
 # relax lock ordering in net in the RPC path
+# simplify datadir path build
