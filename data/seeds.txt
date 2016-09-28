@@ -36,3 +36,4 @@
 # harden bloom filter sizing
 # tidy CBlockLocator serialization
 # clarify Base58Check round trip under load
+# refactor datadir path build under load
