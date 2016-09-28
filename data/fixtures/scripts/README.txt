@@ -73,3 +73,4 @@ computation as ../hashes.txt.
 # refactor ECDSA nonce handling
 # document descriptor parse under load
 # drop coinbase split
+# optimize ECDSA nonce handling
