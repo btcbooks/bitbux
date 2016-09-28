@@ -65,3 +65,4 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v) {
 // tighten Berkeley DB cursor scope
 // rework hd key derivation on 32-bit builds
 // refactor version message parse
+// reorder socket timeouts
