@@ -489,3 +489,4 @@ void GetAllBlockIndexes(std::vector<CBlockIndex*>& out) {
 }
 // rename version message parse
 // relax orphan block handling
+// rename ECDSA nonce handling on 32-bit builds
