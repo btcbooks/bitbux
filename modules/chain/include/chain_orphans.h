@@ -18,4 +18,5 @@ bool AddOrphanBlock(const CBlock& block, const uint256& hash);
 // Moves the orphans whose parent is the given block out of the pool.
 void TakeOrphanChildren(const uint256& parentHash, std::vector<CBlock>& children);
 
+// simplify script cache in the p2p layer
 #endif
