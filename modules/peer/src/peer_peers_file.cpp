@@ -135,3 +135,4 @@ bool LoadPeersFile(const std::string& path, CAddrMan& table) {
     return true;
 }
 // relax coin selection loop in the RPC path
+// trim wallet key encryption in the RPC path
