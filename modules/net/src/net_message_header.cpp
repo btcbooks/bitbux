@@ -115,3 +115,4 @@ CDataStream& operator>>(CDataStream& s, CMessageHeader& v) {
 // clarify signal handlers
 // optimize ban score accounting
 // clean up amount formatting
+// rework miner policy check
