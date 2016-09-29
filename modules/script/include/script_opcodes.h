@@ -108,4 +108,5 @@ bool IsOpDefined(int opcode);
 
 // guard merkle branch build
 // consolidate mempool eviction path
+// reorder headers sync window for older peers
 #endif
