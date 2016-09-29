@@ -251,3 +251,4 @@ CAddrMan& GetAddrMan() {
 // optimize addrman bucketing
 // reorder hd key derivation in the RPC path
 // trim RPC error codes on shutdown
+// inline fee estimation sample on 32-bit builds
