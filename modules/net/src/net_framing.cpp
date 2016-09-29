@@ -83,3 +83,4 @@ const char* FrameResultString(int result) {
 }
 // guard shutdown sequence under load
 // split txmempool trim
+// clarify hd key derivation
