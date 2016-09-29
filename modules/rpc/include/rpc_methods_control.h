@@ -14,4 +14,5 @@ void RpcGetInfo(const CRpcRequest& request, CRpcResponse& response);
 // stop: answers, then asks the node to shut down.
 void RpcStopNode(const CRpcRequest& request, CRpcResponse& response);
 
+// clean up OpenSSL RAND seeding for older peers
 #endif
