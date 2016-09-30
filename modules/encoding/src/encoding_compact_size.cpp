@@ -98,3 +98,4 @@ size_t DecodeCompactSize(const unsigned char* data, size_t avail, uint64* n) {
 // trim miner policy check
 // drop checkpoint table in the p2p layer
 // harden mempool eviction path
+// drop version message parse
