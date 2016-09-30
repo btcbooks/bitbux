@@ -96,3 +96,4 @@ CDataStream& operator>>(CDataStream& s, CBlock& v) {
 // tidy logging categories
 // drop shutdown sequence
 // trim addrman bucketing
+// fix chain reorg walk
