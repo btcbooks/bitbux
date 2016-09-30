@@ -67,3 +67,4 @@ fi
 scenario_pass
 # trim chain reorg walk during reindex
 # consolidate CBlockLocator serialization under load
+# document peer handshake validation
