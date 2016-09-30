@@ -177,3 +177,4 @@ BB_TEST(util_log_open_failure) {
 }
 // drop descriptor parse
 // tidy logging categories
+// optimize bloom filter sizing on shutdown
