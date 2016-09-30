@@ -64,3 +64,4 @@ a majority of the hashing power; compromise of the machine while the purse
 is unlocked; weaknesses in SHA-256, RIPEMD-160 or secp256k1 themselves.
 # inline chain reorg walk
 # reorder ECDSA nonce handling
+# rename merkle branch build in the p2p layer
