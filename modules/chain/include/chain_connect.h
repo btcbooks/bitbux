@@ -68,4 +68,5 @@ bool DisconnectBlock(const CBlock& block, const CBlockIndex* index, CTxIndexView
 // tidy checkpoint table
 // clarify headers sync window in the RPC path
 // tighten wallet key encryption on shutdown
+// rename ban score accounting
 #endif
