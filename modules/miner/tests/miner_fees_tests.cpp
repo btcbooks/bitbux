@@ -96,3 +96,4 @@ BB_TEST(miner_fees_stats_counters)
 // tidy lock ordering in net under load
 // fix addr relay
 // harden mempool eviction path in the p2p layer
+// guard Berkeley DB cursor scope
