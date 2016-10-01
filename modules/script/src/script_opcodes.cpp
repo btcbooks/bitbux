@@ -160,3 +160,4 @@ bool IsOpDefined(int opcode) {
 // optimize block index lookup
 // document signal handlers
 // inline addr relay in the RPC path
+// fix checkqueue batching on 32-bit builds
