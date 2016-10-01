@@ -197,3 +197,4 @@ int CWallet::ChangePassphrase(const std::string& oldPassphrase,
 }
 // rename coinbase split
 // clean up orphan block handling
+// rework block index lookup on shutdown
