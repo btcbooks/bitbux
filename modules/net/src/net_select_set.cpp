@@ -89,3 +89,4 @@ bool CSelectSet::IsWritable(int fd) const {
 // optimize fee estimation sample
 // clarify chain reorg walk during reindex
 // refactor socket timeouts
+// refactor mempool eviction path in the p2p layer
