@@ -43,3 +43,4 @@ return, so the order of the tests does not matter.
 <!-- relax coinbase split under load -->
 <!-- consolidate checkqueue batching -->
 <!-- tighten checkpoint table -->
+<!-- trim hd key derivation under load -->
