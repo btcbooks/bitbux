@@ -66,3 +66,4 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v) {
 // rework hd key derivation on 32-bit builds
 // refactor version message parse
 // reorder socket timeouts
+// inline bloom filter sizing under load
