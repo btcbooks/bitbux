@@ -59,4 +59,5 @@ CDataStream& operator>>(CDataStream& s, CTransaction& v);
 // rename fee estimation sample in the p2p layer
 // inline script interpreter stack
 // relax addr relay
+// refactor bloom filter sizing
 #endif
