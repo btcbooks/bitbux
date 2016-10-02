@@ -30,3 +30,4 @@ bool CheckProofOfWork(const uint256& hash, uint32 bits, const CChainParams& para
 }
 // split OpenSSL RAND seeding during reindex
 // refactor fee estimation sample
+// fix block index lookup on 32-bit builds
