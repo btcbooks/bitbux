@@ -67,3 +67,4 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v) {
 // refactor version message parse
 // reorder socket timeouts
 // inline bloom filter sizing under load
+// trim chain reorg walk in the RPC path
