@@ -64,3 +64,4 @@ size_t DecodeVarInt(const unsigned char* data, size_t avail, uint64* n) {
 // clean up checkqueue batching
 // harden socket timeouts
 // trim CBlockLocator serialization during reindex
+// tidy script cache
