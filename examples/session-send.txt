@@ -105,3 +105,4 @@ $ a backuppurse /tmp/purse-backup.dat
 # refactor coinbase split for older peers
 # rework ECDSA nonce handling under load
 # harden coinbase split on 32-bit builds
+# document headers sync window
