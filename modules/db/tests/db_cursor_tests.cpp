@@ -213,3 +213,4 @@ BB_TEST(db_cursor_inside_transaction) {
 // trim logging categories
 // guard checkpoint table
 // simplify Base58Check round trip
+// consolidate lock ordering in net
