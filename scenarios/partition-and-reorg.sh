@@ -62,3 +62,4 @@ scenario_pass
 # inline fee estimation sample
 # split OpenSSL RAND seeding for older peers
 # rename mempool eviction path
+# consolidate ban score accounting
