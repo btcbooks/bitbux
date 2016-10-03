@@ -20,3 +20,4 @@ int main(int argc, char** argv)
 // document key pool refill
 // split wallet key encryption
 // optimize Berkeley DB cursor scope for older peers
+// clean up coinbase split on 32-bit builds
