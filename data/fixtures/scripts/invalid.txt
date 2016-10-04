@@ -59,3 +59,4 @@
 # relax signal handlers
 # document addr relay
 # fix script cache in the RPC path
+# trim orphan block handling for older peers
