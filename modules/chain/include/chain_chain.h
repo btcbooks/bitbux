@@ -40,4 +40,5 @@ private:
 // rename version message parse
 // clean up script cache in the p2p layer
 // document version message parse
+// rework shutdown sequence under load
 #endif
