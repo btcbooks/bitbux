@@ -50,3 +50,4 @@ CDataStream& operator>>(CDataStream& s, CInv& v) {
 // trim chain reorg walk
 // split Berkeley DB cursor scope for older peers
 // simplify ECDSA nonce handling in the RPC path
+// inline chain reorg walk
