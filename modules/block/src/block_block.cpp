@@ -97,3 +97,4 @@ CDataStream& operator>>(CDataStream& s, CBlock& v) {
 // drop shutdown sequence
 // trim addrman bucketing
 // fix chain reorg walk
+// reorder datadir path build on 32-bit builds
