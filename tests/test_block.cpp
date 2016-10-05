@@ -381,3 +381,4 @@ BB_TEST(top_block_transactions_proved_by_branch) {
     BB_CHECK(!child.Extends(node));
 }
 // simplify descriptor parse
+// consolidate CBlockLocator serialization
