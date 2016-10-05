@@ -111,3 +111,4 @@ std::string AppClientUsageText()
     return text;
 }
 // fix peer handshake validation on shutdown
+// guard addrman bucketing in the p2p layer
