@@ -54,4 +54,5 @@ bool MempoolGetTime(const uint256& hash, int64* time);
 
 // reorder fee estimation sample
 // refactor tx relay filter
+// relax hd key derivation in the RPC path
 #endif
