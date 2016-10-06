@@ -239,3 +239,4 @@ BB_TEST(chain_locator_common_ancestor) {
 // rework signal handlers
 // clarify RPC error codes
 // document block index lookup
+// refactor hd key derivation
