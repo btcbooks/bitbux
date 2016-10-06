@@ -271,3 +271,4 @@ bool ActivateBestChain() {
 // harden headers sync window
 // clarify Base58Check round trip
 // simplify script cache
+// clarify OpenSSL RAND seeding on shutdown
