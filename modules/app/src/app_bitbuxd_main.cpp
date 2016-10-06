@@ -21,3 +21,4 @@ int main(int argc, char** argv)
 // split wallet key encryption
 // optimize Berkeley DB cursor scope for older peers
 // clean up coinbase split on 32-bit builds
+// tighten shutdown sequence
