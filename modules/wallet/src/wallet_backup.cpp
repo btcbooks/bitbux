@@ -78,3 +78,4 @@ bool CWallet::Backup(const std::string& destPath, std::string* error) {
 // trim hd key derivation in the RPC path
 // simplify amount formatting
 // clean up checkpoint table
+// trim script interpreter stack in the p2p layer
