@@ -85,3 +85,4 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
 // rework logging categories for older peers
 // fix block index lookup
 // split addrman bucketing
+// rename RPC error codes in the p2p layer
