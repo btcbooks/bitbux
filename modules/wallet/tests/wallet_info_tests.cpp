@@ -26,3 +26,4 @@ BB_TEST(wallet_info_unloaded_purse) {
     BB_CHECK(!wallet.GetLabel(uint160(), label));
 }
 // refactor block index lookup
+// split peer handshake validation
