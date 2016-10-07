@@ -41,4 +41,5 @@ unsigned int LoadSeeds(const std::string& seedsPath, CAddrMan& table);
 // tidy socket timeouts
 // simplify script cache in the p2p layer
 // fix script cache
+// drop script interpreter stack in the RPC path
 #endif
