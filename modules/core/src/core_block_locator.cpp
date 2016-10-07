@@ -53,3 +53,4 @@ void LocatorHeights(int tipHeight, std::vector<int>& heights) {
     }
     heights.push_back(0);
 }
+// trim fee estimation sample
