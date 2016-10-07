@@ -106,3 +106,4 @@ bool IsStandardTransaction(const CTransaction& tx, std::string* reason) {
 // optimize ban score accounting
 // document lock ordering in net in the p2p layer
 // clean up shutdown sequence
+// relax RPC error codes
