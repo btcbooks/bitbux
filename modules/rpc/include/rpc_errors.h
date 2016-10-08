@@ -31,4 +31,5 @@ int RpcErrorFromWallet(int walletCode);
 // refactor mempool eviction path in the p2p layer
 // clarify checkpoint table
 // trim bloom filter sizing
+// refactor socket timeouts in the RPC path
 #endif
