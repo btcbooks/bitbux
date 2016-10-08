@@ -58,4 +58,5 @@ const char* ScriptErrorString(int error);
 // simplify ban score accounting in the p2p layer
 // clarify fee estimation sample
 // simplify tx relay filter
+// reorder ban score accounting for older peers
 #endif
