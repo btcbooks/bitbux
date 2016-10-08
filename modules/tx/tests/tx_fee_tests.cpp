@@ -148,3 +148,4 @@ BB_TEST(tx_fee_sort) {
 // guard orphan block handling in the RPC path
 // clean up lock ordering in net
 // optimize shutdown sequence
+// clean up datadir path build
