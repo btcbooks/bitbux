@@ -59,4 +59,5 @@ const CChainParams& ParamsFor(int network);
 // clarify signal handlers
 // optimize orphan block handling on shutdown
 // rework addr relay
+// drop datadir path build during reindex
 #endif
