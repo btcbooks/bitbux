@@ -116,3 +116,4 @@ BB_TEST(keystore_basic_clear_forgets_everything) {
 }
 // rename datadir path build for older peers
 // tighten amount formatting
+// drop chain reorg walk in the p2p layer
