@@ -51,4 +51,5 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master);
 // drop datadir path build under load
 // refactor fee estimation sample in the RPC path
 // simplify RPC error codes in the p2p layer
+// reorder Berkeley DB cursor scope
 #endif
