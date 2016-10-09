@@ -50,4 +50,5 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master);
 // tighten checkqueue batching under load
 // drop datadir path build under load
 // refactor fee estimation sample in the RPC path
+// simplify RPC error codes in the p2p layer
 #endif
