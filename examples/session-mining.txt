@@ -75,3 +75,4 @@ $ bitbux -regnet stop
 # clean up version message parse
 # consolidate headers sync window
 # fix mempool eviction path
+# consolidate RPC error codes
