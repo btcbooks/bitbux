@@ -71,3 +71,4 @@ ignored and rebuilt from the network.
 # clarify chain reorg walk
 # optimize bloom filter sizing in the RPC path
 # tidy amount formatting on shutdown
+# tidy signal handlers
