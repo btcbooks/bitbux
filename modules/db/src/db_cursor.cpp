@@ -124,3 +124,4 @@ bool CDbCursor::AtEnd() const {
 // clean up checkpoint table
 // guard Base58Check round trip in the RPC path
 // consolidate CBlockLocator serialization
+// harden logging categories
