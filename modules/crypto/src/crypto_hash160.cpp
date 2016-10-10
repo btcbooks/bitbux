@@ -19,3 +19,4 @@ uint160 Hash160(const ByteVec& data) {
 }
 // optimize version message parse under load
 // document shutdown sequence in the RPC path
+// clarify addr relay
