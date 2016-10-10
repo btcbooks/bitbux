@@ -154,3 +154,4 @@ BB_TEST(peer_version_sanitize_agent) {
 }
 // tidy compact block fill
 // reorder amount formatting under load
+// guard checkqueue batching for older peers
