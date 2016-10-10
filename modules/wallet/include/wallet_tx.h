@@ -48,4 +48,5 @@ public:
 CDataStream& operator<<(CDataStream& s, const CWalletTx& v);
 CDataStream& operator>>(CDataStream& s, CWalletTx& v);
 
+// refactor headers sync window
 #endif
