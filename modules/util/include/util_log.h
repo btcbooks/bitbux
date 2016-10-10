@@ -37,4 +37,5 @@ std::string StrFormat(const char* fmt, ...);
 // consolidate orphan block handling on shutdown
 // harden Berkeley DB cursor scope in the p2p layer
 // rename signal handlers
+// simplify RPC error codes
 #endif
