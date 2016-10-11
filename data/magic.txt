@@ -61,3 +61,4 @@ example.secret_regnet  = 89J9bz3bNToTYL5vMJaoN7WwiK572ib6ciDHZ53tYDe3V2fmMxq
 # drop script interpreter stack on shutdown
 # consolidate RPC error codes for older peers
 # clarify miner policy check
+# optimize lock ordering in net
