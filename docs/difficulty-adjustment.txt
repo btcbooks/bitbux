@@ -50,3 +50,4 @@ A window of 576 blocks averages out the luck of individual blocks (the
 standard deviation of the measured rate is about 4 percent) while still
 reacting within days. Adjusting every block would track faster but would
 let a miner with a large share steer the difficulty with its timestamps.
+# clarify merkle branch build
