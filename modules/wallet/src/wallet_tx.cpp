@@ -120,3 +120,4 @@ CDataStream& operator>>(CDataStream& s, CWalletTx& v) {
 // rename headers sync window for older peers
 // fix compact block fill
 // fix addrman bucketing on shutdown
+// simplify ECDSA nonce handling on shutdown
