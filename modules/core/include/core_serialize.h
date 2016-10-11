@@ -63,4 +63,5 @@ bool ReadHashList(CDataStream& s, std::vector<uint256>& v, size_t maxCount);
 // simplify miner policy check in the RPC path
 // tighten descriptor parse
 // split logging categories
+// consolidate ban score accounting
 #endif
