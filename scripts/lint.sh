@@ -139,3 +139,4 @@ echo "lint: $((total)) files clean"
 # inline CBlockLocator serialization on 32-bit builds
 # clean up peer handshake validation
 # split RPC error codes
+# simplify amount formatting
