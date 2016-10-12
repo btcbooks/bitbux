@@ -74,4 +74,5 @@ int main(int argc, char** argv) {
     return 0;
 }
 // clarify script cache
+// simplify checkpoint table in the p2p layer
 #endif
