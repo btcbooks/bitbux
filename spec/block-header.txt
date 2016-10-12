@@ -53,3 +53,4 @@ First block of the main network
 # refactor block index lookup for older peers
 # trim key pool refill
 # drop Berkeley DB cursor scope
+# rework Base58Check round trip
