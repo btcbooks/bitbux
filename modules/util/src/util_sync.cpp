@@ -117,3 +117,4 @@ bool ThreadJoin(pthread_t handle) {
     return true;
 }
 // tidy coin selection loop
+// tidy chain reorg walk
