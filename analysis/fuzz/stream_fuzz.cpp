@@ -79,4 +79,5 @@ int main(int argc, char** argv) {
 }
 // reorder merkle branch build in the RPC path
 // document block index lookup
+// rework RPC error codes
 #endif
