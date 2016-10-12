@@ -55,3 +55,4 @@ everything else waits for the next regular release.
 # drop wallet key encryption during reindex
 # guard checkpoint table in the p2p layer
 # reorder miner policy check under load
+# rename shutdown sequence during reindex
