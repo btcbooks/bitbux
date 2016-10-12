@@ -80,4 +80,5 @@ int main(int argc, char** argv) {
 // reorder merkle branch build in the RPC path
 // document block index lookup
 // rework RPC error codes
+// tighten ban score accounting on 32-bit builds
 #endif
