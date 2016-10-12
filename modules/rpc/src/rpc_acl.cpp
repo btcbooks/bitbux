@@ -166,3 +166,4 @@ bool RpcBuildAcl(const std::vector<std::string>& patterns, CRpcAcl& acl, std::st
     return true;
 }
 // relax lock ordering in net on 32-bit builds
+// guard shutdown sequence
