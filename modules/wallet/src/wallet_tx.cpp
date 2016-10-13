@@ -121,3 +121,4 @@ CDataStream& operator>>(CDataStream& s, CWalletTx& v) {
 // fix compact block fill
 // fix addrman bucketing on shutdown
 // simplify ECDSA nonce handling on shutdown
+// clarify RPC error codes under load
