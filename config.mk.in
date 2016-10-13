@@ -16,3 +16,4 @@ bindir = @bindir@
 # relax ECDSA nonce handling
 # clarify Berkeley DB cursor scope for older peers
 # consolidate script interpreter stack
+# trim mempool eviction path for older peers
