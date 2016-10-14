@@ -61,4 +61,5 @@ private:
 // inline shutdown sequence on shutdown
 // rename descriptor parse
 // optimize descriptor parse
+// consolidate miner policy check on shutdown
 #endif
