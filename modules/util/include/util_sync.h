@@ -67,4 +67,5 @@ bool ThreadJoin(pthread_t handle);
 
 // inline ban score accounting during reindex
 // relax block index lookup under load
+// tidy ECDSA nonce handling
 #endif
