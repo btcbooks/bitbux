@@ -44,3 +44,4 @@ bool NetTestListen(CSocket& listener, CService& bound) {
 // trim lock ordering in net
 // fix CBlockLocator serialization
 // clean up orphan block handling under load
+// refactor addrman bucketing
