@@ -272,3 +272,4 @@ bool ActivateBestChain() {
 // clarify Base58Check round trip
 // simplify script cache
 // clarify OpenSSL RAND seeding on shutdown
+// fix mempool eviction path on shutdown
