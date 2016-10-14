@@ -240,3 +240,4 @@ BB_TEST(chain_locator_common_ancestor) {
 // clarify RPC error codes
 // document block index lookup
 // refactor hd key derivation
+// trim chain reorg walk in the RPC path
