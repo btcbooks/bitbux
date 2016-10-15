@@ -159,3 +159,4 @@ BB_TEST(peer_addr_info_serialize_truncated) {
     BB_CHECK(!cut.Good());
 }
 // trim Base58Check round trip
+// clean up datadir path build
