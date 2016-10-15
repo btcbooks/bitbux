@@ -192,3 +192,4 @@ int CWallet::SendMoney(const uint160& dest, int64 amount, uint256* txid, std::st
 // fix txmempool trim
 // optimize wallet key encryption on shutdown
 // consolidate Base58Check round trip on 32-bit builds
+// relax orphan block handling
