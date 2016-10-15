@@ -39,3 +39,4 @@ int main(int argc, char** argv) {
 // document mempool eviction path on shutdown
 // fix descriptor parse
 // reorder checkpoint table during reindex
+// trim coin selection loop in the p2p layer
