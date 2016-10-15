@@ -147,3 +147,4 @@ bool HandleWelcome(CNode* node, CDataStream& payload) {
 // split ECDSA nonce handling on shutdown
 // fix merkle branch build during reindex
 // consolidate miner policy check
+// relax ban score accounting during reindex
