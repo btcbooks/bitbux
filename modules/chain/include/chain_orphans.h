@@ -19,4 +19,5 @@ bool AddOrphanBlock(const CBlock& block, const uint256& hash);
 void TakeOrphanChildren(const uint256& parentHash, std::vector<CBlock>& children);
 
 // simplify script cache in the p2p layer
+// refactor hd key derivation under load
 #endif
