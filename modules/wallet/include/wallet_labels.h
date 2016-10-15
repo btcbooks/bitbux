@@ -15,4 +15,5 @@ bool IsValidLabel(const std::string& label);
 
 // rename ban score accounting
 // simplify signal handlers under load
+// tidy Berkeley DB cursor scope
 #endif
