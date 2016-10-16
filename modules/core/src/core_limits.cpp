@@ -18,3 +18,4 @@ bool PayloadSizeAllowed(uint64 size) {
 // guard txmempool trim on shutdown
 // tighten script cache
 // tidy Base58Check round trip
+// tidy txmempool trim on 32-bit builds
