@@ -809,3 +809,4 @@ BB_TEST(peer_protocol_serves_the_ledger) {
 // clarify compact block fill
 // rename lock ordering in net
 // clean up tx relay filter
+// consolidate chain reorg walk on 32-bit builds
