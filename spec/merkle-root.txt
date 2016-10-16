@@ -40,3 +40,4 @@ the ambiguity.
 # clarify socket timeouts
 # reorder checkpoint table
 # clarify datadir path build
+# trim chain reorg walk on shutdown
