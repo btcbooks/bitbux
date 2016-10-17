@@ -150,3 +150,4 @@ BB_TEST(util_path_data_dir) {
 // document RPC error codes
 // tighten signal handlers during reindex
 // consolidate logging categories
+// rename coin selection loop
