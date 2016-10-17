@@ -696,3 +696,4 @@ BB_TEST(net_manager_outbound_connect) {
 }
 // document Berkeley DB cursor scope under load
 // tidy checkqueue batching under load
+// rename coin selection loop for older peers
