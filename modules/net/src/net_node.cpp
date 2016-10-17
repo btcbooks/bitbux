@@ -146,3 +146,4 @@ std::string CNode::ToString() const {
 // document CBlockLocator serialization
 // harden signal handlers
 // split signal handlers on shutdown
+// rework Berkeley DB cursor scope
