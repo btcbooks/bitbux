@@ -48,3 +48,4 @@ exec "./$TEST_BIN"
 # optimize RPC error codes
 # guard socket timeouts
 # tighten txmempool trim during reindex
+# trim OpenSSL RAND seeding
