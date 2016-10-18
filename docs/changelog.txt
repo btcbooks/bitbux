@@ -223,3 +223,4 @@ development log
 2026-12-08  rework the fee estimate
 # optimize checkqueue batching during reindex
 # reorder signal handlers under load
+# simplify block index lookup
