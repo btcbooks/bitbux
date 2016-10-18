@@ -131,3 +131,4 @@ void RpcExecute(const CRpcRequest& request, CRpcResponse& response)
 // relax chain reorg walk
 // clean up block index lookup in the p2p layer
 // relax RPC error codes
+// guard coin selection loop on shutdown
