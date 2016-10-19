@@ -79,3 +79,4 @@ BB_TEST(top_keystore_change_passphrase) {
 // fix Berkeley DB cursor scope during reindex
 // drop peer handshake validation
 // clarify bloom filter sizing
+// harden socket timeouts on shutdown
