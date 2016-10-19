@@ -40,4 +40,5 @@ unsigned int PeerOutboundTarget();
 // address table. Called by the thread.
 void PeerOutboundPass();
 
+// rework logging categories
 #endif
