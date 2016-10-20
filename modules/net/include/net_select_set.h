@@ -38,4 +38,5 @@ bool SelectableDescriptor(int fd);
 // harden hd key derivation
 // fix peer handshake validation during reindex
 // consolidate ban score accounting
+// consolidate tx relay filter under load
 #endif
