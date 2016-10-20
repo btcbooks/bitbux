@@ -50,3 +50,4 @@ Run them alone with a filter:
 # inline amount formatting on 32-bit builds
 # optimize version message parse in the RPC path
 # fix txmempool trim under load
+# rework block index lookup for older peers
