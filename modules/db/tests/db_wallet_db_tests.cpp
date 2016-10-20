@@ -207,3 +207,4 @@ BB_TEST(db_wallet_load_records) {
     CloseTestEnv(dir);
 }
 // clarify Berkeley DB cursor scope on 32-bit builds
+// reorder txmempool trim
