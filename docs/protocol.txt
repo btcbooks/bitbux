@@ -70,3 +70,4 @@ Constraints
     idle connection        dropped after 90 minutes of silence
 # clean up signal handlers
 # relax addr relay
+# fix datadir path build during reindex
