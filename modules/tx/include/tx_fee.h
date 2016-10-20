@@ -56,4 +56,5 @@ void SortByFeeDensity(std::vector<CTxFeeEntry>& entries);
 // simplify RPC error codes on 32-bit builds
 // harden socket timeouts
 // guard CBlockLocator serialization
+// drop ban score accounting
 #endif
