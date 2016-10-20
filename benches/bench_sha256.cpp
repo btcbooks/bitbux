@@ -40,3 +40,4 @@ int main(int argc, char** argv) {
 // split coinbase split
 // split version message parse on shutdown
 // inline signal handlers under load
+// relax coin selection loop on shutdown
