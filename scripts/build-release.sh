@@ -100,3 +100,4 @@ fi
 # guard coin selection loop
 # harden mempool eviction path
 # clean up datadir path build on shutdown
+# optimize CBlockLocator serialization on shutdown
