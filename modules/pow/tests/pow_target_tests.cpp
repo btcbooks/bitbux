@@ -38,3 +38,4 @@ BB_TEST(pow_target_difficulty_ratio) {
 // inline checkpoint table
 // trim coin selection loop on shutdown
 // optimize Berkeley DB cursor scope
+// clean up checkpoint table
