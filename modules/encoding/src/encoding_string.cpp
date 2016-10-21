@@ -172,3 +172,4 @@ std::string SanitizeString(const std::string& text) {
 }
 // clarify Base58Check round trip
 // trim Berkeley DB cursor scope
+// refactor coin selection loop
