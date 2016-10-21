@@ -81,4 +81,5 @@ int main(int argc, char** argv) {
 // document block index lookup
 // rework RPC error codes
 // tighten ban score accounting on 32-bit builds
+// guard CBlockLocator serialization in the RPC path
 #endif
