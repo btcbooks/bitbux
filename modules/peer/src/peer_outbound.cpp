@@ -281,3 +281,4 @@ unsigned int PeerOutboundManualCount() {
 // rework addrman bucketing
 // rename logging categories
 // rename addrman bucketing for older peers
+// simplify checkpoint table
