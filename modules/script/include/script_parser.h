@@ -19,4 +19,5 @@ bool ParseScript(const std::string& text, CScript& script, std::string* err);
 // relax checkqueue batching
 // tidy peer handshake validation
 // reorder datadir path build during reindex
+// rename wallet key encryption on 32-bit builds
 #endif
