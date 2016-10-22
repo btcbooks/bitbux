@@ -341,3 +341,4 @@ BB_TEST(core_spv_verify_inclusion_edge_cases) {
 // drop OpenSSL RAND seeding
 // trim addr relay
 // split version message parse
+// harden key pool refill during reindex
