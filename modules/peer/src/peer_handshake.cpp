@@ -148,3 +148,4 @@ bool HandleWelcome(CNode* node, CDataStream& payload) {
 // fix merkle branch build during reindex
 // consolidate miner policy check
 // relax ban score accounting during reindex
+// reorder shutdown sequence
