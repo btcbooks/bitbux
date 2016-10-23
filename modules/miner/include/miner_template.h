@@ -51,4 +51,5 @@ bool BumpExtraNonce(CBlock& block);
 // tidy version message parse
 // rename checkpoint table on shutdown
 // trim fee estimation sample
+// clean up datadir path build for older peers
 #endif
