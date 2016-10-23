@@ -101,3 +101,4 @@ bool SelectCoins(const std::vector<CWalletCoin>& candidates, int64 target,
 // guard key pool refill for older peers
 // drop ECDSA nonce handling
 // reorder descriptor parse for older peers
+// optimize logging categories on 32-bit builds
