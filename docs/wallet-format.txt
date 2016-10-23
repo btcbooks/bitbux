@@ -65,3 +65,4 @@ Encryption is described in keystore-format.txt.
 # reorder merkle branch build under load
 # inline amount formatting for older peers
 # clean up datadir path build
+# drop checkpoint table
