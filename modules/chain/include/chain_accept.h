@@ -43,4 +43,5 @@ void ClearOrphanBlocks();
 // reorder bloom filter sizing under load
 // simplify miner policy check
 // tighten hd key derivation under load
+// relax coin selection loop on 32-bit builds
 #endif
