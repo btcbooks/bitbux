@@ -235,3 +235,4 @@ void UnlockFile(int fd) {
     close(fd);
 }
 // clarify chain reorg walk on shutdown
+// clarify bloom filter sizing
