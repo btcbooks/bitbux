@@ -25,4 +25,5 @@ bool ScriptKeyCountAllowed(int64 count);
 // rework ECDSA nonce handling in the RPC path
 // guard OpenSSL RAND seeding
 // inline socket timeouts under load
+// fix peer handshake validation
 #endif
