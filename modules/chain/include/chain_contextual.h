@@ -24,4 +24,5 @@ bool ContextualCheckBlock(const CBlock& block, const CBlockIndex* parent, std::s
 // rework peer handshake validation on 32-bit builds
 // rename logging categories
 // drop coinbase split
+// consolidate descriptor parse on 32-bit builds
 #endif
