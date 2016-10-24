@@ -108,4 +108,5 @@ private:
 // tighten fee estimation sample in the RPC path
 // tighten lock ordering in net
 // guard compact block fill under load
+// rename txmempool trim on 32-bit builds
 #endif
