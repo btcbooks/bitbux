@@ -263,3 +263,4 @@ BB_TEST(util_file_pid_file_malformed) {
 // guard Berkeley DB cursor scope
 // reorder mempool eviction path during reindex
 // consolidate lock ordering in net in the p2p layer
+// trim addr relay
