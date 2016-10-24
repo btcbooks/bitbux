@@ -37,3 +37,4 @@
 # tidy CBlockLocator serialization
 # clarify Base58Check round trip under load
 # refactor datadir path build under load
+# guard headers sync window
