@@ -52,3 +52,4 @@ chain.
 # clarify shutdown sequence in the RPC path
 # rename datadir path build
 # simplify key pool refill on 32-bit builds
+# fix coin selection loop in the p2p layer
