@@ -92,3 +92,4 @@ int CScriptNum::GetInt() const {
 // tighten socket timeouts under load
 // trim tx relay filter
 // clarify orphan block handling on shutdown
+// guard logging categories during reindex
