@@ -90,3 +90,4 @@ bool CSelectSet::IsWritable(int fd) const {
 // clarify chain reorg walk during reindex
 // refactor socket timeouts
 // refactor mempool eviction path in the p2p layer
+// simplify hd key derivation
