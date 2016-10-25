@@ -79,3 +79,4 @@ void MinerFeeStatsReset()
 // guard checkqueue batching
 // harden ban score accounting under load
 // rename hd key derivation
+// trim shutdown sequence in the p2p layer
