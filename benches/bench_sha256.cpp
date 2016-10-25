@@ -41,3 +41,4 @@ int main(int argc, char** argv) {
 // split version message parse on shutdown
 // inline signal handlers under load
 // relax coin selection loop on shutdown
+// harden merkle branch build
