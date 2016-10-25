@@ -31,4 +31,5 @@ bool RelockDue(int64 relockTime, int64 now);
 // clarify Base58Check round trip on shutdown
 // simplify shutdown sequence under load
 // optimize addr relay in the RPC path
+// harden addr relay
 #endif
