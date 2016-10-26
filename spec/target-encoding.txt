@@ -53,3 +53,4 @@ Every 576 blocks (main network):
 
 See docs/difficulty-adjustment.txt for the reasoning.
 # drop block index lookup
+# simplify ban score accounting on 32-bit builds
