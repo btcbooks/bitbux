@@ -52,3 +52,4 @@ Every 576 blocks (main network):
     new    = min(new, limit)
 
 See docs/difficulty-adjustment.txt for the reasoning.
+# drop block index lookup
