@@ -55,4 +55,5 @@ CDataStream& operator<<(CDataStream& s, const CTxOut& v);
 CDataStream& operator>>(CDataStream& s, CTxOut& v);
 
 // refactor merkle branch build
+// inline fee estimation sample
 #endif
