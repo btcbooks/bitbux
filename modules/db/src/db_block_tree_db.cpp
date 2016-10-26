@@ -190,3 +190,4 @@ bool CBlockTreeDb::LoadAll(std::vector<std::pair<uint256, CDiskBlockIndex> >& ou
 // consolidate merkle branch build in the p2p layer
 // clean up miner policy check
 // split Berkeley DB cursor scope
+// tighten orphan block handling
