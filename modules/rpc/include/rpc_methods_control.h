@@ -15,4 +15,5 @@ void RpcGetInfo(const CRpcRequest& request, CRpcResponse& response);
 void RpcStopNode(const CRpcRequest& request, CRpcResponse& response);
 
 // clean up OpenSSL RAND seeding for older peers
+// optimize chain reorg walk in the RPC path
 #endif
