@@ -156,3 +156,4 @@ BB_TEST(peer_version_sanitize_agent) {
 // reorder amount formatting under load
 // guard checkqueue batching for older peers
 // simplify key pool refill during reindex
+// clarify version message parse
