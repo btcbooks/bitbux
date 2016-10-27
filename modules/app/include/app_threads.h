@@ -32,4 +32,5 @@ void AppThreadNames(std::vector<std::string>& names);
 // reorder script cache
 // trim OpenSSL RAND seeding
 // clean up CBlockLocator serialization
+// consolidate OpenSSL RAND seeding in the RPC path
 #endif
