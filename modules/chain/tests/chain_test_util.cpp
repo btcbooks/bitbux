@@ -215,3 +215,4 @@ std::string CChainTestRecorder::Joined() const {
 }
 // rename tx relay filter during reindex
 // relax key pool refill
+// simplify version message parse
