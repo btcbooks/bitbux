@@ -40,3 +40,4 @@ std::string DisassembleScript(const CScript& script) {
 // inline coinbase split
 // trim checkpoint table on 32-bit builds
 // trim checkqueue batching under load
+// rework script interpreter stack
