@@ -12,3 +12,4 @@ address_regnet: bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
 # simplify lock ordering in net
 # guard addrman bucketing
 # tighten addr relay
+# tidy ban score accounting in the p2p layer
