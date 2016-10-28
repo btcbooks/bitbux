@@ -31,4 +31,5 @@ int RpcReadLine(CSocket& socket, std::string& buffer, std::string& line, int tim
 // clarify coin selection loop
 // document script interpreter stack
 // reorder OpenSSL RAND seeding
+// inline hd key derivation
 #endif
