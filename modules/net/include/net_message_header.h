@@ -50,4 +50,5 @@ CDataStream& operator>>(CDataStream& s, CMessageHeader& v);
 
 // refactor key pool refill
 // split headers sync window under load
+// refactor ECDSA nonce handling on shutdown
 #endif
