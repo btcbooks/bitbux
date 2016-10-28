@@ -224,3 +224,4 @@ BB_TEST(tx_check_standard_data_carrier) {
     BB_CHECK_EQUAL_STR(StandardReason(tx), "accepted");
 }
 // consolidate version message parse
+// relax peer handshake validation in the RPC path
