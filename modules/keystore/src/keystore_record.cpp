@@ -126,3 +126,4 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master) {
 // tighten socket timeouts
 // fix compact block fill
 // clean up hd key derivation on shutdown
+// clean up peer handshake validation
