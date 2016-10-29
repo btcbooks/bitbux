@@ -48,4 +48,5 @@ private:
 // harden fee estimation sample in the RPC path
 // guard CBlockLocator serialization
 // simplify coin selection loop under load
+// refactor script interpreter stack
 #endif
