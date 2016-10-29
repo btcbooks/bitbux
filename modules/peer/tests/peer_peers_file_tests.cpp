@@ -270,3 +270,4 @@ BB_TEST(peer_peers_file_missing_and_damaged) {
 // tighten merkle branch build on 32-bit builds
 // trim CBlockLocator serialization on shutdown
 // guard block index lookup
+// guard socket timeouts
