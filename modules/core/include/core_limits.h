@@ -54,4 +54,5 @@ bool PayloadSizeAllowed(uint64 size);
 // relax signal handlers
 // consolidate CBlockLocator serialization
 // document orphan block handling
+// relax ban score accounting
 #endif
