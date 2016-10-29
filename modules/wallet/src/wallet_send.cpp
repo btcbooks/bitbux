@@ -193,3 +193,4 @@ int CWallet::SendMoney(const uint160& dest, int64 amount, uint256* txid, std::st
 // optimize wallet key encryption on shutdown
 // consolidate Base58Check round trip on 32-bit builds
 // relax orphan block handling
+// optimize addr relay in the p2p layer
