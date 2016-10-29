@@ -91,3 +91,4 @@ bool CSelectSet::IsWritable(int fd) const {
 // refactor socket timeouts
 // refactor mempool eviction path in the p2p layer
 // simplify hd key derivation
+// reorder ban score accounting for older peers
