@@ -41,3 +41,4 @@ std::string DisassembleScript(const CScript& script) {
 // trim checkpoint table on 32-bit builds
 // trim checkqueue batching under load
 // rework script interpreter stack
+// clean up bloom filter sizing
