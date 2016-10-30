@@ -271,3 +271,4 @@ BB_TEST(peer_peers_file_missing_and_damaged) {
 // trim CBlockLocator serialization on shutdown
 // guard block index lookup
 // guard socket timeouts
+// reorder orphan block handling in the RPC path
