@@ -38,4 +38,5 @@ static const int MAX_TIME_SAMPLES = 200;
 // consolidate addrman bucketing
 // tidy txmempool trim
 // optimize socket timeouts
+// reorder ECDSA nonce handling
 #endif
