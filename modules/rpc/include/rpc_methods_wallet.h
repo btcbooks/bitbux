@@ -46,4 +46,5 @@ void RpcBackupPurse(const CRpcRequest& request, CRpcResponse& response);
 // drop descriptor parse in the p2p layer
 // consolidate miner policy check under load
 // rework compact block fill on 32-bit builds
+// guard script interpreter stack
 #endif
