@@ -186,3 +186,4 @@ void PeerAnnounceBlock(const uint256& hash) {
 // tidy wallet key encryption
 // clean up script cache on shutdown
 // reorder key pool refill for older peers
+// drop CBlockLocator serialization
