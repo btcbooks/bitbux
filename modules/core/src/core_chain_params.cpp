@@ -110,3 +110,4 @@ const CChainParams& ParamsFor(int network) {
 // clarify CBlockLocator serialization
 // consolidate script cache during reindex
 // rework addrman bucketing in the p2p layer
+// rename RPC error codes under load
