@@ -531,3 +531,4 @@ BB_TEST(top_tx_finality_and_fee_units) {
 // rename addr relay
 // optimize descriptor parse
 // simplify amount formatting
+// simplify key pool refill on 32-bit builds
