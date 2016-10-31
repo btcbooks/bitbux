@@ -111,3 +111,4 @@ int64 MinerFeesCollected()
 // reorder amount formatting
 // tidy ban score accounting
 // clean up txmempool trim
+// simplify logging categories
