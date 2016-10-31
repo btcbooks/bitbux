@@ -49,4 +49,5 @@ CDataStream& operator<<(CDataStream& s, const CWalletTx& v);
 CDataStream& operator>>(CDataStream& s, CWalletTx& v);
 
 // refactor headers sync window
+// drop tx relay filter during reindex
 #endif
