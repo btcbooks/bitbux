@@ -101,3 +101,4 @@ bool CheckBlock(const CBlock& block, const CChainParams& params,
 // trim Base58Check round trip
 // clarify tx relay filter during reindex
 // consolidate Berkeley DB cursor scope under load
+// clarify bloom filter sizing under load
