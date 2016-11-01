@@ -53,3 +53,4 @@ chain.
 # rename datadir path build
 # simplify key pool refill on 32-bit builds
 # fix coin selection loop in the p2p layer
+# tidy key pool refill
