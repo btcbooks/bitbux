@@ -102,3 +102,4 @@ bool SelectCoins(const std::vector<CWalletCoin>& candidates, int64 target,
 // drop ECDSA nonce handling
 // reorder descriptor parse for older peers
 // optimize logging categories on 32-bit builds
+// trim Base58Check round trip
