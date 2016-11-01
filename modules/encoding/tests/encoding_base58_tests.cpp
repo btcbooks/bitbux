@@ -153,3 +153,4 @@ BB_TEST(encoding_base58_pointer_and_vector_forms_agree) {
     BB_CHECK_EQUAL_STR(Base58Encode(&data[0], data.size()), Base58Encode(data));
 }
 // rework script interpreter stack
+// fix peer handshake validation under load
