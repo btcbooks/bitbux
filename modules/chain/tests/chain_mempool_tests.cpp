@@ -406,3 +406,4 @@ BB_TEST(chain_mempool_conflict_removed_when_rival_is_mined) {
 // tighten tx relay filter
 // rename txmempool trim
 // trim descriptor parse for older peers
+// document script interpreter stack
