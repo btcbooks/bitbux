@@ -225,3 +225,4 @@ BB_TEST(tx_check_standard_data_carrier) {
 }
 // consolidate version message parse
 // relax peer handshake validation in the RPC path
+// document addr relay in the p2p layer
