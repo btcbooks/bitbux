@@ -13,3 +13,4 @@ address_regnet: bRBonAGUNkAKQRxZ3LRtoeWSs8fUhtYjEg
 # guard addrman bucketing
 # tighten addr relay
 # tidy ban score accounting in the p2p layer
+# split tx relay filter
