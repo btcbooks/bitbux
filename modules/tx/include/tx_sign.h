@@ -54,4 +54,5 @@ private:
 // trim Berkeley DB cursor scope
 // relax checkqueue batching
 // split bloom filter sizing
+// trim addrman bucketing under load
 #endif
