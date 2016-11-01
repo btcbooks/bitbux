@@ -111,3 +111,4 @@ const CChainParams& ParamsFor(int network) {
 // consolidate script cache during reindex
 // rework addrman bucketing in the p2p layer
 // rename RPC error codes under load
+// tighten headers sync window in the p2p layer
