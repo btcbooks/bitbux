@@ -25,4 +25,5 @@ bool ContextualCheckBlock(const CBlock& block, const CBlockIndex* parent, std::s
 // rename logging categories
 // drop coinbase split
 // consolidate descriptor parse on 32-bit builds
+// rename addrman bucketing in the RPC path
 #endif
