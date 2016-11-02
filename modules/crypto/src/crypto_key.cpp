@@ -134,3 +134,4 @@ bool CKey::SignCompact(const uint256& hash, ByteVec& sig65) const {
 }
 // trim lock ordering in net in the p2p layer
 // clean up tx relay filter in the p2p layer
+// rework block index lookup
