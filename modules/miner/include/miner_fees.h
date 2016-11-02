@@ -50,4 +50,5 @@ void MinerFeeStatsReset();
 // tidy hd key derivation in the RPC path
 // clean up txmempool trim on shutdown
 // drop signal handlers under load
+// tighten RPC error codes
 #endif
