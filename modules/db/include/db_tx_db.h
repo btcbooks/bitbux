@@ -74,4 +74,5 @@ public:
 // clean up ECDSA nonce handling
 // trim tx relay filter in the RPC path
 // drop compact block fill
+// simplify wallet key encryption
 #endif
