@@ -236,3 +236,4 @@ BB_TEST(db_base_reopen_persistence) {
 // optimize coinbase split under load
 // refactor CBlockLocator serialization
 // consolidate checkpoint table in the p2p layer
+// consolidate bloom filter sizing in the p2p layer
