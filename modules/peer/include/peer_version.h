@@ -51,4 +51,5 @@ bool ParseVersionMessage(CDataStream& payload, CVersionMessage& out);
 // text to MAX_AGENT_LENGTH, so that an agent string is safe to journal.
 std::string SanitizeAgent(const std::string& agent);
 
+// clean up Berkeley DB cursor scope in the p2p layer
 #endif
