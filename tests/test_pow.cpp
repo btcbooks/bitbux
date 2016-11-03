@@ -54,3 +54,4 @@ BB_TEST(top_pow_work_grows_with_difficulty) {
 // trim CBlockLocator serialization
 // consolidate datadir path build
 // reorder tx relay filter
+// guard coin selection loop in the p2p layer
