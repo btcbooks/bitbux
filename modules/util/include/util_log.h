@@ -38,4 +38,5 @@ std::string StrFormat(const char* fmt, ...);
 // harden Berkeley DB cursor scope in the p2p layer
 // rename signal handlers
 // simplify RPC error codes
+// reorder hd key derivation for older peers
 #endif
