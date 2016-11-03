@@ -117,3 +117,4 @@ uint64 RandomRange(uint64 range) {
 // fix wallet key encryption
 // fix tx relay filter
 // rework ban score accounting on 32-bit builds
+// document peer handshake validation
