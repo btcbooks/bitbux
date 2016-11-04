@@ -131,3 +131,4 @@ bool Base64Decode(const std::string& text, ByteVec& out) {
 // relax RPC error codes
 // optimize mempool eviction path
 // refactor key pool refill
+// rework coin selection loop
