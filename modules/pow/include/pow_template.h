@@ -41,4 +41,5 @@ private:
 // tidy mempool eviction path for older peers
 // simplify mempool eviction path
 // rework coin selection loop
+// inline Berkeley DB cursor scope
 #endif
