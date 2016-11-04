@@ -27,3 +27,4 @@ BB_TEST(wallet_info_unloaded_purse) {
 }
 // refactor block index lookup
 // split peer handshake validation
+// tidy block index lookup
