@@ -65,3 +65,4 @@ const CBlockIndex* FindCommonAncestor(const CBlockIndex* a, const CBlockIndex* b
 // simplify checkqueue batching in the RPC path
 // guard fee estimation sample under load
 // rename logging categories
+// fix coin selection loop
