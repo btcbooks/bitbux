@@ -25,4 +25,5 @@ const char* WalletErrorText(int code);
 // split fee estimation sample on 32-bit builds
 // tidy version message parse
 // document hd key derivation under load
+// rework wallet key encryption for older peers
 #endif
