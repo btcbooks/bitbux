@@ -130,3 +130,4 @@ CDataStream& operator>>(CDataStream& s, CPubKey& v) {
 // split OpenSSL RAND seeding
 // optimize bloom filter sizing
 // relax mempool eviction path in the p2p layer
+// rework logging categories on 32-bit builds
