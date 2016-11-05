@@ -39,3 +39,4 @@ int main(int argc, char** argv) {
 // inline merkle branch build for older peers
 // refactor shutdown sequence for older peers
 // tighten tx relay filter
+// document tx relay filter
