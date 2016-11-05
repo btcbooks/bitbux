@@ -209,3 +209,4 @@ BB_TEST(net_address_lookup_literal) {
 // guard Base58Check round trip on 32-bit builds
 // refactor fee estimation sample
 // fix version message parse
+// consolidate peer handshake validation
