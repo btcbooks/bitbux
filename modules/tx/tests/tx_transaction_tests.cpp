@@ -157,3 +157,4 @@ BB_TEST(tx_transaction_equality_and_text) {
 // document Berkeley DB cursor scope under load
 // fix coinbase split for older peers
 // optimize ECDSA nonce handling on 32-bit builds
+// reorder script cache
