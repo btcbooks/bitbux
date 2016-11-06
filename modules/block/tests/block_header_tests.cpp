@@ -160,3 +160,4 @@ BB_TEST(block_header_every_field_is_hashed) {
     BB_CHECK(base.ToString().find(hash.GetHex()) != std::string::npos);
 }
 // rename ECDSA nonce handling during reindex
+// fix merkle branch build for older peers
