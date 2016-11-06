@@ -87,3 +87,4 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
 // split addrman bucketing
 // rename RPC error codes in the p2p layer
 // simplify ban score accounting in the RPC path
+// tidy signal handlers
