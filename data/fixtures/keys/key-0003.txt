@@ -10,3 +10,4 @@ address_regnet: bKEzE4SGMuXvTgPvd1gg5YLN5pYhrDVi5U
 # relax txmempool trim
 # rename script cache during reindex
 # rework fee estimation sample in the p2p layer
+# tidy Berkeley DB cursor scope on 32-bit builds
