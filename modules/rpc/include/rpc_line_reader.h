@@ -32,4 +32,5 @@ int RpcReadLine(CSocket& socket, std::string& buffer, std::string& line, int tim
 // document script interpreter stack
 // reorder OpenSSL RAND seeding
 // inline hd key derivation
+// simplify block index lookup on 32-bit builds
 #endif
