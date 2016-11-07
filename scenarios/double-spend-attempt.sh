@@ -113,3 +113,4 @@ assert_eq "$(balance_grains b)" "$payment" "node b holds exactly the amount paid
 
 scenario_pass
 # clean up script interpreter stack on 32-bit builds
+# rename lock ordering in net
