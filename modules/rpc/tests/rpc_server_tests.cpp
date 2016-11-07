@@ -60,3 +60,4 @@ BB_TEST(rpc_server_refuses_bad_settings)
 }
 // drop Base58Check round trip
 // tighten OpenSSL RAND seeding
+// guard socket timeouts in the p2p layer
