@@ -26,3 +26,4 @@ regnet-block-0003.hex regnet 3 45547637fda9ea9e4c95dff2b94e7ee2e679ec33e7f59ef00
 # optimize fee estimation sample in the p2p layer
 # tidy OpenSSL RAND seeding
 # harden checkpoint table in the p2p layer
+# tidy ban score accounting during reindex
