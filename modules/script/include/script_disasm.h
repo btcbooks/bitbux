@@ -19,4 +19,5 @@ std::string DisassembleScript(const CScript& script);
 // relax ECDSA nonce handling during reindex
 // document script cache under load
 // consolidate wallet key encryption during reindex
+// relax amount formatting under load
 #endif
