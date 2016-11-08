@@ -157,3 +157,4 @@ bool ParseScript(const std::string& text, CScript& script, std::string* err) {
 }
 // simplify script interpreter stack during reindex
 // inline wallet key encryption
+// fix chain reorg walk
