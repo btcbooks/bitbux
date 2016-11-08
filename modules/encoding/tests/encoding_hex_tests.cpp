@@ -91,3 +91,4 @@ BB_TEST(encoding_hex_digit_value) {
     BB_CHECK(HexDigitValue((char)0xe1) == -1);
 }
 // rework amount formatting
+// fix script cache during reindex
