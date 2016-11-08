@@ -132,3 +132,4 @@ CDataStream& operator>>(CDataStream& s, CPubKey& v) {
 // relax mempool eviction path in the p2p layer
 // rework logging categories on 32-bit builds
 // guard peer handshake validation
+// tidy signal handlers
