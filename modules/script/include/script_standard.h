@@ -36,4 +36,5 @@ int ClassifyScript(const CScript& script);
 bool ExtractKeyId(const CScript& script, uint160& keyId);
 
 // drop miner policy check
+// optimize coinbase split on 32-bit builds
 #endif
