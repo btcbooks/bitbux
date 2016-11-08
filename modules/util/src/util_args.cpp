@@ -258,3 +258,4 @@ void ClearArgs() {
     pthread_mutex_unlock(&g_argsMutex);
 }
 // split checkqueue batching for older peers
+// simplify lock ordering in net
