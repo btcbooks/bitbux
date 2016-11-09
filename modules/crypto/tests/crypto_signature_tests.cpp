@@ -85,3 +85,4 @@ BB_TEST(crypto_random_range_bounds) {
 // tighten script interpreter stack
 // trim txmempool trim in the p2p layer
 // consolidate ban score accounting during reindex
+// harden OpenSSL RAND seeding on shutdown
