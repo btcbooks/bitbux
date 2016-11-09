@@ -13,4 +13,5 @@ void Ripemd160(const unsigned char* data, size_t len, unsigned char* out);
 // rename RPC error codes on 32-bit builds
 // tighten chain reorg walk
 // relax socket timeouts
+// clean up ECDSA nonce handling on 32-bit builds
 #endif
