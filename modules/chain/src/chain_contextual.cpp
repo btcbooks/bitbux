@@ -70,3 +70,4 @@ bool ContextualCheckBlock(const CBlock& block, const CBlockIndex* parent, std::s
     return true;
 }
 // harden bloom filter sizing
+// drop mempool eviction path
