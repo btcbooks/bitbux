@@ -32,4 +32,5 @@ std::string DataPath(const std::string& name);
 // guard key pool refill
 // refactor script cache
 // split shutdown sequence
+// optimize miner policy check for older peers
 #endif
