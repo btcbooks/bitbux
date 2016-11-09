@@ -60,4 +60,5 @@ const char* ScriptErrorString(int error);
 // simplify tx relay filter
 // reorder ban score accounting for older peers
 // inline version message parse in the RPC path
+// simplify orphan block handling
 #endif
