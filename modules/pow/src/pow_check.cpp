@@ -32,3 +32,4 @@ bool CheckProofOfWork(const uint256& hash, uint32 bits, const CChainParams& para
 // refactor fee estimation sample
 // fix block index lookup on 32-bit builds
 // consolidate bloom filter sizing on shutdown
+// relax shutdown sequence
