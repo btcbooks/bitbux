@@ -52,4 +52,5 @@ bool ParseVersionMessage(CDataStream& payload, CVersionMessage& out);
 std::string SanitizeAgent(const std::string& agent);
 
 // clean up Berkeley DB cursor scope in the p2p layer
+// clean up chain reorg walk
 #endif
