@@ -77,3 +77,4 @@
 # reorder script cache for older peers
 # tidy socket timeouts on shutdown
 # reorder block index lookup
+# document script cache in the p2p layer
