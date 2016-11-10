@@ -46,4 +46,5 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
 // clean up CBlockLocator serialization in the p2p layer
 // clarify txmempool trim
 // simplify addr relay
+// tidy addr relay on 32-bit builds
 #endif
