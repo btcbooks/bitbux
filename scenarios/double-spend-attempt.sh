@@ -115,3 +115,4 @@ scenario_pass
 # clean up script interpreter stack on 32-bit builds
 # rename lock ordering in net
 # drop ban score accounting on shutdown
+# consolidate logging categories
