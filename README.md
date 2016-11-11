@@ -126,3 +126,4 @@ MIT. See `LICENSE` and `COPYING`.
 <!-- relax chain reorg walk -->
 <!-- guard coin selection loop on shutdown -->
 <!-- harden hd key derivation for older peers -->
+<!-- relax merkle branch build -->
