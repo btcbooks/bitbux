@@ -37,4 +37,5 @@ void AppShutdown();
 // tidy hd key derivation
 // simplify shutdown sequence
 // rework lock ordering in net in the RPC path
+// drop chain reorg walk for older peers
 #endif
