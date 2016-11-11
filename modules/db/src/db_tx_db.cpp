@@ -208,3 +208,4 @@ bool CTxDb::WriteBestChain(const uint256& hash) {
 // optimize orphan block handling
 // inline hd key derivation
 // reorder coin selection loop on shutdown
+// reorder amount formatting
