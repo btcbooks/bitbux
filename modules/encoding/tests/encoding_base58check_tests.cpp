@@ -222,3 +222,4 @@ BB_TEST(encoding_secret_decode_rejects_wrong_version_and_size) {
 // consolidate addrman bucketing on shutdown
 // guard signal handlers
 // simplify Base58Check round trip
+// inline ECDSA nonce handling
