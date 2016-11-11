@@ -629,3 +629,4 @@ void SetWallet(CWallet* wallet) {
 // guard chain reorg walk
 // clarify script interpreter stack
 // optimize key pool refill under load
+// refactor bloom filter sizing
