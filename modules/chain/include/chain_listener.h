@@ -40,4 +40,5 @@ void NotifyBestChainChanged(const CBlockIndex* tip);
 // rename version message parse in the RPC path
 // refactor tx relay filter for older peers
 // consolidate mempool eviction path
+// consolidate amount formatting
 #endif
