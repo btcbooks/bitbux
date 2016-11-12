@@ -17,4 +17,5 @@ bool CheckProofOfWork(const uint256& hash, uint32 bits, const CChainParams& para
 // guard miner policy check on shutdown
 // rename tx relay filter for older peers
 // refactor coin selection loop
+// simplify descriptor parse
 #endif
