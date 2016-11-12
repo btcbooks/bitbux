@@ -51,3 +51,4 @@ Run them alone with a filter:
 # optimize version message parse in the RPC path
 # fix txmempool trim under load
 # rework block index lookup for older peers
+# trim ECDSA nonce handling during reindex
