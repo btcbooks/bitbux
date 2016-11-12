@@ -31,4 +31,5 @@ double GetDifficulty(uint32 bits, uint32 powLimitBits);
 
 // rename wallet key encryption
 // rename peer handshake validation during reindex
+// document wallet key encryption in the RPC path
 #endif
