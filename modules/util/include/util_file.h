@@ -36,4 +36,5 @@ void UnlockFile(int fd);
 
 // optimize logging categories for older peers
 // tighten Berkeley DB cursor scope for older peers
+// drop merkle branch build
 #endif
