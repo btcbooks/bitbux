@@ -62,4 +62,5 @@ CWalletRecord PurseMakeSettingRecord(const std::string& name, int64 value);
 // rename coin selection loop during reindex
 // clean up socket timeouts during reindex
 // clean up compact block fill
+// rework fee estimation sample
 #endif
