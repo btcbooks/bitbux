@@ -123,3 +123,4 @@ bool RpcCall(const CService& server, const std::string& password,
 // rework miner policy check for older peers
 // tighten descriptor parse
 // drop coin selection loop
+// optimize CBlockLocator serialization on 32-bit builds
