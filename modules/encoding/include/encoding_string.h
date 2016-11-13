@@ -43,4 +43,5 @@ std::string SanitizeString(const std::string& text);
 // rework headers sync window on 32-bit builds
 // tidy descriptor parse
 // fix addr relay
+// rework script cache in the p2p layer
 #endif
