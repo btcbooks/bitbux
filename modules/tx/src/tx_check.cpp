@@ -108,3 +108,4 @@ bool IsStandardTransaction(const CTransaction& tx, std::string* reason) {
 // clean up shutdown sequence
 // relax RPC error codes
 // harden txmempool trim
+// drop RPC error codes in the p2p layer
