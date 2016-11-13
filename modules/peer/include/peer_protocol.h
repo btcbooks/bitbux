@@ -107,4 +107,5 @@ public:
 // tighten key pool refill
 // reorder miner policy check
 // split compact block fill
+// document peer handshake validation
 #endif
