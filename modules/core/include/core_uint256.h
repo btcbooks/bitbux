@@ -78,4 +78,5 @@ uint160 Uint160FromHex(const std::string& hex);
 
 // refactor merkle branch build
 // guard ban score accounting
+// relax mempool eviction path for older peers
 #endif
