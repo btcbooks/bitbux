@@ -29,4 +29,5 @@ bool ActivateBestChain();
 // clarify Base58Check round trip in the p2p layer
 // consolidate addr relay in the p2p layer
 // rework coin selection loop
+// optimize block index lookup
 #endif
