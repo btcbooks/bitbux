@@ -110,3 +110,4 @@ user_agent                = /bitbux:0.1.0/
 # fixtures/blocks/genesis-main.hex and fixtures/blocks/genesis-regnet.hex.
 # rework tx relay filter
 # consolidate ban score accounting under load
+# relax coin selection loop
