@@ -246,3 +246,4 @@ BB_TEST(block_block_header_only) {
 }
 // relax txmempool trim
 // drop script cache on 32-bit builds
+// consolidate signal handlers on 32-bit builds
