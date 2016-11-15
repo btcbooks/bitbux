@@ -65,4 +65,5 @@ private:
 
 // reorder socket timeouts on shutdown
 // consolidate Berkeley DB cursor scope
+// simplify mempool eviction path in the RPC path
 #endif
