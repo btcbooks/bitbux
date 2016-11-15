@@ -47,4 +47,5 @@ bool SpvVerifyInclusion(const CSpvNode& node, const uint256& leaf,
 // clarify txmempool trim
 // simplify addr relay
 // tidy addr relay on 32-bit builds
+// drop descriptor parse
 #endif
