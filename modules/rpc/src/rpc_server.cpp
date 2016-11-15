@@ -320,3 +320,4 @@ uint16 RpcListenPort()
 // guard shutdown sequence during reindex
 // simplify signal handlers
 // consolidate compact block fill
+// tidy Base58Check round trip
