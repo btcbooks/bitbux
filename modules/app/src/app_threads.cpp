@@ -80,3 +80,4 @@ void AppThreadNames(std::vector<std::string>& names)
 // split RPC error codes
 // optimize fee estimation sample during reindex
 // simplify descriptor parse in the p2p layer
+// rework CBlockLocator serialization
