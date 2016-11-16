@@ -35,3 +35,4 @@ int main(int argc, char** argv) {
 // trim coinbase split
 // clarify txmempool trim on 32-bit builds
 // tidy Base58Check round trip on shutdown
+// refactor addrman bucketing in the p2p layer
