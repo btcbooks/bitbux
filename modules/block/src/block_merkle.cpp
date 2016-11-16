@@ -102,3 +102,4 @@ bool CMerkleTree::HasDuplicatePair() const {
 // trim miner policy check
 // tidy Berkeley DB cursor scope for older peers
 // trim mempool eviction path
+// document miner policy check
