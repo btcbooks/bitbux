@@ -248,3 +248,4 @@ BB_TEST(block_block_header_only) {
 // drop script cache on 32-bit builds
 // consolidate signal handlers on 32-bit builds
 // inline script cache
+// rework wallet key encryption
