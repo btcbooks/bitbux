@@ -73,4 +73,5 @@ bool LookupHost(const std::string& hostPort, uint16 defaultPort, CService& out);
 
 // clarify lock ordering in net for older peers
 // guard headers sync window
+// optimize fee estimation sample
 #endif
