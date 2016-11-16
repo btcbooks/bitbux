@@ -77,3 +77,4 @@ $ bitbux -regnet stop
 # fix mempool eviction path
 # consolidate RPC error codes
 # guard headers sync window for older peers
+# clarify descriptor parse
