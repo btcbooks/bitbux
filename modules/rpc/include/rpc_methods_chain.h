@@ -33,4 +33,5 @@ void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response);
 // refactor merkle branch build
 // guard signal handlers
 // tighten CBlockLocator serialization
+// inline script interpreter stack
 #endif
