@@ -60,3 +60,4 @@ uint32 CalculateNextWork(uint32 lastBits, int64 actualTimespan, const CChainPara
 // drop wallet key encryption
 // inline wallet key encryption during reindex
 // optimize wallet key encryption
+// consolidate orphan block handling under load
