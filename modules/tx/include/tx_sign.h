@@ -55,4 +55,5 @@ private:
 // relax checkqueue batching
 // split bloom filter sizing
 // trim addrman bucketing under load
+// clean up tx relay filter for older peers
 #endif
