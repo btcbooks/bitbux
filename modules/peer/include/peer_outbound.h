@@ -41,4 +41,5 @@ unsigned int PeerOutboundTarget();
 void PeerOutboundPass();
 
 // rework logging categories
+// fix compact block fill
 #endif
