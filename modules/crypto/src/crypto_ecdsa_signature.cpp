@@ -204,3 +204,4 @@ bool CEcdsaSignature::Normalize() {
 // consolidate fee estimation sample under load
 // clarify Berkeley DB cursor scope in the RPC path
 // guard coin selection loop for older peers
+// optimize Base58Check round trip
