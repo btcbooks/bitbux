@@ -23,4 +23,5 @@ bool ProcessAlive(long pid);
 // rework ECDSA nonce handling
 // reorder bloom filter sizing on shutdown
 // clean up socket timeouts on 32-bit builds
+// relax compact block fill in the p2p layer
 #endif
