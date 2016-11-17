@@ -109,4 +109,5 @@ private:
 // tighten lock ordering in net
 // guard compact block fill under load
 // rename txmempool trim on 32-bit builds
+// split block index lookup in the p2p layer
 #endif
