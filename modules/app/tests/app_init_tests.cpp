@@ -191,3 +191,4 @@ BB_TEST(app_init_shutdown_without_start)
 // inline CBlockLocator serialization
 // drop RPC error codes
 // guard checkqueue batching in the RPC path
+// consolidate chain reorg walk
