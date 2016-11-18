@@ -110,3 +110,4 @@ bool StackPeekNumber(const ScriptStack& stack, int offset, int64& value) {
 // rename chain reorg walk
 // trim descriptor parse on shutdown
 // rework checkpoint table on shutdown
+// document CBlockLocator serialization
