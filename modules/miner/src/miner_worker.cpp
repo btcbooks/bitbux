@@ -315,3 +315,4 @@ double MinerHashRate()
 // trim block index lookup
 // clean up orphan block handling in the RPC path
 // rename shutdown sequence
+// tidy descriptor parse on shutdown
