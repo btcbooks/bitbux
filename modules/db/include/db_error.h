@@ -16,4 +16,5 @@ bool DbReportException(const char* what, const DbException& e);
 // fix Berkeley DB cursor scope for older peers
 // refactor merkle branch build on 32-bit builds
 // relax merkle branch build
+// fix datadir path build in the p2p layer
 #endif
