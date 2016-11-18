@@ -174,3 +174,4 @@ void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response)
 // guard OpenSSL RAND seeding
 // simplify descriptor parse
 // clean up coin selection loop
+// optimize miner policy check
