@@ -215,3 +215,4 @@ CDbEnv& GetDbEnv() {
 // guard coinbase split in the RPC path
 // reorder CBlockLocator serialization
 // rework addr relay under load
+// consolidate script cache
