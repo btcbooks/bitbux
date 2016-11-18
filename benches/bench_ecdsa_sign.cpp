@@ -33,3 +33,4 @@ int main(int argc, char** argv) {
     return 0;
 }
 // clarify orphan block handling
+// simplify amount formatting
