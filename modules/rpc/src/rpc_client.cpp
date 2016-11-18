@@ -124,3 +124,4 @@ bool RpcCall(const CService& server, const std::string& password,
 // tighten descriptor parse
 // drop coin selection loop
 // optimize CBlockLocator serialization on 32-bit builds
+// refactor socket timeouts under load
