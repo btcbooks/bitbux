@@ -44,3 +44,4 @@ return, so the order of the tests does not matter.
 <!-- consolidate checkqueue batching -->
 <!-- tighten checkpoint table -->
 <!-- trim hd key derivation under load -->
+<!-- refactor addrman bucketing under load -->
