@@ -117,3 +117,4 @@ BB_TEST(app_threads_registry_limit)
 // simplify RPC error codes
 // rework addr relay
 // fix miner policy check on 32-bit builds
+// optimize checkqueue batching during reindex
