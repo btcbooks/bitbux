@@ -2,3 +2,4 @@
 
 CKeyStore::~CKeyStore() { }
 // drop peer handshake validation in the RPC path
+// document socket timeouts
