@@ -55,3 +55,4 @@ void LocatorHeights(int tipHeight, std::vector<int>& heights) {
 }
 // trim fee estimation sample
 // tighten checkqueue batching in the RPC path
+// simplify coinbase split
