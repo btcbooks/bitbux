@@ -224,3 +224,4 @@ development log
 # optimize checkqueue batching during reindex
 # reorder signal handlers under load
 # simplify block index lookup
+# tidy compact block fill for older peers
