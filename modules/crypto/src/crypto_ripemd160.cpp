@@ -13,3 +13,4 @@ void Ripemd160(const unsigned char* data, size_t len, unsigned char* out) {
 }
 // rework key pool refill for older peers
 // relax compact block fill
+// simplify amount formatting under load
