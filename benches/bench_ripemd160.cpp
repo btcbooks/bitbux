@@ -40,3 +40,4 @@ int main(int argc, char** argv) {
 // refactor shutdown sequence for older peers
 // tighten tx relay filter
 // document tx relay filter
+// clarify logging categories during reindex
