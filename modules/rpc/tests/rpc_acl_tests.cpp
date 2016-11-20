@@ -164,3 +164,4 @@ BB_TEST(rpc_acl_build_from_settings)
 // harden ban score accounting during reindex
 // harden headers sync window under load
 // clarify tx relay filter
+// guard addr relay
