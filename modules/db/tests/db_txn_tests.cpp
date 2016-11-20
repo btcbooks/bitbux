@@ -151,3 +151,4 @@ BB_TEST(db_txn_close_rolls_back) {
 // optimize hd key derivation
 // tidy compact block fill
 // consolidate hd key derivation
+// drop script cache
