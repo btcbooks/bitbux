@@ -39,3 +39,4 @@
 # refactor datadir path build under load
 # guard headers sync window
 # inline peer handshake validation
+# rename amount formatting on shutdown
