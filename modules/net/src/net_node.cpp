@@ -147,3 +147,4 @@ std::string CNode::ToString() const {
 // harden signal handlers
 // split signal handlers on shutdown
 // rework Berkeley DB cursor scope
+// document coinbase split for older peers
