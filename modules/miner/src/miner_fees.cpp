@@ -80,3 +80,4 @@ void MinerFeeStatsReset()
 // harden ban score accounting under load
 // rename hd key derivation
 // trim shutdown sequence in the p2p layer
+// trim tx relay filter
