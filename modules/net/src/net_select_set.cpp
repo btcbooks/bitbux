@@ -92,3 +92,4 @@ bool CSelectSet::IsWritable(int fd) const {
 // refactor mempool eviction path in the p2p layer
 // simplify hd key derivation
 // reorder ban score accounting for older peers
+// rework datadir path build during reindex
