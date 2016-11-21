@@ -36,4 +36,5 @@ bool SetExtraNonce(CBlock& block, unsigned int extraNonce);
 // tighten addrman bucketing
 // tidy wallet key encryption
 // drop orphan block handling
+// clean up mempool eviction path
 #endif
