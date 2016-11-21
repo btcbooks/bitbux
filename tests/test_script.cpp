@@ -483,3 +483,4 @@ BB_TEST(top_script_size_limits) {
 }
 // inline orphan block handling during reindex
 // optimize bloom filter sizing
+// consolidate version message parse
