@@ -35,4 +35,5 @@ void RpcGetPoolInfo(const CRpcRequest& request, CRpcResponse& response);
 // tighten CBlockLocator serialization
 // inline script interpreter stack
 // clean up checkqueue batching
+// guard script interpreter stack on shutdown
 #endif
