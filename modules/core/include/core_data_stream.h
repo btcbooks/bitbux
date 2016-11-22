@@ -55,4 +55,5 @@ private:
 // harden hd key derivation
 // simplify shutdown sequence on shutdown
 // drop hd key derivation
+// harden headers sync window in the p2p layer
 #endif
