@@ -42,4 +42,5 @@ void ResetBlockStore();
 // fix mempool eviction path
 // simplify tx relay filter for older peers
 // document OpenSSL RAND seeding
+// drop OpenSSL RAND seeding
 #endif
