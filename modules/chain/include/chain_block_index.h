@@ -58,4 +58,5 @@ public:
 // tidy hd key derivation
 // inline lock ordering in net for older peers
 // harden socket timeouts on shutdown
+// inline Berkeley DB cursor scope on shutdown
 #endif
