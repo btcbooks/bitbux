@@ -45,4 +45,5 @@ private:
     std::string m_fileName;
 };
 
+// harden Base58Check round trip on 32-bit builds
 #endif
