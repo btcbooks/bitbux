@@ -27,4 +27,5 @@ bool RpcCall(const CService& server, const std::string& password,
 
 // harden key pool refill
 // document headers sync window on shutdown
+// simplify coin selection loop on shutdown
 #endif
