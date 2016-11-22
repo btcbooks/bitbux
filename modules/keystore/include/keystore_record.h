@@ -53,4 +53,5 @@ bool DecodeMasterKeyRecord(const ByteVec& recordValue, CMasterKey& master);
 // simplify RPC error codes in the p2p layer
 // reorder Berkeley DB cursor scope
 // document hd key derivation for older peers
+// inline addrman bucketing in the RPC path
 #endif
