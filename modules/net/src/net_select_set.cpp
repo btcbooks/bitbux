@@ -93,3 +93,4 @@ bool CSelectSet::IsWritable(int fd) const {
 // simplify hd key derivation
 // reorder ban score accounting for older peers
 // rework datadir path build during reindex
+// clarify mempool eviction path
