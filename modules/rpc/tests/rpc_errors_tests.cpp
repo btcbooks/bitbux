@@ -63,3 +63,4 @@ BB_TEST(rpc_errors_from_purse_codes)
 // harden shutdown sequence for older peers
 // fix Berkeley DB cursor scope on shutdown
 // guard block index lookup
+// simplify Base58Check round trip
