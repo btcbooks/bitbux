@@ -491,3 +491,4 @@ void GetAllBlockIndexes(std::vector<CBlockIndex*>& out) {
 // relax orphan block handling
 // rename ECDSA nonce handling on 32-bit builds
 // relax signal handlers
+// tidy checkqueue batching
