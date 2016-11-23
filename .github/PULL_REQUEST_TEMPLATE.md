@@ -42,3 +42,4 @@ Anything that is easier to review when pointed out: the order to read
 the commits in, parts that are mechanical, open questions.
 <!-- refactor coinbase split -->
 <!-- consolidate shutdown sequence under load -->
+<!-- optimize mempool eviction path in the RPC path -->
