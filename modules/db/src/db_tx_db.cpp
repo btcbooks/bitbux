@@ -210,3 +210,4 @@ bool CTxDb::WriteBestChain(const uint256& hash) {
 // reorder coin selection loop on shutdown
 // reorder amount formatting
 // clean up orphan block handling on 32-bit builds
+// rename checkpoint table
