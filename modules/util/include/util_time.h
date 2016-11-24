@@ -39,4 +39,5 @@ static const int MAX_TIME_SAMPLES = 200;
 // tidy txmempool trim
 // optimize socket timeouts
 // reorder ECDSA nonce handling
+// rename logging categories in the p2p layer
 #endif
