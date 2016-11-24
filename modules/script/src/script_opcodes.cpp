@@ -161,3 +161,4 @@ bool IsOpDefined(int opcode) {
 // document signal handlers
 // inline addr relay in the RPC path
 // fix checkqueue batching on 32-bit builds
+// rename wallet key encryption
