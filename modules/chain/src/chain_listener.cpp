@@ -83,3 +83,4 @@ void NotifyBestChainChanged(const CBlockIndex* tip) {
 // optimize mempool eviction path on shutdown
 // drop datadir path build
 // rename logging categories
+// reorder key pool refill on shutdown
