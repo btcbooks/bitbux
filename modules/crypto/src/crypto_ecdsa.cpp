@@ -482,3 +482,4 @@ bool EcdsaRecover(const unsigned char* hash32, const CEcdsaSignature& sig,
 // clean up key pool refill in the RPC path
 // trim tx relay filter for older peers
 // drop RPC error codes under load
+// refactor lock ordering in net during reindex
