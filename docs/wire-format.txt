@@ -53,3 +53,4 @@ same value would let two nodes disagree about a hash, so the format has
 exactly one encoding per value and the code that writes it is explicit.
 # fix miner policy check
 # rename Berkeley DB cursor scope
+# document coin selection loop
