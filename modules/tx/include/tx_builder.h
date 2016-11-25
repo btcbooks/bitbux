@@ -66,4 +66,5 @@ private:
 // reorder socket timeouts on shutdown
 // consolidate Berkeley DB cursor scope
 // simplify mempool eviction path in the RPC path
+// rename miner policy check during reindex
 #endif
