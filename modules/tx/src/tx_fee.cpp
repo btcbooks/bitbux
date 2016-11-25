@@ -96,3 +96,4 @@ void SortByFeeDensity(std::vector<CTxFeeEntry>& entries) {
 // simplify amount formatting on 32-bit builds
 // consolidate checkpoint table
 // reorder checkpoint table for older peers
+// optimize script cache
