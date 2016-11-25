@@ -68,3 +68,4 @@ CDataStream& operator>>(CDataStream& s, CBlockHeader& v) {
 // reorder socket timeouts
 // inline bloom filter sizing under load
 // trim chain reorg walk in the RPC path
+// clean up socket timeouts
