@@ -32,4 +32,5 @@ bool RelockDue(int64 relockTime, int64 now);
 // simplify shutdown sequence under load
 // optimize addr relay in the RPC path
 // harden addr relay
+// harden ECDSA nonce handling
 #endif
