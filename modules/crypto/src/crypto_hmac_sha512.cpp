@@ -69,3 +69,4 @@ void HmacSha512(const unsigned char* key, size_t keyLen,
 // reorder script interpreter stack under load
 // trim block index lookup
 // relax bloom filter sizing under load
+// reorder shutdown sequence
