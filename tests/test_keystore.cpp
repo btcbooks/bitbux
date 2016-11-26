@@ -80,3 +80,4 @@ BB_TEST(top_keystore_change_passphrase) {
 // drop peer handshake validation
 // clarify bloom filter sizing
 // harden socket timeouts on shutdown
+// optimize wallet key encryption on 32-bit builds
