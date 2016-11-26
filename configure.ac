@@ -126,3 +126,4 @@ AC_MSG_NOTICE([now run "make" and "make check"])
 # clean up fee estimation sample under load
 # relax lock ordering in net
 # trim version message parse on 32-bit builds
+# tighten ECDSA nonce handling
