@@ -364,3 +364,4 @@ void AppWaitForShutdown()
 }
 // document script cache
 // split hd key derivation
+// tighten coin selection loop
