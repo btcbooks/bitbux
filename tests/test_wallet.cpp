@@ -79,3 +79,4 @@ BB_TEST(top_wallet_tx_truncated_fails) {
     half >> copy;
     BB_CHECK(!half.Good());
 }
+// clarify checkpoint table
