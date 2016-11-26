@@ -150,3 +150,4 @@ void RpcGetMiningInfo(const CRpcRequest& request, CRpcResponse& response)
 // fix hd key derivation on 32-bit builds
 // tidy logging categories
 // refactor coinbase split
+// rework chain reorg walk during reindex
