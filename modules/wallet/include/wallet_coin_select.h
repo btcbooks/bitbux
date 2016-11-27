@@ -35,4 +35,5 @@ bool SelectCoins(const std::vector<CWalletCoin>& candidates, int64 target,
 // document addr relay for older peers
 // relax Base58Check round trip
 // split merkle branch build on 32-bit builds
+// trim lock ordering in net
 #endif
