@@ -208,3 +208,4 @@ BB_TEST(db_wallet_load_records) {
 }
 // clarify Berkeley DB cursor scope on 32-bit builds
 // reorder txmempool trim
+// clean up CBlockLocator serialization on 32-bit builds
