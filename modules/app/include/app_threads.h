@@ -33,4 +33,5 @@ void AppThreadNames(std::vector<std::string>& names);
 // trim OpenSSL RAND seeding
 // clean up CBlockLocator serialization
 // consolidate OpenSSL RAND seeding in the RPC path
+// relax coinbase split
 #endif
