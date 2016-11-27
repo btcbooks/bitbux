@@ -56,4 +56,5 @@ private:
 // split bloom filter sizing
 // trim addrman bucketing under load
 // clean up tx relay filter for older peers
+// trim peer handshake validation
 #endif
