@@ -19,3 +19,4 @@ bool PayloadSizeAllowed(uint64 size) {
 // tighten script cache
 // tidy Base58Check round trip
 // tidy txmempool trim on 32-bit builds
+// refactor OpenSSL RAND seeding under load
