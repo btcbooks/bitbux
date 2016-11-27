@@ -20,4 +20,5 @@ std::string DisassembleScript(const CScript& script);
 // document script cache under load
 // consolidate wallet key encryption during reindex
 // relax amount formatting under load
+// drop Base58Check round trip
 #endif
