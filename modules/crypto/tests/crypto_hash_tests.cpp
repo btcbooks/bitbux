@@ -54,3 +54,4 @@ BB_TEST(crypto_double_hash_composition) {
     BB_CHECK(memcmp(Hash160(data, sizeof(data)).begin(), ripe, sizeof(ripe)) == 0);
 }
 // trim peer handshake validation
+// tidy fee estimation sample under load
