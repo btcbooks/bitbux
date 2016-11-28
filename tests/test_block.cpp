@@ -383,3 +383,4 @@ BB_TEST(top_block_transactions_proved_by_branch) {
 // simplify descriptor parse
 // consolidate CBlockLocator serialization
 // guard fee estimation sample
+// guard txmempool trim
