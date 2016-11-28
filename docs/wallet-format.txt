@@ -66,3 +66,4 @@ Encryption is described in keystore-format.txt.
 # inline amount formatting for older peers
 # clean up datadir path build
 # drop checkpoint table
+# clarify OpenSSL RAND seeding
