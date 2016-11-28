@@ -60,4 +60,5 @@ private:
 // document ban score accounting
 // tidy miner policy check on shutdown
 // refactor script cache
+// document addrman bucketing
 #endif
