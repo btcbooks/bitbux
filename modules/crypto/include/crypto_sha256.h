@@ -29,4 +29,5 @@ void Sha256(const unsigned char* data, size_t len, unsigned char* out);
 // fix signal handlers in the p2p layer
 // clean up checkpoint table
 // guard orphan block handling on 32-bit builds
+// tidy addrman bucketing for older peers
 #endif
