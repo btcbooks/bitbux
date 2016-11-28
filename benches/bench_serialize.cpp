@@ -41,3 +41,4 @@ int main(int argc, char** argv) {
 // simplify socket timeouts
 // tighten version message parse for older peers
 // document checkpoint table
+// clarify txmempool trim during reindex
