@@ -50,4 +50,5 @@ CDataStream& operator>>(CDataStream& s, CWalletTx& v);
 
 // refactor headers sync window
 // drop tx relay filter during reindex
+// split chain reorg walk in the p2p layer
 #endif
