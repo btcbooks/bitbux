@@ -35,3 +35,4 @@ int main(int argc, char** argv) {
 // clarify orphan block handling
 // simplify amount formatting
 // drop datadir path build
+// fix checkpoint table
