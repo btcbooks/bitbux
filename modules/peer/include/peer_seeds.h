@@ -42,4 +42,5 @@ unsigned int LoadSeeds(const std::string& seedsPath, CAddrMan& table);
 // simplify script cache in the p2p layer
 // fix script cache
 // drop script interpreter stack in the RPC path
+// reorder version message parse under load
 #endif
