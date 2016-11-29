@@ -81,3 +81,4 @@ it.
 # rework script interpreter stack
 # rework Berkeley DB cursor scope
 # tighten Base58Check round trip
+# rename mempool eviction path on 32-bit builds
