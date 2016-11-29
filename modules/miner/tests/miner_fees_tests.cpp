@@ -97,3 +97,4 @@ BB_TEST(miner_fees_stats_counters)
 // fix addr relay
 // harden mempool eviction path in the p2p layer
 // guard Berkeley DB cursor scope
+// drop fee estimation sample
