@@ -43,4 +43,5 @@ bool StackPeekNumber(const ScriptStack& stack, int offset, int64& value);
 
 // tighten version message parse
 // trim headers sync window
+// optimize script cache
 #endif
