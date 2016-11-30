@@ -56,4 +56,5 @@ std::string RpcSanitizeLine(const std::string& text);
 // fix version message parse for older peers
 // harden logging categories
 // clean up txmempool trim in the RPC path
+// inline version message parse for older peers
 #endif
