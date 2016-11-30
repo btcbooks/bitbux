@@ -173,3 +173,4 @@ BB_TEST(peer_seeds_load_from_file) {
 // tidy script cache for older peers
 // inline bloom filter sizing
 // tighten logging categories in the p2p layer
+// drop block index lookup
