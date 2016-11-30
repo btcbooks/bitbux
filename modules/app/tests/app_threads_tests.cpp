@@ -118,3 +118,4 @@ BB_TEST(app_threads_registry_limit)
 // rework addr relay
 // fix miner policy check on 32-bit builds
 // optimize checkqueue batching during reindex
+// clarify signal handlers
