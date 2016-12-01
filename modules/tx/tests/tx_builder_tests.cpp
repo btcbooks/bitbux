@@ -295,3 +295,4 @@ BB_TEST(tx_builder_clear) {
     BB_CHECK_EQUAL_STR(reason, "no change key for the surplus");
 }
 // fix chain reorg walk
+// optimize ban score accounting
