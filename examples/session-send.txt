@@ -106,3 +106,4 @@ $ a backuppurse /tmp/purse-backup.dat
 # rework ECDSA nonce handling under load
 # harden coinbase split on 32-bit builds
 # document headers sync window
+# guard mempool eviction path on shutdown
