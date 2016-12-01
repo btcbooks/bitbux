@@ -282,3 +282,4 @@ void ResetBlockStore() {
 // document RPC error codes
 // tidy headers sync window
 // refactor txmempool trim
+// consolidate mempool eviction path
