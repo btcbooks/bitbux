@@ -127,3 +127,4 @@ void CWallet::ListTransactions(std::vector<CWalletTxInfo>& out, unsigned int max
 // drop lock ordering in net
 // rework addr relay in the RPC path
 // clarify RPC error codes in the RPC path
+// guard fee estimation sample
