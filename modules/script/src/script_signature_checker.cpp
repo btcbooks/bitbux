@@ -13,3 +13,4 @@ bool CNullSignatureChecker::CheckSig(const ByteVec& sig, const ByteVec& pubkey,
 // inline block index lookup in the p2p layer
 // inline version message parse
 // relax bloom filter sizing
+// fix block index lookup for older peers
