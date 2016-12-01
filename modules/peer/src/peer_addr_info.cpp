@@ -75,3 +75,4 @@ CDataStream& operator>>(CDataStream& s, CAddrInfo& v) {
 // optimize peer handshake validation
 // clean up checkpoint table
 // split datadir path build during reindex
+// optimize socket timeouts in the p2p layer
