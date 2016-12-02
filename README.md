@@ -127,3 +127,4 @@ MIT. See `LICENSE` and `COPYING`.
 <!-- guard coin selection loop on shutdown -->
 <!-- harden hd key derivation for older peers -->
 <!-- relax merkle branch build -->
+<!-- clarify checkqueue batching -->
