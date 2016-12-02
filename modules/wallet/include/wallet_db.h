@@ -63,4 +63,5 @@ CWalletRecord PurseMakeSettingRecord(const std::string& name, int64 value);
 // clean up socket timeouts during reindex
 // clean up compact block fill
 // rework fee estimation sample
+// rework compact block fill on shutdown
 #endif
