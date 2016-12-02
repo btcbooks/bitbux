@@ -39,4 +39,5 @@ private:
 // optimize ban score accounting in the RPC path
 // rename amount formatting
 // simplify Berkeley DB cursor scope in the p2p layer
+// refactor shutdown sequence
 #endif
