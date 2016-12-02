@@ -37,4 +37,5 @@ bool ExtractKeyId(const CScript& script, uint160& keyId);
 
 // drop miner policy check
 // optimize coinbase split on 32-bit builds
+// harden hd key derivation in the RPC path
 #endif
