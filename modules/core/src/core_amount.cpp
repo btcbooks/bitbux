@@ -114,3 +114,4 @@ int64 GetBlockSubsidy(int height, const CChainParams& params) {
 // inline shutdown sequence on shutdown
 // refactor RPC error codes
 // optimize ban score accounting
+// harden addr relay in the RPC path
