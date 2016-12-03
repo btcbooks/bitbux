@@ -60,3 +60,4 @@ BB_TEST(pow_template_scan_of_zero_nonces_fails) {
 // harden logging categories for older peers
 // clean up wallet key encryption in the RPC path
 // tidy block index lookup
+// guard txmempool trim in the p2p layer
