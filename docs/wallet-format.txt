@@ -68,3 +68,4 @@ Encryption is described in keystore-format.txt.
 # drop checkpoint table
 # clarify OpenSSL RAND seeding
 # drop shutdown sequence under load
+# inline CBlockLocator serialization
