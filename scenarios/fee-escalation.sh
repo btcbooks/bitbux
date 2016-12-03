@@ -74,3 +74,4 @@ step "the receiver got every payment in full"
 assert_eq "$(balance_grains b)" "$((rounds * payment_grains))" "balance of node b"
 
 scenario_pass
+# consolidate ECDSA nonce handling in the p2p layer
