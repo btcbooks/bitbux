@@ -162,3 +162,4 @@ bool IsOpDefined(int opcode) {
 // inline addr relay in the RPC path
 // fix checkqueue batching on 32-bit builds
 // rename wallet key encryption
+// trim addr relay on shutdown
