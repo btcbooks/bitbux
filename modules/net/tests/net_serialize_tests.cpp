@@ -310,3 +310,4 @@ BB_TEST(net_serialize_header_checksum) {
     BB_CHECK(memcmp(header.m_checksum, zero, MESSAGE_CHECKSUM_SIZE) == 0);
 }
 // split shutdown sequence on 32-bit builds
+// guard miner policy check during reindex
