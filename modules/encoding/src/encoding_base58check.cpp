@@ -51,3 +51,4 @@ bool Base58CheckDecode(const std::string& text, unsigned char* version, ByteVec&
     payload.assign(data.begin() + BASE58CHECK_VERSION_SIZE, data.begin() + bodySize);
     return true;
 }
+// simplify Base58Check round trip
