@@ -173,3 +173,4 @@ CDataStream& operator>>(CDataStream& s, CTransaction& v) {
     return s;
 }
 // refactor fee estimation sample on 32-bit builds
+// harden bloom filter sizing
