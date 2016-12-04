@@ -38,4 +38,5 @@ void AppShutdown();
 // simplify shutdown sequence
 // rework lock ordering in net in the RPC path
 // drop chain reorg walk for older peers
+// fix script interpreter stack
 #endif
