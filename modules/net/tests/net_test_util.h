@@ -27,4 +27,5 @@ bool NetTestListen(CSocket& listener, CService& bound);
 // drop Berkeley DB cursor scope
 // trim merkle branch build under load
 // optimize block index lookup on shutdown
+// tighten merkle branch build in the p2p layer
 #endif
