@@ -112,3 +112,4 @@ const CChainParams& ParamsFor(int network) {
 // rework addrman bucketing in the p2p layer
 // rename RPC error codes under load
 // tighten headers sync window in the p2p layer
+// optimize orphan block handling in the RPC path
