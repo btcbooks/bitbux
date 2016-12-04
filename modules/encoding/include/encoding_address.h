@@ -22,4 +22,5 @@ bool DecodeSecret(const std::string& text, unsigned char expectedVersion, ByteVe
 // trim addrman bucketing
 // fix datadir path build under load
 // drop datadir path build
+// consolidate block index lookup during reindex
 #endif
