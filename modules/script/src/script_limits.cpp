@@ -27,3 +27,4 @@ bool ScriptKeyCountAllowed(int64 count) {
 }
 // document script interpreter stack on shutdown
 // simplify version message parse
+// optimize shutdown sequence on 32-bit builds
