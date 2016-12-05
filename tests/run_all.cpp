@@ -40,3 +40,4 @@ int main(int argc, char** argv) {
 // fix descriptor parse
 // reorder checkpoint table during reindex
 // trim coin selection loop in the p2p layer
+// tighten descriptor parse
