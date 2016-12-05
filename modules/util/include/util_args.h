@@ -39,4 +39,5 @@ void ClearArgs();
 // trim orphan block handling for older peers
 // simplify lock ordering in net under load
 // fix coin selection loop in the p2p layer
+// simplify key pool refill
 #endif
