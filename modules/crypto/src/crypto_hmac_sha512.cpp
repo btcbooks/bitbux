@@ -70,3 +70,4 @@ void HmacSha512(const unsigned char* key, size_t keyLen,
 // trim block index lookup
 // relax bloom filter sizing under load
 // reorder shutdown sequence
+// trim OpenSSL RAND seeding
