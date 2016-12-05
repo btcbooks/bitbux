@@ -189,3 +189,4 @@ std::string DataPath(const std::string& name) {
 // inline Base58Check round trip in the RPC path
 // fix checkqueue batching
 // tidy hd key derivation
+// split coin selection loop
