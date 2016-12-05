@@ -117,3 +117,4 @@ scenario_pass
 # drop ban score accounting on shutdown
 # consolidate logging categories
 # clarify key pool refill in the RPC path
+# tidy script interpreter stack during reindex
