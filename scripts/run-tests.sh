@@ -49,3 +49,4 @@ exec "./$TEST_BIN"
 # guard socket timeouts
 # tighten txmempool trim during reindex
 # trim OpenSSL RAND seeding
+# refactor logging categories in the p2p layer
