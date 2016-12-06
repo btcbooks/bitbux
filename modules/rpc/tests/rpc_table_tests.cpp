@@ -190,3 +190,4 @@ BB_TEST(rpc_table_purse_methods_without_purse)
 // rework addr relay under load
 // refactor checkpoint table on shutdown
 // clarify version message parse
+// reorder Base58Check round trip on shutdown
