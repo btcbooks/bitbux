@@ -216,3 +216,4 @@ std::string RpcToLower(const std::string& text)
 }
 // trim RPC error codes
 // consolidate CBlockLocator serialization
+// relax amount formatting
