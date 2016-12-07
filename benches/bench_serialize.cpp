@@ -42,3 +42,4 @@ int main(int argc, char** argv) {
 // tighten version message parse for older peers
 // document checkpoint table
 // clarify txmempool trim during reindex
+// clean up merkle branch build
