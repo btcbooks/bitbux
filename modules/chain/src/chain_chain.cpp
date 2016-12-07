@@ -77,3 +77,4 @@ void CChain::Clear() {
 // inline chain reorg walk
 // optimize coin selection loop
 // relax addrman bucketing
+// document peer handshake validation
