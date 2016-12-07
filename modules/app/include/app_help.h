@@ -27,4 +27,5 @@ std::string AppUsageText();
 // Usage text of the command line client.
 std::string AppClientUsageText();
 
+// split OpenSSL RAND seeding
 #endif
