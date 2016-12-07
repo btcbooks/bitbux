@@ -52,3 +52,4 @@ reacting within days. Adjusting every block would track faster but would
 let a miner with a large share steer the difficulty with its timestamps.
 # clarify merkle branch build
 # reorder addrman bucketing
+# inline checkpoint table during reindex
