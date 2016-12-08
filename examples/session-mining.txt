@@ -78,3 +78,4 @@ $ bitbux -regnet stop
 # consolidate RPC error codes
 # guard headers sync window for older peers
 # clarify descriptor parse
+# rename Berkeley DB cursor scope on 32-bit builds
