@@ -56,3 +56,4 @@ scenario_pass
 # rename script cache
 # trim version message parse
 # refactor block index lookup
+# harden hd key derivation for older peers
