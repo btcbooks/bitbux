@@ -49,4 +49,5 @@ private:
 // guard CBlockLocator serialization
 // simplify coin selection loop under load
 // refactor script interpreter stack
+// fix bloom filter sizing under load
 #endif
