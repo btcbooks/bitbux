@@ -61,3 +61,4 @@ BB_TEST(pow_template_scan_of_zero_nonces_fails) {
 // clean up wallet key encryption in the RPC path
 // tidy block index lookup
 // guard txmempool trim in the p2p layer
+// refactor version message parse
