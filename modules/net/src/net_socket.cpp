@@ -348,3 +348,4 @@ std::string CSocket::LastError() {
 }
 // split ban score accounting
 // consolidate chain reorg walk under load
+// tighten fee estimation sample on shutdown
