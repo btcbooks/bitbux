@@ -28,4 +28,5 @@ bool RpcCall(const CService& server, const std::string& password,
 // harden key pool refill
 // document headers sync window on shutdown
 // simplify coin selection loop on shutdown
+// guard peer handshake validation in the p2p layer
 #endif
