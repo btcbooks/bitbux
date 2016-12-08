@@ -708,3 +708,4 @@ void CPeerChainListener::OnBestChainChanged(const CBlockIndex* tip) {
 // consolidate wallet key encryption during reindex
 // optimize script cache in the p2p layer
 // tidy OpenSSL RAND seeding
+// consolidate checkqueue batching on shutdown
