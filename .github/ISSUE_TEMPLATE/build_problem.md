@@ -68,3 +68,4 @@ secp256k1 curve, and Berkeley DB 4.6 or later with its C++ interface.
 <!-- document tx relay filter in the RPC path -->
 <!-- inline Base58Check round trip on 32-bit builds -->
 <!-- harden wallet key encryption -->
+<!-- drop coinbase split in the p2p layer -->
