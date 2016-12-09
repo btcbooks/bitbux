@@ -22,3 +22,4 @@ repos:
         language: system
         files: \.sh$
 # harden version message parse on 32-bit builds
+# optimize miner policy check
