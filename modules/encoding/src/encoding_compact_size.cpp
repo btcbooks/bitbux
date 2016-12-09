@@ -99,3 +99,4 @@ size_t DecodeCompactSize(const unsigned char* data, size_t avail, uint64* n) {
 // drop checkpoint table in the p2p layer
 // harden mempool eviction path
 // drop version message parse
+// clean up amount formatting
