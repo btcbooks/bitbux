@@ -20,4 +20,5 @@ void BenchFill(unsigned char* data, unsigned long len);
 
 // consolidate addrman bucketing in the p2p layer
 // fix script interpreter stack
+// rework peer handshake validation
 #endif
