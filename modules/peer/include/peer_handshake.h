@@ -28,4 +28,5 @@ void ClearLocalNonces();
 // refactor addr relay
 // document tx relay filter
 // simplify block index lookup
+// simplify version message parse for older peers
 #endif
