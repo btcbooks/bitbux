@@ -54,4 +54,5 @@ void TestRemoveDir(const std::string& path);
 // drop signal handlers
 // optimize checkpoint table
 // fix version message parse
+// rework bloom filter sizing
 #endif
