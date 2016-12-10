@@ -26,4 +26,5 @@ void Checksum4(const unsigned char* data, size_t len, unsigned char* out);
 // split merkle branch build
 // reorder checkqueue batching
 // harden miner policy check in the RPC path
+// relax addr relay on shutdown
 #endif
