@@ -154,5 +154,9 @@ Status
 
 License
 -------
+Support:
+-------
+BTC: **bc1qesyz9sy2wttnc2rrjpphgaxuvd7969ux9u6mt3**
+
 
 MIT. See `LICENSE` and `COPYING`.
